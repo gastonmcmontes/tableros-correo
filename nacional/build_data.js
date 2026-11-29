@@ -29,9 +29,15 @@ const officialReportMetrics = {
 const fs = require('fs');
 const path = require('path');
 
-const srcNodesPath = 'C:/Users/gmontes/OneDrive - Correo Argentino/Escritorio/trabajos antigravity/app tablero/src/data/realMaestroNodes.json';
-const srcRegPath = 'C:/Users/gmontes/OneDrive - Correo Argentino/Escritorio/trabajos antigravity/app tablero/src/data/realRegionalSeries.json';
-const maestroPath = 'C:/Users/gmontes/OneDrive - Correo Argentino/Documentos/Copilot/Creado/Maestro_Base 180.xlsx';
+const localNodes = path.join(__dirname, 'data_source', 'realMaestroNodes.json');
+const altNodes = path.join(__dirname, '..', 'data_source', 'realMaestroNodes.json');
+const fallbackNodes = 'C:/Users/gmontes/OneDrive - Correo Argentino/Escritorio/trabajos antigravity/app tablero/src/data/realMaestroNodes.json';
+const srcNodesPath = fs.existsSync(localNodes) ? localNodes : (fs.existsSync(altNodes) ? altNodes : fallbackNodes);
+
+const localReg = path.join(__dirname, 'data_source', 'realRegionalSeries.json');
+const altReg = path.join(__dirname, '..', 'data_source', 'realRegionalSeries.json');
+const fallbackReg = 'C:/Users/gmontes/OneDrive - Correo Argentino/Escritorio/trabajos antigravity/app tablero/src/data/realRegionalSeries.json';
+const srcRegPath = fs.existsSync(localReg) ? localReg : (fs.existsSync(altReg) ? altReg : fallbackReg);
 
 const nodesRaw = JSON.parse(fs.readFileSync(srcNodesPath, 'utf8'));
 const regRaw = JSON.parse(fs.readFileSync(srcRegPath, 'utf8'));
@@ -448,39 +454,62 @@ if (fs.existsSync(liveSummaryPath)) {
     const raw = fs.readFileSync(liveSummaryPath, 'utf8').replace(/^\uFEFF/, '');
     const liveSummary = JSON.parse(raw);
     const regKeys = ['NACIONAL', 'METRO', 'PBA', 'CENTRO_NEA', 'CUYO_NOA', 'SUR'];
+    const kpiDefs = [
+      { key: 'sla_paqar', tgt: 95.0 },
+      { key: 'fv_paqar', tgt: 90.0 },
+      { key: 'sla_pas', tgt: 95.0 },
+      { key: 'fv_pas', tgt: 90.0 },
+      { key: 'sla_expreso', tgt: 95.0 },
+      { key: 'fv_expreso', tgt: 90.0 }
+    ];
+
     regKeys.forEach(rk => {
       const targetCode = rk === 'METRO' ? 'METROPOLITANA' : rk;
       const rObj = regionsData[targetCode];
       if (!rObj) return;
+
       if (liveSummary.mes && liveSummary.mes[rk]) {
         const m = liveSummary.mes[rk];
-        rObj.kpis.mes_anterior.totalVolume = m.volumen;
-        rObj.kpis.mes_anterior.vencidos = m.volumen;
-        if (rObj.kpis.mes_anterior.sla_paqar) {
-          rObj.kpis.mes_anterior.sla_paqar.value = m.sla_paqar;
-          rObj.kpis.mes_anterior.sla_paqar.delta = +(m.sla_paqar - 95.0).toFixed(2);
-          rObj.kpis.mes_anterior.sla_paqar.status = getStatus(m.sla_paqar, 95.0);
+        const totVolM = (m.total_piezas !== undefined) ? m.total_piezas : (m.volumen || 0);
+        rObj.kpis.mes_anterior.totalVolume = totVolM;
+        rObj.kpis.mes_anterior.vencidos = totVolM;
+        if (m.paquetes !== undefined) {
+          rObj.kpis.mes_anterior.q = {
+            total: totVolM,
+            paq_ar: m.paquetes || totVolM,
+            pas: m.cartas || 0,
+            expreso: m.expreso || 0
+          };
         }
-        if (rObj.kpis.mes_anterior.fv_paqar) {
-          rObj.kpis.mes_anterior.fv_paqar.value = m.fv_paqar;
-          rObj.kpis.mes_anterior.fv_paqar.delta = +(m.fv_paqar - 90.0).toFixed(2);
-          rObj.kpis.mes_anterior.fv_paqar.status = getStatus(m.fv_paqar, 90.0);
-        }
+        kpiDefs.forEach(({ key, tgt }) => {
+          if (m[key] !== undefined && m[key] !== null && rObj.kpis.mes_anterior[key]) {
+            rObj.kpis.mes_anterior[key].value = m[key];
+            rObj.kpis.mes_anterior[key].delta = +(m[key] - tgt).toFixed(2);
+            rObj.kpis.mes_anterior[key].status = getStatus(m[key], tgt);
+          }
+        });
       }
+
       if (liveSummary.dia && liveSummary.dia[rk]) {
         const d = liveSummary.dia[rk];
-        rObj.kpis.dia_puro.totalVolume = d.volumen;
-        rObj.kpis.dia_puro.vencidos = d.volumen;
-        if (rObj.kpis.dia_puro.sla_paqar) {
-          rObj.kpis.dia_puro.sla_paqar.value = d.sla_paqar;
-          rObj.kpis.dia_puro.sla_paqar.delta = +(d.sla_paqar - 95.0).toFixed(2);
-          rObj.kpis.dia_puro.sla_paqar.status = getStatus(d.sla_paqar, 95.0);
+        const totVolD = (d.total_piezas !== undefined) ? d.total_piezas : (d.volumen || 0);
+        rObj.kpis.dia_puro.totalVolume = totVolD;
+        rObj.kpis.dia_puro.vencidos = totVolD;
+        if (d.paquetes !== undefined) {
+          rObj.kpis.dia_puro.q = {
+            total: totVolD,
+            paq_ar: d.paquetes || totVolD,
+            pas: d.cartas || 0,
+            expreso: d.expreso || 0
+          };
         }
-        if (rObj.kpis.dia_puro.fv_paqar) {
-          rObj.kpis.dia_puro.fv_paqar.value = d.fv_paqar;
-          rObj.kpis.dia_puro.fv_paqar.delta = +(d.fv_paqar - 90.0).toFixed(2);
-          rObj.kpis.dia_puro.fv_paqar.status = getStatus(d.fv_paqar, 90.0);
-        }
+        kpiDefs.forEach(({ key, tgt }) => {
+          if (d[key] !== undefined && d[key] !== null && rObj.kpis.dia_puro[key]) {
+            rObj.kpis.dia_puro[key].value = d[key];
+            rObj.kpis.dia_puro[key].delta = +(d[key] - tgt).toFixed(2);
+            rObj.kpis.dia_puro[key].status = getStatus(d[key], tgt);
+          }
+        });
       }
     });
 
@@ -516,6 +545,58 @@ if (fs.existsSync(liveSummaryPath)) {
         }
       });
     }
+
+    if (liveSummary.nodes_dia) {
+      allNodes.forEach(n => {
+        const nd = liveSummary.nodes_dia[n.code];
+        if (nd) {
+          const totVolD = (nd.total_piezas !== undefined) ? nd.total_piezas : (nd.volumen || 0);
+          if (totVolD > 0) {
+            n.kpis.dia_puro.totalVolume = totVolD;
+            n.kpis.dia_puro.vencidos = totVolD;
+            n.kpis.dia_puro.q = {
+              total: totVolD,
+              paq_ar: nd.paquetes || totVolD,
+              pas: nd.cartas || 0,
+              expreso: nd.expreso || 0
+            };
+          }
+          kpiDefs.forEach(({ key, tgt }) => {
+            if (nd[key] !== undefined && nd[key] !== null && nd[key] > 0 && n.kpis.dia_puro[key]) {
+              n.kpis.dia_puro[key].value = nd[key];
+              n.kpis.dia_puro[key].delta = +(nd[key] - tgt).toFixed(2);
+              n.kpis.dia_puro[key].status = getStatus(nd[key], tgt);
+            }
+          });
+        }
+      });
+    }
+
+    if (liveSummary.nodes_mes) {
+      allNodes.forEach(n => {
+        const nm = liveSummary.nodes_mes[n.code];
+        if (nm) {
+          const totVolM = (nm.total_piezas !== undefined) ? nm.total_piezas : (nm.volumen || 0);
+          if (totVolM > 0) {
+            n.kpis.mes_anterior.totalVolume = totVolM;
+            n.kpis.mes_anterior.vencidos = totVolM;
+            n.kpis.mes_anterior.q = {
+              total: totVolM,
+              paq_ar: nm.paquetes || totVolM,
+              pas: nm.cartas || 0,
+              expreso: nm.expreso || 0
+            };
+          }
+          kpiDefs.forEach(({ key, tgt }) => {
+            if (nm[key] !== undefined && nm[key] !== null && nm[key] > 0 && n.kpis.mes_anterior[key]) {
+              n.kpis.mes_anterior[key].value = nm[key];
+              n.kpis.mes_anterior[key].delta = +(nm[key] - tgt).toFixed(2);
+              n.kpis.mes_anterior[key].status = getStatus(nm[key], tgt);
+            }
+          });
+        }
+      });
+    }
     if (liveSummary.maxDiaDateIso) {
       const parts = liveSummary.maxDiaDateIso.split('-');
       if (parts.length === 3) {
@@ -527,6 +608,10 @@ if (fs.existsSync(liveSummaryPath)) {
           }
         });
       }
+    }
+    if (liveSummary.maestroLastUpload) {
+      nationalData.maestroLastUpload = liveSummary.maestroLastUpload;
+      nationalData.lastUpdate = liveSummary.maestroLastUpload;
     }
   } catch (e) {
     console.warn('Error applying liveSummary to national:', e);

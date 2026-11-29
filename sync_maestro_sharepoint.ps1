@@ -51,7 +51,10 @@ if (-not (Test-Path $nodeExe)) { $nodeExe = "node" }
 & $nodeExe (Join-Path $PSScriptRoot "build_standalone_html.js")
 
 Write-Host "[5/5] Compilando Tablero_Nacional.html y publicando a GitHub..."
-$nacionalDir = Join-Path (Split-Path $PSScriptRoot -Parent) "app celu nacional"
+$nacionalDir = Join-Path $PSScriptRoot "nacional"
+if (-not (Test-Path $nacionalDir)) {
+    $nacionalDir = Join-Path (Split-Path $PSScriptRoot -Parent) "app celu nacional"
+}
 if (Test-Path $nacionalDir) {
     Copy-Item (Join-Path $PSScriptRoot "live_maestro_summary.json") (Join-Path $nacionalDir "live_maestro_summary.json") -Force
     Copy-Item (Join-Path $PSScriptRoot "maestro_meta.json") (Join-Path $nacionalDir "maestro_meta.json") -Force
@@ -63,19 +66,23 @@ if (Test-Path $nacionalDir) {
 
     Copy-Item (Join-Path $nacionalDir "Tablero_Nacional.html") (Join-Path $PSScriptRoot "Tablero_Nacional.html") -Force
     Copy-Item (Join-Path $nacionalDir "data.json") (Join-Path $PSScriptRoot "data_nacional.json") -Force
-    Copy-Item (Join-Path $nacionalDir "Tablero_Nacional.html") (Join-Path $PSScriptRoot "nacional\Tablero_Nacional.html") -Force
-    Copy-Item (Join-Path $nacionalDir "data.json") (Join-Path $PSScriptRoot "nacional\data.json") -Force
-    Copy-Item (Join-Path $nacionalDir "data.js") (Join-Path $PSScriptRoot "nacional\data.js") -Force
+    if ($nacionalDir -ne (Join-Path $PSScriptRoot "nacional")) {
+        Copy-Item (Join-Path $nacionalDir "Tablero_Nacional.html") (Join-Path $PSScriptRoot "nacional\Tablero_Nacional.html") -Force
+        Copy-Item (Join-Path $nacionalDir "data.json") (Join-Path $PSScriptRoot "nacional\data.json") -Force
+        Copy-Item (Join-Path $nacionalDir "data.js") (Join-Path $PSScriptRoot "nacional\data.js") -Force
+    }
 }
 
-# Auto-commit y push a GitHub
-Push-Location $PSScriptRoot
-git add Tablero_Nacional.html Tablero_PBA.html data.js data.json data_nacional.json live_maestro_summary.json maestro_meta.json nacional/
-$cMsg = "feat(auto-sync): actualizacion automatica de tableros PBA y Nacional ($modFormatted)"
-git commit -m $cMsg
-git pull --rebase origin main
-git push origin main
-Pop-Location
+# Auto-commit y push a GitHub (solo si se ejecuta en local, en GitHub Actions se encarga el workflow)
+if (-not $env:GITHUB_ACTIONS) {
+    Push-Location $PSScriptRoot
+    git add Tablero_Nacional.html Tablero_PBA.html data.js data.json data_nacional.json live_maestro_summary.json maestro_meta.json nacional/ data_source/
+    $cMsg = "feat(auto-sync): actualizacion automatica de tableros PBA y Nacional ($modFormatted)"
+    git commit -m $cMsg
+    git pull --rebase origin main
+    git push origin main
+    Pop-Location
+}
 
 Write-Host ""
 Write-Host "============================================================================"

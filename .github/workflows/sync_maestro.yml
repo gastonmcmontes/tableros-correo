@@ -1,9 +1,9 @@
-name: Sincronizacion Automatica 24/7 con SharePoint
+name: Sincronizacion Automatica SharePoint 24/7 (PBA y Nacional)
 
 on:
   schedule:
-    # Corre cada 1 hora automáticamente en la nube (24/7 sin PC encendida)
-    - cron: '0 * * * *'
+    # Se despierta automáticamente a las 12:30 hs, 13:30 hs y 14:30 hs (Hora Argentina UTC-3 -> 15:30, 16:30, 17:30 UTC)
+    - cron: '30 15,16,17 * * *'
   workflow_dispatch: # Permite ejecutarlo manualmente desde GitHub cuando se desee
 
 permissions:
@@ -15,30 +15,23 @@ jobs:
     steps:
       - name: Clonar repositorio
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Configurar Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20
 
-      - name: Sincronizar PBA en vivo contra SharePoint
+      - name: Sincronizar PBA y Nacional en vivo contra SharePoint
         shell: powershell
         run: |
           powershell -NoProfile -ExecutionPolicy Bypass -File .\sync_maestro_sharepoint.ps1
 
-      - name: Sincronizar Nacional en vivo contra SharePoint
-        shell: powershell
-        run: |
-          cd nacional
-          powershell -NoProfile -ExecutionPolicy Bypass -File .\sync_maestro_sharepoint.ps1
-          Copy-Item "data.json" "..\data_nacional.json" -Force
-          Copy-Item "Tablero_Nacional.html" "..\Tablero_Nacional.html" -Force
-          cd ..
-
-      - name: Guardar y publicar datos actualizados
+      - name: Guardar y publicar datos actualizados a GitHub
         shell: bash
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add data.json data_nacional.json data.js Tablero_PBA.html Tablero_Nacional.html live_maestro_summary.json nacional/
-          git diff --staged --quiet || (git commit -m "Auto-sync PBA y Nacional en vivo [skip ci]" && git push)
+          git add data.json data_nacional.json data.js Tablero_PBA.html Tablero_Nacional.html live_maestro_summary.json maestro_meta.json nacional/ data_source/
+          git diff --staged --quiet || (git commit -m "Auto-sync oficial PBA y Nacional desde SharePoint [skip ci]" && git push)

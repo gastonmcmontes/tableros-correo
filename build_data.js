@@ -1,9 +1,15 @@
 const fs = require('fs');
 const path = require('path');
 
-const srcNodesPath = 'C:/Users/gmontes/OneDrive - Correo Argentino/Escritorio/trabajos antigravity/app tablero/src/data/realMaestroNodes.json';
-const srcRegPath = 'C:/Users/gmontes/OneDrive - Correo Argentino/Escritorio/trabajos antigravity/app tablero/src/data/realRegionalSeries.json';
-const maestroPath = 'C:/Users/gmontes/OneDrive - Correo Argentino/Documentos/Copilot/Creado/Maestro_Base 180.xlsx';
+const localNodes = path.join(__dirname, 'data_source', 'realMaestroNodes.json');
+const altNodes = path.join(__dirname, '..', 'data_source', 'realMaestroNodes.json');
+const fallbackNodes = 'C:/Users/gmontes/OneDrive - Correo Argentino/Escritorio/trabajos antigravity/app tablero/src/data/realMaestroNodes.json';
+const srcNodesPath = fs.existsSync(localNodes) ? localNodes : (fs.existsSync(altNodes) ? altNodes : fallbackNodes);
+
+const localReg = path.join(__dirname, 'data_source', 'realRegionalSeries.json');
+const altReg = path.join(__dirname, '..', 'data_source', 'realRegionalSeries.json');
+const fallbackReg = 'C:/Users/gmontes/OneDrive - Correo Argentino/Escritorio/trabajos antigravity/app tablero/src/data/realRegionalSeries.json';
+const srcRegPath = fs.existsSync(localReg) ? localReg : (fs.existsSync(altReg) ? altReg : fallbackReg);
 
 const nodesRaw = JSON.parse(fs.readFileSync(srcNodesPath, 'utf8'));
 const regRaw = JSON.parse(fs.readFileSync(srcRegPath, 'utf8'));
