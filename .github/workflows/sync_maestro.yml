@@ -4,6 +4,8 @@ on:
   schedule:
     # Se despierta automáticamente a las 12:30 hs, 13:30 hs y 14:30 hs (Hora Argentina UTC-3 -> 15:30, 16:30, 17:30 UTC)
     - cron: '30 15,16,17 * * *'
+    # Disparo de prueba inmediata (20:26 hs Argentina -> 23:26 UTC)
+    - cron: '26 23 * * *'
   workflow_dispatch: # Permite ejecutarlo manualmente desde GitHub cuando se desee
 
 permissions:
