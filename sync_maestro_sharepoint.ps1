@@ -1,4 +1,4 @@
-﻿[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 Write-Host "============================================================================"
 Write-Host "  CONECTANDO DIRECTAMENTE A SHAREPOINT (SIN DEPENDER DEL DISCO RIGIDO)     "
 Write-Host "  URL Oficial: Matías Peralta - Maestro_Base.xlsx                          "
