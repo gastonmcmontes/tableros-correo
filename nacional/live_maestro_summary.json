@@ -11,11 +11,11 @@
                                    "expreso":  21172,
                                    "sla_paqar":  96.37,
                                    "fv_paqar":  87,
-                                   "sla_clasico":  97.73,
+                                   "sla_clasico":  0,
                                    "sla_expreso":  63.1,
                                    "fv_expreso":  88.06,
-                                   "sla_pas":  89.17,
-                                   "fv_pas":  63.22
+                                   "sla_pas":  91.72,
+                                   "fv_pas":  61.25
                                },
                 "SUR":  {
                             "total_piezas":  261636,
@@ -24,11 +24,11 @@
                             "expreso":  4430,
                             "sla_paqar":  92.77,
                             "fv_paqar":  84.02,
-                            "sla_clasico":  93.59,
+                            "sla_clasico":  0,
                             "sla_expreso":  48.78,
                             "fv_expreso":  88.46,
-                            "sla_pas":  84.51,
-                            "fv_pas":  64.91
+                            "sla_pas":  86.22,
+                            "fv_pas":  60.4
                         },
                 "PBA":  {
                             "total_piezas":  466589,
@@ -37,24 +37,24 @@
                             "expreso":  19912,
                             "sla_paqar":  97.45,
                             "fv_paqar":  88.76,
-                            "sla_clasico":  98.38,
+                            "sla_clasico":  0,
                             "sla_expreso":  80.18,
                             "fv_expreso":  85.39,
-                            "sla_pas":  83.18,
-                            "fv_pas":  68.65
+                            "sla_pas":  90.74,
+                            "fv_pas":  65.22
                         },
                 "NACIONAL":  {
-                                 "total_piezas":  1978840,
+                                 "total_piezas":  2235175,
                                  "paquetes":  1978840,
-                                 "cartas":  0,
+                                 "cartas":  256335,
                                  "expreso":  90742,
                                  "sla_paqar":  96,
                                  "fv_paqar":  87.69,
-                                 "sla_clasico":  97.41,
+                                 "sla_clasico":  0,
                                  "sla_expreso":  66.59,
                                  "fv_expreso":  85.89,
-                                 "sla_pas":  0,
-                                 "fv_pas":  0
+                                 "sla_pas":  93.33,
+                                 "fv_pas":  62.4
                              },
                 "METRO":  {
                               "total_piezas":  700427,
@@ -63,11 +63,11 @@
                               "expreso":  40049,
                               "sla_paqar":  96.01,
                               "fv_paqar":  88.4,
-                              "sla_clasico":  98.41,
+                              "sla_clasico":  0,
                               "sla_expreso":  64.28,
                               "fv_expreso":  84.4,
-                              "sla_pas":  91.48,
-                              "fv_pas":  64.57
+                              "sla_pas":  95.94,
+                              "fv_pas":  61.37
                           },
                 "CUYO_NOA":  {
                                  "total_piezas":  250713,
@@ -76,11 +76,11 @@
                                  "expreso":  5175,
                                  "sla_paqar":  96.08,
                                  "fv_paqar":  89.18,
-                                 "sla_clasico":  96.84,
+                                 "sla_clasico":  0,
                                  "sla_expreso":  61.68,
                                  "fv_expreso":  86.01,
-                                 "sla_pas":  93.11,
-                                 "fv_pas":  64.21
+                                 "sla_pas":  94.19,
+                                 "fv_pas":  59.96
                              }
             },
     "dia":  {
@@ -91,11 +91,11 @@
                                    "expreso":  1149,
                                    "sla_paqar":  96.11,
                                    "fv_paqar":  86.15,
-                                   "sla_clasico":  97.63,
+                                   "sla_clasico":  0,
                                    "sla_expreso":  59.62,
                                    "fv_expreso":  84.08,
-                                   "sla_pas":  90.61,
-                                   "fv_pas":  63.87
+                                   "sla_pas":  95.62,
+                                   "fv_pas":  53.67
                                },
                 "SUR":  {
                             "total_piezas":  13911,
@@ -104,11 +104,11 @@
                             "expreso":  236,
                             "sla_paqar":  91.2,
                             "fv_paqar":  83.98,
-                            "sla_clasico":  92.04,
+                            "sla_clasico":  0,
                             "sla_expreso":  45.76,
                             "fv_expreso":  91.94,
-                            "sla_pas":  89.72,
-                            "fv_pas":  71.48
+                            "sla_pas":  97.01,
+                            "fv_pas":  62.95
                         },
                 "PBA":  {
                             "total_piezas":  25992,
@@ -117,24 +117,24 @@
                             "expreso":  988,
                             "sla_paqar":  97.13,
                             "fv_paqar":  88.84,
-                            "sla_clasico":  98.23,
+                            "sla_clasico":  0,
                             "sla_expreso":  75,
                             "fv_expreso":  84.91,
-                            "sla_pas":  86.69,
-                            "fv_pas":  73.36
+                            "sla_pas":  90.22,
+                            "fv_pas":  65.67
                         },
                 "NACIONAL":  {
-                                 "total_piezas":  104614,
+                                 "total_piezas":  123567,
                                  "paquetes":  104614,
-                                 "cartas":  0,
+                                 "cartas":  18953,
                                  "expreso":  5011,
                                  "sla_paqar":  95.38,
                                  "fv_paqar":  87.5,
-                                 "sla_clasico":  97.11,
+                                 "sla_clasico":  0,
                                  "sla_expreso":  60.99,
                                  "fv_expreso":  85.56,
-                                 "sla_pas":  0,
-                                 "fv_pas":  0
+                                 "sla_pas":  93.73,
+                                 "fv_pas":  60.3
                              },
                 "METRO":  {
                               "total_piezas":  38750,
@@ -143,11 +143,11 @@
                               "expreso":  2345,
                               "sla_paqar":  95.09,
                               "fv_paqar":  88.04,
-                              "sla_clasico":  98.32,
+                              "sla_clasico":  0,
                               "sla_expreso":  57.36,
                               "fv_expreso":  87.35,
-                              "sla_pas":  90.27,
-                              "fv_pas":  69.02
+                              "sla_pas":  94.7,
+                              "fv_pas":  58.79
                           },
                 "CUYO_NOA":  {
                                  "total_piezas":  14004,
@@ -156,52 +156,195 @@
                                  "expreso":  292,
                                  "sla_paqar":  95.81,
                                  "fv_paqar":  89.97,
-                                 "sla_clasico":  96.67,
+                                 "sla_clasico":  0,
                                  "sla_expreso":  60.27,
                                  "fv_expreso":  77.55,
-                                 "sla_pas":  91.77,
-                                 "fv_pas":  71.89
+                                 "sla_pas":  94.84,
+                                 "fv_pas":  59.18
                              }
             },
     "nodes_mes":  {
-                      "PER":  {
-                                  "total_piezas":  97456,
-                                  "paquetes":  82220,
-                                  "cartas":  15236,
-                                  "expreso":  6102,
-                                  "sla_paqar":  97.87,
-                                  "fv_paqar":  88.75,
-                                  "sla_clasico":  98.71,
-                                  "sla_expreso":  87.33,
-                                  "fv_expreso":  83.78,
-                                  "sla_pas":  91.89,
-                                  "fv_pas":  68.14
+                      "SDE":  {
+                                  "total_piezas":  27717,
+                                  "paquetes":  27275,
+                                  "cartas":  442,
+                                  "expreso":  399,
+                                  "sla_paqar":  97.48,
+                                  "fv_paqar":  93.15,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  61.9,
+                                  "fv_expreso":  93.82,
+                                  "sla_pas":  93.67,
+                                  "fv_pas":  61.54
                               },
-                      "MDQ":  {
-                                  "total_piezas":  83447,
-                                  "paquetes":  67798,
-                                  "cartas":  15649,
-                                  "expreso":  3180,
-                                  "sla_paqar":  97.56,
-                                  "fv_paqar":  88.07,
-                                  "sla_clasico":  98.71,
-                                  "sla_expreso":  74.21,
-                                  "fv_expreso":  81.97,
-                                  "sla_pas":  76.79,
-                                  "fv_pas":  63.73
+                      "PSS":  {
+                                  "total_piezas":  26831,
+                                  "paquetes":  25860,
+                                  "cartas":  971,
+                                  "expreso":  589,
+                                  "sla_paqar":  96.85,
+                                  "fv_paqar":  89.74,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  66.89,
+                                  "fv_expreso":  85,
+                                  "sla_pas":  96.91,
+                                  "fv_pas":  56.54
                               },
-                      "MER":  {
-                                  "total_piezas":  80880,
-                                  "paquetes":  67353,
-                                  "cartas":  13527,
-                                  "expreso":  3231,
-                                  "sla_paqar":  97.71,
-                                  "fv_paqar":  89.67,
-                                  "sla_clasico":  98.4,
-                                  "sla_expreso":  83.97,
-                                  "fv_expreso":  86.27,
-                                  "sla_pas":  86.54,
-                                  "fv_pas":  71.59
+                      "TUC":  {
+                                  "total_piezas":  37535,
+                                  "paquetes":  36185,
+                                  "cartas":  1350,
+                                  "expreso":  856,
+                                  "sla_paqar":  97.98,
+                                  "fv_paqar":  89.36,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  73.48,
+                                  "fv_expreso":  77.5,
+                                  "sla_pas":  96.22,
+                                  "fv_pas":  59.18
+                              },
+                      "RGL":  {
+                                  "total_piezas":  23489,
+                                  "paquetes":  21795,
+                                  "cartas":  1694,
+                                  "expreso":  337,
+                                  "sla_paqar":  90.92,
+                                  "fv_paqar":  90.58,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  36.2,
+                                  "fv_expreso":  93.4,
+                                  "sla_pas":  99.06,
+                                  "fv_pas":  70.13
+                              },
+                      "PRA":  {
+                                  "total_piezas":  65564,
+                                  "paquetes":  63620,
+                                  "cartas":  1944,
+                                  "expreso":  2457,
+                                  "sla_paqar":  98.41,
+                                  "fv_paqar":  88.83,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  84.7,
+                                  "fv_expreso":  91.76,
+                                  "sla_pas":  98.46,
+                                  "fv_pas":  68.26
+                              },
+                      "CRD":  {
+                                  "total_piezas":  35560,
+                                  "paquetes":  33211,
+                                  "cartas":  2349,
+                                  "expreso":  539,
+                                  "sla_paqar":  94.3,
+                                  "fv_paqar":  90.67,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  48.05,
+                                  "fv_expreso":  94.04,
+                                  "sla_pas":  98.72,
+                                  "fv_pas":  68.2
+                              },
+                      "UAQ":  {
+                                  "total_piezas":  22532,
+                                  "paquetes":  21785,
+                                  "cartas":  747,
+                                  "expreso":  426,
+                                  "sla_paqar":  96.19,
+                                  "fv_paqar":  89.33,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  43.9,
+                                  "fv_expreso":  90.07,
+                                  "sla_pas":  90.9,
+                                  "fv_pas":  61.45
+                              },
+                      "ROS":  {
+                                  "total_piezas":  105159,
+                                  "paquetes":  101559,
+                                  "cartas":  3600,
+                                  "expreso":  4707,
+                                  "sla_paqar":  94.66,
+                                  "fv_paqar":  81.48,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  54.73,
+                                  "fv_expreso":  83.11,
+                                  "sla_pas":  92.27,
+                                  "fv_pas":  59.58
+                              },
+                      "CTC":  {
+                                  "total_piezas":  7387,
+                                  "paquetes":  6838,
+                                  "cartas":  549,
+                                  "expreso":  194,
+                                  "sla_paqar":  84.73,
+                                  "fv_paqar":  91.34,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  26.29,
+                                  "fv_expreso":  88.64,
+                                  "sla_pas":  81.9,
+                                  "fv_pas":  54.1
+                              },
+                      "BRC":  {
+                                  "total_piezas":  29899,
+                                  "paquetes":  27829,
+                                  "cartas":  2070,
+                                  "expreso":  453,
+                                  "sla_paqar":  91.13,
+                                  "fv_paqar":  76.84,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  38.63,
+                                  "fv_expreso":  91.88,
+                                  "sla_pas":  94.25,
+                                  "fv_pas":  61.45
+                              },
+                      "DP3":  {
+                                  "total_piezas":  153154,
+                                  "paquetes":  125791,
+                                  "cartas":  27363,
+                                  "expreso":  6959,
+                                  "sla_paqar":  96.15,
+                                  "fv_paqar":  91.07,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  63.11,
+                                  "fv_expreso":  83.63,
+                                  "sla_pas":  95.75,
+                                  "fv_pas":  55.02
+                              },
+                      "RCU":  {
+                                  "total_piezas":  9397,
+                                  "paquetes":  9085,
+                                  "cartas":  312,
+                                  "expreso":  400,
+                                  "sla_paqar":  92.86,
+                                  "fv_paqar":  85.94,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  30,
+                                  "fv_expreso":  85.38,
+                                  "sla_pas":  66.67,
+                                  "fv_pas":  57.05
+                              },
+                      "JUJ":  {
+                                  "total_piezas":  8792,
+                                  "paquetes":  8601,
+                                  "cartas":  191,
+                                  "expreso":  194,
+                                  "sla_paqar":  95.02,
+                                  "fv_paqar":  86.18,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  35.05,
+                                  "fv_expreso":  92.93,
+                                  "sla_pas":  97.91,
+                                  "fv_pas":  52.36
+                              },
+                      "DP6":  {
+                                  "total_piezas":  92441,
+                                  "paquetes":  77467,
+                                  "cartas":  14974,
+                                  "expreso":  7088,
+                                  "sla_paqar":  95.87,
+                                  "fv_paqar":  90.72,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  66.18,
+                                  "fv_expreso":  90.88,
+                                  "sla_pas":  96.84,
+                                  "fv_pas":  66
                               },
                       "BHI":  {
                                   "total_piezas":  75461,
@@ -210,24 +353,37 @@
                                   "expreso":  2451,
                                   "sla_paqar":  97.03,
                                   "fv_paqar":  90.06,
-                                  "sla_clasico":  98.12,
+                                  "sla_clasico":  0,
                                   "sla_expreso":  69.85,
                                   "fv_expreso":  87.52,
-                                  "sla_pas":  77.2,
-                                  "fv_pas":  72.92
+                                  "sla_pas":  85.02,
+                                  "fv_pas":  68.65
                               },
-                      "RSA":  {
-                                  "total_piezas":  31045,
-                                  "paquetes":  30414,
-                                  "cartas":  631,
-                                  "expreso":  807,
-                                  "sla_paqar":  96.98,
-                                  "fv_paqar":  85.14,
-                                  "sla_clasico":  97.97,
-                                  "sla_expreso":  60.84,
-                                  "fv_expreso":  75.59,
-                                  "sla_pas":  69.19,
-                                  "fv_pas":  64.85
+                      "MER":  {
+                                  "total_piezas":  80880,
+                                  "paquetes":  67353,
+                                  "cartas":  13527,
+                                  "expreso":  3231,
+                                  "sla_paqar":  97.71,
+                                  "fv_paqar":  89.67,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  83.97,
+                                  "fv_expreso":  86.27,
+                                  "sla_pas":  92.17,
+                                  "fv_pas":  70.19
+                              },
+                      "RES":  {
+                                  "total_piezas":  49251,
+                                  "paquetes":  48019,
+                                  "cartas":  1232,
+                                  "expreso":  1074,
+                                  "sla_paqar":  96.52,
+                                  "fv_paqar":  81.57,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  72.63,
+                                  "fv_expreso":  86.29,
+                                  "sla_pas":  93.34,
+                                  "fv_pas":  55.19
                               },
                       "LPG":  {
                                   "total_piezas":  98300,
@@ -236,52 +392,416 @@
                                   "expreso":  4141,
                                   "sla_paqar":  97.22,
                                   "fv_paqar":  89.02,
-                                  "sla_clasico":  98.14,
+                                  "sla_clasico":  0,
                                   "sla_expreso":  81.14,
                                   "fv_expreso":  90.23,
-                                  "sla_pas":  91.95,
-                                  "fv_pas":  68.28
+                                  "sla_pas":  96.94,
+                                  "fv_pas":  64.94
+                              },
+                      "REL":  {
+                                  "total_piezas":  21997,
+                                  "paquetes":  20300,
+                                  "cartas":  1697,
+                                  "expreso":  363,
+                                  "sla_paqar":  96.78,
+                                  "fv_paqar":  89.16,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  63.64,
+                                  "fv_expreso":  90.13,
+                                  "sla_pas":  98,
+                                  "fv_pas":  67.41
+                              },
+                      "SLA":  {
+                                  "total_piezas":  40051,
+                                  "paquetes":  38828,
+                                  "cartas":  1223,
+                                  "expreso":  892,
+                                  "sla_paqar":  95.65,
+                                  "fv_paqar":  82.89,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  63.57,
+                                  "fv_expreso":  84.65,
+                                  "sla_pas":  95.58,
+                                  "fv_pas":  53.48
+                              },
+                      "DP4":  {
+                                  "total_piezas":  109045,
+                                  "paquetes":  83342,
+                                  "cartas":  25703,
+                                  "expreso":  6267,
+                                  "sla_paqar":  96.29,
+                                  "fv_paqar":  88,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  68.66,
+                                  "fv_expreso":  84.08,
+                                  "sla_pas":  96.73,
+                                  "fv_pas":  67.54
+                              },
+                      "COR":  {
+                                  "total_piezas":  147659,
+                                  "paquetes":  143735,
+                                  "cartas":  3924,
+                                  "expreso":  6748,
+                                  "sla_paqar":  95.85,
+                                  "fv_paqar":  88.46,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  56.19,
+                                  "fv_expreso":  88.75,
+                                  "sla_pas":  88.42,
+                                  "fv_pas":  58.13
+                              },
+                      "MDQ":  {
+                                  "total_piezas":  83447,
+                                  "paquetes":  67798,
+                                  "cartas":  15649,
+                                  "expreso":  3180,
+                                  "sla_paqar":  97.56,
+                                  "fv_paqar":  88.07,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  74.21,
+                                  "fv_expreso":  81.97,
+                                  "sla_pas":  80.55,
+                                  "fv_pas":  60.41
+                              },
+                      "PER":  {
+                                  "total_piezas":  97456,
+                                  "paquetes":  82220,
+                                  "cartas":  15236,
+                                  "expreso":  6102,
+                                  "sla_paqar":  97.87,
+                                  "fv_paqar":  88.75,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  87.33,
+                                  "fv_expreso":  83.78,
+                                  "sla_pas":  96.38,
+                                  "fv_pas":  63.5
+                              },
+                      "VMR":  {
+                                  "total_piezas":  29663,
+                                  "paquetes":  28552,
+                                  "cartas":  1111,
+                                  "expreso":  1231,
+                                  "sla_paqar":  95.83,
+                                  "fv_paqar":  89.27,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  66.04,
+                                  "fv_expreso":  88.29,
+                                  "sla_pas":  76.42,
+                                  "fv_pas":  65.35
+                              },
+                      "IRJ":  {
+                                  "total_piezas":  23790,
+                                  "paquetes":  22893,
+                                  "cartas":  897,
+                                  "expreso":  385,
+                                  "sla_paqar":  91.76,
+                                  "fv_paqar":  88.66,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  56.36,
+                                  "fv_expreso":  76.67,
+                                  "sla_pas":  84.92,
+                                  "fv_pas":  70.46
+                              },
+                      "MDZ":  {
+                                  "total_piezas":  61060,
+                                  "paquetes":  56035,
+                                  "cartas":  5025,
+                                  "expreso":  1416,
+                                  "sla_paqar":  97.83,
+                                  "fv_paqar":  89.46,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  72.6,
+                                  "fv_expreso":  87.67,
+                                  "sla_pas":  96.91,
+                                  "fv_pas":  59.5
+                              },
+                      "RSA":  {
+                                  "total_piezas":  31045,
+                                  "paquetes":  30414,
+                                  "cartas":  631,
+                                  "expreso":  807,
+                                  "sla_paqar":  96.98,
+                                  "fv_paqar":  85.14,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  60.84,
+                                  "fv_expreso":  75.59,
+                                  "sla_pas":  72.43,
+                                  "fv_pas":  65.93
+                              },
+                      "CNQ":  {
+                                  "total_piezas":  37454,
+                                  "paquetes":  36311,
+                                  "cartas":  1143,
+                                  "expreso":  784,
+                                  "sla_paqar":  98.19,
+                                  "fv_paqar":  89.62,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  67.09,
+                                  "fv_expreso":  91.95,
+                                  "sla_pas":  93.18,
+                                  "fv_pas":  57.66
+                              },
+                      "LUQ":  {
+                                  "total_piezas":  21849,
+                                  "paquetes":  20183,
+                                  "cartas":  1666,
+                                  "expreso":  413,
+                                  "sla_paqar":  95.83,
+                                  "fv_paqar":  94.75,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  47.94,
+                                  "fv_expreso":  92.8,
+                                  "sla_pas":  93.56,
+                                  "fv_pas":  62.79
+                              },
+                      "NQN":  {
+                                  "total_piezas":  134892,
+                                  "paquetes":  126257,
+                                  "cartas":  8635,
+                                  "expreso":  2496,
+                                  "sla_paqar":  94.46,
+                                  "fv_paqar":  82.04,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  54.17,
+                                  "fv_expreso":  85.51,
+                                  "sla_pas":  77.03,
+                                  "fv_pas":  55.78
+                              },
+                      "DP2":  {
+                                  "total_piezas":  225701,
+                                  "paquetes":  189069,
+                                  "cartas":  36632,
+                                  "expreso":  12260,
+                                  "sla_paqar":  95.61,
+                                  "fv_paqar":  86.38,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  59.95,
+                                  "fv_expreso":  82.82,
+                                  "sla_pas":  92.25,
+                                  "fv_pas":  55.98
+                              },
+                      "SFN":  {
+                                  "total_piezas":  84808,
+                                  "paquetes":  82667,
+                                  "cartas":  2141,
+                                  "expreso":  3182,
+                                  "sla_paqar":  97.35,
+                                  "fv_paqar":  91.1,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  71.59,
+                                  "fv_expreso":  91.67,
+                                  "sla_pas":  98.27,
+                                  "fv_pas":  69.41
+                              },
+                      "USH":  {
+                                  "total_piezas":  15799,
+                                  "paquetes":  14511,
+                                  "cartas":  1288,
+                                  "expreso":  242,
+                                  "sla_paqar":  74.94,
+                                  "fv_paqar":  87.1,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  9.09,
+                                  "fv_expreso":  90.18,
+                                  "sla_pas":  79.74,
+                                  "fv_pas":  53.42
+                              },
+                      "DP5":  {
+                                  "total_piezas":  120086,
+                                  "paquetes":  92699,
+                                  "cartas":  27387,
+                                  "expreso":  7475,
+                                  "sla_paqar":  96.48,
+                                  "fv_paqar":  86.33,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  67.01,
+                                  "fv_expreso":  82.31,
+                                  "sla_pas":  99.82,
+                                  "fv_pas":  66.62
                               }
                   },
     "nodes_dia":  {
-                      "PER":  {
-                                  "total_piezas":  5719,
-                                  "paquetes":  4429,
-                                  "cartas":  1290,
-                                  "expreso":  312,
-                                  "sla_paqar":  97.99,
-                                  "fv_paqar":  87.92,
-                                  "sla_clasico":  98.71,
-                                  "sla_expreso":  88.46,
-                                  "fv_expreso":  88.16,
-                                  "sla_pas":  93.79,
-                                  "fv_pas":  66.08
+                      "SDE":  {
+                                  "total_piezas":  1476,
+                                  "paquetes":  1410,
+                                  "cartas":  66,
+                                  "expreso":  20,
+                                  "sla_paqar":  93.62,
+                                  "fv_paqar":  91.12,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  70,
+                                  "fv_expreso":  80,
+                                  "sla_pas":  98.48,
+                                  "fv_pas":  62.12
                               },
-                      "MDQ":  {
-                                  "total_piezas":  4330,
-                                  "paquetes":  3600,
-                                  "cartas":  730,
-                                  "expreso":  165,
-                                  "sla_paqar":  96.61,
-                                  "fv_paqar":  88.26,
-                                  "sla_clasico":  98.11,
-                                  "sla_expreso":  65.45,
-                                  "fv_expreso":  73.97,
-                                  "sla_pas":  81.84,
-                                  "fv_pas":  68.26
+                      "PSS":  {
+                                  "total_piezas":  1496,
+                                  "paquetes":  1409,
+                                  "cartas":  87,
+                                  "expreso":  41,
+                                  "sla_paqar":  98.37,
+                                  "fv_paqar":  90.5,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  68.29,
+                                  "fv_expreso":  90,
+                                  "sla_pas":  97.7,
+                                  "fv_pas":  55.17
                               },
-                      "MER":  {
-                                  "total_piezas":  4266,
-                                  "paquetes":  3653,
-                                  "cartas":  613,
-                                  "expreso":  169,
-                                  "sla_paqar":  97.26,
-                                  "fv_paqar":  90.29,
-                                  "sla_clasico":  98.19,
-                                  "sla_expreso":  78.11,
-                                  "fv_expreso":  96.63,
-                                  "sla_pas":  81.14,
-                                  "fv_pas":  72.59
+                      "TUC":  {
+                                  "total_piezas":  2075,
+                                  "paquetes":  1870,
+                                  "cartas":  205,
+                                  "expreso":  56,
+                                  "sla_paqar":  97.91,
+                                  "fv_paqar":  88.51,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  83.93,
+                                  "fv_expreso":  30.43,
+                                  "sla_pas":  98.54,
+                                  "fv_pas":  68.29
+                              },
+                      "RGL":  {
+                                  "total_piezas":  1368,
+                                  "paquetes":  1229,
+                                  "cartas":  139,
+                                  "expreso":  15,
+                                  "sla_paqar":  96.01,
+                                  "fv_paqar":  91.56,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  46.67,
+                                  "fv_expreso":  100,
+                                  "sla_pas":  99.28,
+                                  "fv_pas":  75.54
+                              },
+                      "PRA":  {
+                                  "total_piezas":  3760,
+                                  "paquetes":  3446,
+                                  "cartas":  314,
+                                  "expreso":  127,
+                                  "sla_paqar":  98.52,
+                                  "fv_paqar":  87.75,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  81.1,
+                                  "fv_expreso":  89.36,
+                                  "sla_pas":  100,
+                                  "fv_pas":  58.92
+                              },
+                      "CRD":  {
+                                  "total_piezas":  1914,
+                                  "paquetes":  1715,
+                                  "cartas":  199,
+                                  "expreso":  25,
+                                  "sla_paqar":  96.38,
+                                  "fv_paqar":  89.77,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  40,
+                                  "fv_expreso":  100,
+                                  "sla_pas":  100,
+                                  "fv_pas":  71.36
+                              },
+                      "UAQ":  {
+                                  "total_piezas":  1203,
+                                  "paquetes":  1105,
+                                  "cartas":  98,
+                                  "expreso":  27,
+                                  "sla_paqar":  95.84,
+                                  "fv_paqar":  88.57,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  37.04,
+                                  "fv_expreso":  85.71,
+                                  "sla_pas":  95.92,
+                                  "fv_pas":  65.31
+                              },
+                      "ROS":  {
+                                  "total_piezas":  5570,
+                                  "paquetes":  5153,
+                                  "cartas":  417,
+                                  "expreso":  240,
+                                  "sla_paqar":  93.54,
+                                  "fv_paqar":  80.95,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  46.67,
+                                  "fv_expreso":  76.39,
+                                  "sla_pas":  98.32,
+                                  "fv_pas":  56.83
+                              },
+                      "CTC":  {
+                                  "total_piezas":  408,
+                                  "paquetes":  341,
+                                  "cartas":  67,
+                                  "expreso":  16,
+                                  "sla_paqar":  95.6,
+                                  "fv_paqar":  96.49,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  31.25,
+                                  "fv_expreso":  100,
+                                  "sla_pas":  28.36,
+                                  "fv_pas":  28.36
+                              },
+                      "BRC":  {
+                                  "total_piezas":  1560,
+                                  "paquetes":  1515,
+                                  "cartas":  45,
+                                  "expreso":  21,
+                                  "sla_paqar":  94.98,
+                                  "fv_paqar":  73.16,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  47.62,
+                                  "fv_expreso":  100,
+                                  "sla_pas":  91.11,
+                                  "fv_pas":  64.45
+                              },
+                      "DP3":  {
+                                  "total_piezas":  8673,
+                                  "paquetes":  6456,
+                                  "cartas":  2217,
+                                  "expreso":  394,
+                                  "sla_paqar":  94.86,
+                                  "fv_paqar":  89.37,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  57.36,
+                                  "fv_expreso":  86.11,
+                                  "sla_pas":  94.22,
+                                  "fv_pas":  48.53
+                              },
+                      "RCU":  {
+                                  "total_piezas":  522,
+                                  "paquetes":  473,
+                                  "cartas":  49,
+                                  "expreso":  24,
+                                  "sla_paqar":  94.29,
+                                  "fv_paqar":  86.76,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  33.33,
+                                  "fv_expreso":  100,
+                                  "sla_pas":  48.98,
+                                  "fv_pas":  55.1
+                              },
+                      "JUJ":  {
+                                  "total_piezas":  398,
+                                  "paquetes":  369,
+                                  "cartas":  29,
+                                  "expreso":  13,
+                                  "sla_paqar":  92.95,
+                                  "fv_paqar":  85.54,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  23.08,
+                                  "fv_expreso":  0,
+                                  "sla_pas":  100,
+                                  "fv_pas":  51.72
+                              },
+                      "DP6":  {
+                                  "total_piezas":  5085,
+                                  "paquetes":  3928,
+                                  "cartas":  1157,
+                                  "expreso":  399,
+                                  "sla_paqar":  94.04,
+                                  "fv_paqar":  90.93,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  58.65,
+                                  "fv_expreso":  94.23,
+                                  "sla_pas":  96.8,
+                                  "fv_pas":  62.32
                               },
                       "BHI":  {
                                   "total_piezas":  4288,
@@ -290,24 +810,37 @@
                                   "expreso":  125,
                                   "sla_paqar":  95.84,
                                   "fv_paqar":  90.18,
-                                  "sla_clasico":  97.48,
+                                  "sla_clasico":  0,
                                   "sla_expreso":  53.6,
                                   "fv_expreso":  75.56,
-                                  "sla_pas":  88.76,
-                                  "fv_pas":  82.63
+                                  "sla_pas":  88.36,
+                                  "fv_pas":  70.26
                               },
-                      "RSA":  {
-                                  "total_piezas":  1752,
-                                  "paquetes":  1709,
-                                  "cartas":  43,
-                                  "expreso":  50,
-                                  "sla_paqar":  96.78,
-                                  "fv_paqar":  86.95,
-                                  "sla_clasico":  98.07,
-                                  "sla_expreso":  54,
-                                  "fv_expreso":  63.64,
-                                  "sla_pas":  76.19,
-                                  "fv_pas":  70.27
+                      "MER":  {
+                                  "total_piezas":  4266,
+                                  "paquetes":  3653,
+                                  "cartas":  613,
+                                  "expreso":  169,
+                                  "sla_paqar":  97.26,
+                                  "fv_paqar":  90.29,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  78.11,
+                                  "fv_expreso":  96.63,
+                                  "sla_pas":  78.84,
+                                  "fv_pas":  63.3
+                              },
+                      "RES":  {
+                                  "total_piezas":  2829,
+                                  "paquetes":  2652,
+                                  "cartas":  177,
+                                  "expreso":  59,
+                                  "sla_paqar":  96.04,
+                                  "fv_paqar":  82.62,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  61.02,
+                                  "fv_expreso":  100,
+                                  "sla_pas":  90.4,
+                                  "fv_pas":  50.85
                               },
                       "LPG":  {
                                   "total_piezas":  5637,
@@ -316,11 +849,232 @@
                                   "expreso":  167,
                                   "sla_paqar":  97.74,
                                   "fv_paqar":  88.86,
-                                  "sla_clasico":  98.55,
+                                  "sla_clasico":  0,
                                   "sla_expreso":  78.44,
                                   "fv_expreso":  83.78,
-                                  "sla_pas":  93.04,
-                                  "fv_pas":  77.13
+                                  "sla_pas":  95.37,
+                                  "fv_pas":  63.98
+                              },
+                      "REL":  {
+                                  "total_piezas":  1224,
+                                  "paquetes":  1135,
+                                  "cartas":  89,
+                                  "expreso":  16,
+                                  "sla_paqar":  97.36,
+                                  "fv_paqar":  91.77,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  56.25,
+                                  "fv_expreso":  100,
+                                  "sla_pas":  100,
+                                  "fv_pas":  58.43
+                              },
+                      "SLA":  {
+                                  "total_piezas":  2231,
+                                  "paquetes":  2028,
+                                  "cartas":  203,
+                                  "expreso":  60,
+                                  "sla_paqar":  94.77,
+                                  "fv_paqar":  85.63,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  68.33,
+                                  "fv_expreso":  90.91,
+                                  "sla_pas":  99.01,
+                                  "fv_pas":  47.78
+                              },
+                      "DP4":  {
+                                  "total_piezas":  6181,
+                                  "paquetes":  4567,
+                                  "cartas":  1614,
+                                  "expreso":  369,
+                                  "sla_paqar":  95.47,
+                                  "fv_paqar":  87.56,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  56.91,
+                                  "fv_expreso":  85.32,
+                                  "sla_pas":  95.66,
+                                  "fv_pas":  67.22
+                              },
+                      "COR":  {
+                                  "total_piezas":  8094,
+                                  "paquetes":  7602,
+                                  "cartas":  492,
+                                  "expreso":  377,
+                                  "sla_paqar":  94.71,
+                                  "fv_paqar":  85.8,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  51.46,
+                                  "fv_expreso":  80.17,
+                                  "sla_pas":  92.88,
+                                  "fv_pas":  44.51
+                              },
+                      "MDQ":  {
+                                  "total_piezas":  4330,
+                                  "paquetes":  3600,
+                                  "cartas":  730,
+                                  "expreso":  165,
+                                  "sla_paqar":  96.61,
+                                  "fv_paqar":  88.26,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  65.45,
+                                  "fv_expreso":  73.97,
+                                  "sla_pas":  82.33,
+                                  "fv_pas":  68.63
+                              },
+                      "PER":  {
+                                  "total_piezas":  5719,
+                                  "paquetes":  4429,
+                                  "cartas":  1290,
+                                  "expreso":  312,
+                                  "sla_paqar":  97.99,
+                                  "fv_paqar":  87.92,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  88.46,
+                                  "fv_expreso":  88.16,
+                                  "sla_pas":  95.88,
+                                  "fv_pas":  64.03
+                              },
+                      "VMR":  {
+                                  "total_piezas":  1730,
+                                  "paquetes":  1551,
+                                  "cartas":  179,
+                                  "expreso":  65,
+                                  "sla_paqar":  95.55,
+                                  "fv_paqar":  88.85,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  61.54,
+                                  "fv_expreso":  86.96,
+                                  "sla_pas":  98.88,
+                                  "fv_pas":  55.86
+                              },
+                      "IRJ":  {
+                                  "total_piezas":  1245,
+                                  "paquetes":  1154,
+                                  "cartas":  91,
+                                  "expreso":  18,
+                                  "sla_paqar":  95.67,
+                                  "fv_paqar":  89.81,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  50,
+                                  "fv_expreso":  100,
+                                  "sla_pas":  90.11,
+                                  "fv_pas":  67.03
+                              },
+                      "MDZ":  {
+                                  "total_piezas":  3755,
+                                  "paquetes":  2962,
+                                  "cartas":  793,
+                                  "expreso":  61,
+                                  "sla_paqar":  97.64,
+                                  "fv_paqar":  91.24,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  70.49,
+                                  "fv_expreso":  94.12,
+                                  "sla_pas":  99.5,
+                                  "fv_pas":  58.89
+                              },
+                      "RSA":  {
+                                  "total_piezas":  1752,
+                                  "paquetes":  1709,
+                                  "cartas":  43,
+                                  "expreso":  50,
+                                  "sla_paqar":  96.78,
+                                  "fv_paqar":  86.95,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  54,
+                                  "fv_expreso":  63.64,
+                                  "sla_pas":  81.39,
+                                  "fv_pas":  55.81
+                              },
+                      "CNQ":  {
+                                  "total_piezas":  2146,
+                                  "paquetes":  1927,
+                                  "cartas":  219,
+                                  "expreso":  53,
+                                  "sla_paqar":  98.55,
+                                  "fv_paqar":  89.31,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  64.15,
+                                  "fv_expreso":  100,
+                                  "sla_pas":  97.26,
+                                  "fv_pas":  50.68
+                              },
+                      "LUQ":  {
+                                  "total_piezas":  1213,
+                                  "paquetes":  1099,
+                                  "cartas":  114,
+                                  "expreso":  21,
+                                  "sla_paqar":  93.18,
+                                  "fv_paqar":  95.91,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  19.05,
+                                  "fv_expreso":  100,
+                                  "sla_pas":  86.84,
+                                  "fv_pas":  71.93
+                              },
+                      "NQN":  {
+                                  "total_piezas":  6868,
+                                  "paquetes":  6371,
+                                  "cartas":  497,
+                                  "expreso":  138,
+                                  "sla_paqar":  95.26,
+                                  "fv_paqar":  82.35,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  52.17,
+                                  "fv_expreso":  88.64,
+                                  "sla_pas":  95.17,
+                                  "fv_pas":  56.74
+                              },
+                      "DP2":  {
+                                  "total_piezas":  12211,
+                                  "paquetes":  9981,
+                                  "cartas":  2230,
+                                  "expreso":  703,
+                                  "sla_paqar":  95.4,
+                                  "fv_paqar":  86.4,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  55.62,
+                                  "fv_expreso":  83.94,
+                                  "sla_pas":  89.29,
+                                  "fv_pas":  53.9
+                              },
+                      "SFN":  {
+                                  "total_piezas":  4762,
+                                  "paquetes":  4505,
+                                  "cartas":  257,
+                                  "expreso":  163,
+                                  "sla_paqar":  98.25,
+                                  "fv_paqar":  90.26,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  79.75,
+                                  "fv_expreso":  86.11,
+                                  "sla_pas":  99.22,
+                                  "fv_pas":  61.87
+                              },
+                      "USH":  {
+                                  "total_piezas":  977,
+                                  "paquetes":  977,
+                                  "cartas":  0,
+                                  "expreso":  21,
+                                  "sla_paqar":  36.54,
+                                  "fv_paqar":  92.16,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  0,
+                                  "fv_expreso":  0,
+                                  "sla_pas":  0,
+                                  "fv_pas":  0
+                              },
+                      "DP5":  {
+                                  "total_piezas":  6600,
+                                  "paquetes":  4786,
+                                  "cartas":  1814,
+                                  "expreso":  480,
+                                  "sla_paqar":  95.24,
+                                  "fv_paqar":  87.49,
+                                  "sla_clasico":  0,
+                                  "sla_expreso":  59.17,
+                                  "fv_expreso":  90.07,
+                                  "sla_pas":  99.74,
+                                  "fv_pas":  67.59
                               }
                   },
     "daily_series_regions":  {
@@ -432,104 +1186,104 @@
                                                        "sla_pas":  [
                                                                        [
                                                                            "12 Nov",
-                                                                           87.02,
+                                                                           90.95,
                                                                            4662
                                                                        ],
                                                                        [
                                                                            "13 Nov",
-                                                                           85.69,
+                                                                           90.29,
                                                                            4648
                                                                        ],
                                                                        [
                                                                            "16 Nov",
-                                                                           94.88,
+                                                                           95.49,
                                                                            7751
                                                                        ],
                                                                        [
                                                                            "17 Nov",
-                                                                           93.51,
+                                                                           96.55,
                                                                            9853
                                                                        ],
                                                                        [
                                                                            "18 Nov",
-                                                                           96.93,
+                                                                           98.17,
                                                                            8477
                                                                        ],
                                                                        [
                                                                            "19 Nov",
-                                                                           95.95,
+                                                                           97.56,
                                                                            10123
                                                                        ],
                                                                        [
                                                                            "20 Nov",
-                                                                           96.26,
+                                                                           97.57,
                                                                            10591
                                                                        ],
                                                                        [
                                                                            "24 Nov",
-                                                                           91.75,
+                                                                           96.17,
                                                                            9427
                                                                        ],
                                                                        [
                                                                            "25 Nov",
-                                                                           91.36,
+                                                                           96.26,
                                                                            10554
                                                                        ],
                                                                        [
                                                                            "26 Nov",
-                                                                           90.27,
+                                                                           94.7,
                                                                            9032
                                                                        ]
                                                                    ],
                                                        "fv_pas":  [
                                                                       [
                                                                           "12 Nov",
-                                                                          65.86,
+                                                                          60.34,
                                                                           4662
                                                                       ],
                                                                       [
                                                                           "13 Nov",
-                                                                          61.48,
+                                                                          61.58,
                                                                           4648
                                                                       ],
                                                                       [
                                                                           "16 Nov",
-                                                                          68.32,
+                                                                          60.95,
                                                                           7751
                                                                       ],
                                                                       [
                                                                           "17 Nov",
-                                                                          62.6,
+                                                                          59.95,
                                                                           9853
                                                                       ],
                                                                       [
                                                                           "18 Nov",
-                                                                          67.03,
+                                                                          62.31,
                                                                           8477
                                                                       ],
                                                                       [
                                                                           "19 Nov",
-                                                                          67.77,
+                                                                          62.31,
                                                                           10123
                                                                       ],
                                                                       [
                                                                           "20 Nov",
-                                                                          68.2,
+                                                                          59.97,
                                                                           10591
                                                                       ],
                                                                       [
                                                                           "24 Nov",
-                                                                          65.63,
+                                                                          62.88,
                                                                           9427
                                                                       ],
                                                                       [
                                                                           "25 Nov",
-                                                                          59.59,
+                                                                          59.06,
                                                                           10554
                                                                       ],
                                                                       [
                                                                           "26 Nov",
-                                                                          69.02,
+                                                                          58.79,
                                                                           9032
                                                                       ]
                                                                   ],
@@ -746,104 +1500,104 @@
                                                     "sla_pas":  [
                                                                     [
                                                                         "12 Nov",
-                                                                        80.24,
+                                                                        86.4,
                                                                         684
                                                                     ],
                                                                     [
                                                                         "13 Nov",
-                                                                        88.35,
+                                                                        90.8,
                                                                         609
                                                                     ],
                                                                     [
                                                                         "16 Nov",
-                                                                        89.43,
+                                                                        87.23,
                                                                         470
                                                                     ],
                                                                     [
                                                                         "17 Nov",
-                                                                        88.8,
+                                                                        95.63,
                                                                         1213
                                                                     ],
                                                                     [
                                                                         "18 Nov",
-                                                                        91.59,
+                                                                        95.99,
                                                                         997
                                                                     ],
                                                                     [
                                                                         "19 Nov",
-                                                                        92.59,
+                                                                        91.03,
                                                                         948
                                                                     ],
                                                                     [
                                                                         "20 Nov",
-                                                                        91.16,
+                                                                        91.11,
                                                                         979
                                                                     ],
                                                                     [
                                                                         "24 Nov",
-                                                                        87.88,
+                                                                        90.84,
                                                                         895
                                                                     ],
                                                                     [
                                                                         "25 Nov",
-                                                                        91.89,
+                                                                        92.75,
                                                                         1117
                                                                     ],
                                                                     [
                                                                         "26 Nov",
-                                                                        90.61,
+                                                                        95.62,
                                                                         2191
                                                                     ]
                                                                 ],
                                                     "fv_pas":  [
                                                                    [
                                                                        "12 Nov",
-                                                                       65.85,
+                                                                       68.57,
                                                                        684
                                                                    ],
                                                                    [
                                                                        "13 Nov",
-                                                                       74.25,
+                                                                       66.99,
                                                                        609
                                                                    ],
                                                                    [
                                                                        "16 Nov",
-                                                                       69.23,
+                                                                       73.19,
                                                                        470
                                                                    ],
                                                                    [
                                                                        "17 Nov",
-                                                                       56.96,
+                                                                       63.56,
                                                                        1213
                                                                    ],
                                                                    [
                                                                        "18 Nov",
-                                                                       60.97,
+                                                                       60.68,
                                                                        997
                                                                    ],
                                                                    [
                                                                        "19 Nov",
-                                                                       71.39,
+                                                                       64.13,
                                                                        948
                                                                    ],
                                                                    [
                                                                        "20 Nov",
-                                                                       63.22,
+                                                                       59.35,
                                                                        979
                                                                    ],
                                                                    [
                                                                        "24 Nov",
-                                                                       58.53,
+                                                                       61.79,
                                                                        895
                                                                    ],
                                                                    [
                                                                        "25 Nov",
-                                                                       64.24,
+                                                                       61.41,
                                                                        1117
                                                                    ],
                                                                    [
                                                                        "26 Nov",
-                                                                       63.87,
+                                                                       53.67,
                                                                        2191
                                                                    ]
                                                                ],
@@ -1060,104 +1814,104 @@
                                              "sla_pas":  [
                                                              [
                                                                  "12 Nov",
-                                                                 84.81,
+                                                                 91.15,
                                                                  1040
                                                              ],
                                                              [
                                                                  "13 Nov",
-                                                                 84.94,
+                                                                 81.24,
                                                                  854
                                                              ],
                                                              [
                                                                  "16 Nov",
-                                                                 80.46,
+                                                                 77.76,
                                                                  571
                                                              ],
                                                              [
                                                                  "17 Nov",
-                                                                 80.88,
+                                                                 73.43,
                                                                  779
                                                              ],
                                                              [
                                                                  "18 Nov",
-                                                                 88.42,
+                                                                 87.18,
                                                                  1084
                                                              ],
                                                              [
                                                                  "19 Nov",
-                                                                 81.6,
+                                                                 83.2,
                                                                  1250
                                                              ],
                                                              [
                                                                  "20 Nov",
-                                                                 89.81,
+                                                                 84.31,
                                                                  1230
                                                              ],
                                                              [
                                                                  "24 Nov",
-                                                                 93.48,
+                                                                 91.74,
                                                                  920
                                                              ],
                                                              [
                                                                  "25 Nov",
-                                                                 89.27,
+                                                                 90.86,
                                                                  1674
                                                              ],
                                                              [
                                                                  "26 Nov",
-                                                                 89.72,
+                                                                 97.01,
                                                                  969
                                                              ]
                                                          ],
                                              "fv_pas":  [
                                                             [
                                                                 "12 Nov",
-                                                                66.8,
+                                                                57.4,
                                                                 1040
                                                             ],
                                                             [
                                                                 "13 Nov",
-                                                                65.33,
+                                                                62.65,
                                                                 854
                                                             ],
                                                             [
                                                                 "16 Nov",
-                                                                72.12,
+                                                                68.13,
                                                                 571
                                                             ],
                                                             [
                                                                 "17 Nov",
-                                                                57.12,
+                                                                55.71,
                                                                 779
                                                             ],
                                                             [
                                                                 "18 Nov",
-                                                                73.09,
+                                                                67.71,
                                                                 1084
                                                             ],
                                                             [
                                                                 "19 Nov",
-                                                                63.16,
+                                                                55.12,
                                                                 1250
                                                             ],
                                                             [
                                                                 "20 Nov",
-                                                                71.04,
+                                                                61.14,
                                                                 1230
                                                             ],
                                                             [
                                                                 "24 Nov",
-                                                                71.49,
+                                                                58.59,
                                                                 920
                                                             ],
                                                             [
                                                                 "25 Nov",
-                                                                63.98,
+                                                                64.93,
                                                                 1674
                                                             ],
                                                             [
                                                                 "26 Nov",
-                                                                71.48,
+                                                                62.95,
                                                                 969
                                                             ]
                                                         ],
@@ -1374,104 +2128,104 @@
                                              "sla_pas":  [
                                                              [
                                                                  "12 Nov",
-                                                                 70.21,
+                                                                 80.07,
                                                                  3337
                                                              ],
                                                              [
                                                                  "13 Nov",
-                                                                 76.64,
+                                                                 79.15,
                                                                  2451
                                                              ],
                                                              [
                                                                  "16 Nov",
-                                                                 81.43,
+                                                                 90.36,
                                                                  3401
                                                              ],
                                                              [
                                                                  "17 Nov",
-                                                                 82.28,
+                                                                 92.32,
                                                                  3500
                                                              ],
                                                              [
                                                                  "18 Nov",
-                                                                 89.73,
+                                                                 95.35,
                                                                  5246
                                                              ],
                                                              [
                                                                  "19 Nov",
-                                                                 89.09,
+                                                                 94.78,
                                                                  6608
                                                              ],
                                                              [
                                                                  "20 Nov",
-                                                                 89.64,
+                                                                 91.71,
                                                                  6279
                                                              ],
                                                              [
                                                                  "24 Nov",
-                                                                 84.82,
+                                                                 91.13,
                                                                  5569
                                                              ],
                                                              [
                                                                  "25 Nov",
-                                                                 87.99,
+                                                                 93.37,
                                                                  5728
                                                              ],
                                                              [
                                                                  "26 Nov",
-                                                                 86.69,
+                                                                 90.22,
                                                                  5095
                                                              ]
                                                          ],
                                              "fv_pas":  [
                                                             [
                                                                 "12 Nov",
-                                                                68.89,
+                                                                65.18,
                                                                 3337
                                                             ],
                                                             [
                                                                 "13 Nov",
-                                                                68.94,
+                                                                63.57,
                                                                 2451
                                                             ],
                                                             [
                                                                 "16 Nov",
-                                                                71.11,
+                                                                67.07,
                                                                 3401
                                                             ],
                                                             [
                                                                 "17 Nov",
-                                                                67.83,
+                                                                67.54,
                                                                 3500
                                                             ],
                                                             [
                                                                 "18 Nov",
-                                                                70.29,
+                                                                67.44,
                                                                 5246
                                                             ],
                                                             [
                                                                 "19 Nov",
-                                                                69.28,
+                                                                66.63,
                                                                 6608
                                                             ],
                                                             [
                                                                 "20 Nov",
-                                                                68.21,
+                                                                65.65,
                                                                 6279
                                                             ],
                                                             [
                                                                 "24 Nov",
-                                                                68.14,
+                                                                65.52,
                                                                 5569
                                                             ],
                                                             [
                                                                 "25 Nov",
-                                                                66.45,
+                                                                65.82,
                                                                 5728
                                                             ],
                                                             [
                                                                 "26 Nov",
-                                                                73.36,
+                                                                65.67,
                                                                 5095
                                                             ]
                                                         ],
@@ -1688,105 +2442,105 @@
                                                   "sla_pas":  [
                                                                   [
                                                                       "12 Nov",
-                                                                      null,
-                                                                      0
+                                                                      87.01,
+                                                                      9977
                                                                   ],
                                                                   [
                                                                       "13 Nov",
-                                                                      null,
-                                                                      0
+                                                                      86.61,
+                                                                      9108
                                                                   ],
                                                                   [
                                                                       "16 Nov",
-                                                                      null,
-                                                                      0
+                                                                      92.95,
+                                                                      12529
                                                                   ],
                                                                   [
                                                                       "17 Nov",
-                                                                      null,
-                                                                      0
+                                                                      94.37,
+                                                                      16185
                                                                   ],
                                                                   [
                                                                       "18 Nov",
-                                                                      null,
-                                                                      0
+                                                                      96.39,
+                                                                      16597
                                                                   ],
                                                                   [
                                                                       "19 Nov",
-                                                                      null,
-                                                                      0
+                                                                      95.3,
+                                                                      19614
                                                                   ],
                                                                   [
                                                                       "20 Nov",
-                                                                      null,
-                                                                      0
+                                                                      94.47,
+                                                                      19741
                                                                   ],
                                                                   [
                                                                       "24 Nov",
-                                                                      null,
-                                                                      0
+                                                                      94.02,
+                                                                      17609
                                                                   ],
                                                                   [
                                                                       "25 Nov",
-                                                                      null,
-                                                                      0
+                                                                      94.58,
+                                                                      19832
                                                                   ],
                                                                   [
                                                                       "26 Nov",
-                                                                      null,
-                                                                      0
+                                                                      93.73,
+                                                                      18953
                                                                   ]
                                                               ],
                                                   "fv_pas":  [
                                                                  [
                                                                      "12 Nov",
-                                                                     null,
-                                                                     0
+                                                                     62.25,
+                                                                     9977
                                                                  ],
                                                                  [
                                                                      "13 Nov",
-                                                                     null,
-                                                                     0
+                                                                     62.48,
+                                                                     9108
                                                                  ],
                                                                  [
                                                                      "16 Nov",
-                                                                     null,
-                                                                     0
+                                                                     63.48,
+                                                                     12529
                                                                  ],
                                                                  [
                                                                      "17 Nov",
-                                                                     null,
-                                                                     0
+                                                                     61.85,
+                                                                     16185
                                                                  ],
                                                                  [
                                                                      "18 Nov",
-                                                                     null,
-                                                                     0
+                                                                     64.17,
+                                                                     16597
                                                                  ],
                                                                  [
                                                                      "19 Nov",
-                                                                     null,
-                                                                     0
+                                                                     63.54,
+                                                                     19614
                                                                  ],
                                                                  [
                                                                      "20 Nov",
-                                                                     null,
-                                                                     0
+                                                                     61.96,
+                                                                     19741
                                                                  ],
                                                                  [
                                                                      "24 Nov",
-                                                                     null,
-                                                                     0
+                                                                     63.27,
+                                                                     17609
                                                                  ],
                                                                  [
                                                                      "25 Nov",
-                                                                     null,
-                                                                     0
+                                                                     61.56,
+                                                                     19832
                                                                  ],
                                                                  [
                                                                      "26 Nov",
-                                                                     null,
-                                                                     0
+                                                                     60.3,
+                                                                     18953
                                                                  ]
                                                              ],
                                                   "sla_expreso":  [
@@ -2002,104 +2756,104 @@
                                                "sla_pas":  [
                                                                [
                                                                    "12 Nov",
-                                                                   87.02,
+                                                                   90.95,
                                                                    4662
                                                                ],
                                                                [
                                                                    "13 Nov",
-                                                                   85.69,
+                                                                   90.29,
                                                                    4648
                                                                ],
                                                                [
                                                                    "16 Nov",
-                                                                   94.88,
+                                                                   95.49,
                                                                    7751
                                                                ],
                                                                [
                                                                    "17 Nov",
-                                                                   93.51,
+                                                                   96.55,
                                                                    9853
                                                                ],
                                                                [
                                                                    "18 Nov",
-                                                                   96.93,
+                                                                   98.17,
                                                                    8477
                                                                ],
                                                                [
                                                                    "19 Nov",
-                                                                   95.95,
+                                                                   97.56,
                                                                    10123
                                                                ],
                                                                [
                                                                    "20 Nov",
-                                                                   96.26,
+                                                                   97.57,
                                                                    10591
                                                                ],
                                                                [
                                                                    "24 Nov",
-                                                                   91.75,
+                                                                   96.17,
                                                                    9427
                                                                ],
                                                                [
                                                                    "25 Nov",
-                                                                   91.36,
+                                                                   96.26,
                                                                    10554
                                                                ],
                                                                [
                                                                    "26 Nov",
-                                                                   90.27,
+                                                                   94.7,
                                                                    9032
                                                                ]
                                                            ],
                                                "fv_pas":  [
                                                               [
                                                                   "12 Nov",
-                                                                  65.86,
+                                                                  60.34,
                                                                   4662
                                                               ],
                                                               [
                                                                   "13 Nov",
-                                                                  61.48,
+                                                                  61.58,
                                                                   4648
                                                               ],
                                                               [
                                                                   "16 Nov",
-                                                                  68.32,
+                                                                  60.95,
                                                                   7751
                                                               ],
                                                               [
                                                                   "17 Nov",
-                                                                  62.6,
+                                                                  59.95,
                                                                   9853
                                                               ],
                                                               [
                                                                   "18 Nov",
-                                                                  67.03,
+                                                                  62.31,
                                                                   8477
                                                               ],
                                                               [
                                                                   "19 Nov",
-                                                                  67.77,
+                                                                  62.31,
                                                                   10123
                                                               ],
                                                               [
                                                                   "20 Nov",
-                                                                  68.2,
+                                                                  59.97,
                                                                   10591
                                                               ],
                                                               [
                                                                   "24 Nov",
-                                                                  65.63,
+                                                                  62.88,
                                                                   9427
                                                               ],
                                                               [
                                                                   "25 Nov",
-                                                                  59.59,
+                                                                  59.06,
                                                                   10554
                                                               ],
                                                               [
                                                                   "26 Nov",
-                                                                  69.02,
+                                                                  58.79,
                                                                   9032
                                                               ]
                                                           ],
@@ -2316,104 +3070,104 @@
                                                   "sla_pas":  [
                                                                   [
                                                                       "12 Nov",
-                                                                      83.47,
+                                                                      90.55,
                                                                       254
                                                                   ],
                                                                   [
                                                                       "13 Nov",
-                                                                      94.2,
+                                                                      92.48,
                                                                       546
                                                                   ],
                                                                   [
                                                                       "16 Nov",
-                                                                      90.36,
+                                                                      94.64,
                                                                       336
                                                                   ],
                                                                   [
                                                                       "17 Nov",
-                                                                      92.13,
+                                                                      94.88,
                                                                       840
                                                                   ],
                                                                   [
                                                                       "18 Nov",
-                                                                      98.46,
+                                                                      97.48,
                                                                       793
                                                                   ],
                                                                   [
                                                                       "19 Nov",
-                                                                      97.88,
+                                                                      94.89,
                                                                       685
                                                                   ],
                                                                   [
                                                                       "20 Nov",
-                                                                      93.49,
+                                                                      94.86,
                                                                       662
                                                                   ],
                                                                   [
                                                                       "24 Nov",
-                                                                      95.37,
+                                                                      94.99,
                                                                       798
                                                                   ],
                                                                   [
                                                                       "25 Nov",
-                                                                      94.98,
+                                                                      91.3,
                                                                       759
                                                                   ],
                                                                   [
                                                                       "26 Nov",
-                                                                      91.77,
+                                                                      94.84,
                                                                       1666
                                                                   ]
                                                               ],
                                                   "fv_pas":  [
                                                                  [
                                                                      "12 Nov",
-                                                                     70.35,
+                                                                     61.81,
                                                                      254
                                                                  ],
                                                                  [
                                                                      "13 Nov",
-                                                                     59.27,
+                                                                     60.07,
                                                                      546
                                                                  ],
                                                                  [
                                                                      "16 Nov",
-                                                                     56.86,
+                                                                     64.28,
                                                                      336
                                                                  ],
                                                                  [
                                                                      "17 Nov",
-                                                                     73.48,
+                                                                     63.69,
                                                                      840
                                                                  ],
                                                                  [
                                                                      "18 Nov",
-                                                                     69.17,
+                                                                     61.92,
                                                                      793
                                                                  ],
                                                                  [
                                                                      "19 Nov",
-                                                                     68.3,
+                                                                     66.28,
                                                                      685
                                                                  ],
                                                                  [
                                                                      "20 Nov",
-                                                                     71.28,
+                                                                     64.2,
                                                                      662
                                                                  ],
                                                                  [
                                                                      "24 Nov",
-                                                                     63.97,
+                                                                     59.15,
                                                                      798
                                                                  ],
                                                                  [
                                                                      "25 Nov",
-                                                                     64.32,
+                                                                     56.92,
                                                                      759
                                                                  ],
                                                                  [
                                                                      "26 Nov",
-                                                                     71.89,
+                                                                     59.18,
                                                                      1666
                                                                  ]
                                                              ],
