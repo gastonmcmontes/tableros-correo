@@ -8750,6 +8750,8 @@ window.PBA_DATA = {
       const targetVal = state.regionalChartKpi.includes('fv') ? 90.0 : 95.0;
       const validValues = values.filter(v => v !== null && v !== undefined && !isNaN(v));
       const baseMin = validValues.length ? Math.min(...validValues, targetVal) : targetVal;
+      const yMin = baseMin >= 80 ? 70 : Math.max(0, Math.floor((baseMin - 10) / 10) * 10);
+      const yMax = 105;
 
       if (regionalChart) regionalChart.destroy();
 
@@ -8788,6 +8790,7 @@ window.PBA_DATA = {
         options: {
           responsive: true,
           maintainAspectRatio: false,
+          layout: { padding: { top: 8, left: 6, right: 8, bottom: 2 } },
           plugins: {
             legend: {
               display: true,
@@ -8801,10 +8804,10 @@ window.PBA_DATA = {
           scales: {
             x: { grid: { display: false }, ticks: { color: textColor, font: { size: 10 } } },
             y: {
-              min: baseMin > 60 ? Math.floor(baseMin - 5) : 50,
-              max: 100,
+              min: yMin,
+              max: yMax,
               grid: { color: gridColor },
-              ticks: { color: textColor, font: { size: 10 }, callback: v => v + '%' }
+              ticks: { color: textColor, font: { size: 10 }, stepSize: 5, callback: v => (v <= 100 ? v + '%' : '') }
             }
           }
         }
@@ -8841,6 +8844,8 @@ window.PBA_DATA = {
 
       const validValsNode = values.filter(v => v !== null && v !== undefined && !isNaN(v));
       const baseMinNode = validValsNode.length ? Math.min(...validValsNode, targetVal) : targetVal;
+      const yMinNode = baseMinNode >= 80 ? 70 : Math.max(0, Math.floor((baseMinNode - 10) / 10) * 10);
+      const yMaxNode = 105;
 
       if (nodeChart) nodeChart.destroy();
 
@@ -8881,6 +8886,7 @@ window.PBA_DATA = {
         options: {
           responsive: true,
           maintainAspectRatio: false,
+          layout: { padding: { top: 8, left: 6, right: 8, bottom: 2 } },
           plugins: {
             legend: {
               display: true,
@@ -8894,10 +8900,10 @@ window.PBA_DATA = {
           scales: {
             x: { grid: { display: false }, ticks: { color: textColor, font: { size: 10 } } },
             y: {
-              min: baseMinNode > 50 ? Math.floor(baseMinNode - 6) : 40,
-              max: 100,
+              min: yMinNode,
+              max: yMaxNode,
               grid: { color: gridColor },
-              ticks: { color: textColor, font: { size: 10 }, callback: v => v + '%' }
+              ticks: { color: textColor, font: { size: 10 }, stepSize: 5, callback: v => (v <= 100 ? v + '%' : '') }
             }
           }
         }

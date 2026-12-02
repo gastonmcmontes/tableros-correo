@@ -42182,6 +42182,10 @@ window.NACIONAL_DATA = {
       const labels = series.map(pt => Array.isArray(pt) ? pt[0] : (pt.dateLabel || pt.label || (pt.value && Array.isArray(pt.value) ? pt.value[0] : '')));
       const dataPoints = series.map(pt => Array.isArray(pt) ? pt[1] : (pt.value !== undefined ? (Array.isArray(pt.value) ? pt.value[1] : pt.value) : null));
       const targetVal = targets[actualKey] || 95;
+      const validPts = dataPoints.filter(v => v !== null && v !== undefined && !isNaN(v));
+      const baseMin = validPts.length ? Math.min(...validPts, targetVal) : targetVal;
+      const yMin = baseMin >= 80 ? 70 : Math.max(0, Math.floor((baseMin - 10) / 10) * 10);
+      const yMax = 105;
 
       const isDark = state.theme === 'dark';
       const textColor = isDark ? '#94a3b8' : '#475569';
@@ -42218,6 +42222,7 @@ window.NACIONAL_DATA = {
         options: {
           responsive: true,
           maintainAspectRatio: false,
+          layout: { padding: { top: 8, left: 6, right: 8, bottom: 2 } },
           plugins: {
             legend: { display: false },
             tooltip: {
@@ -42232,13 +42237,14 @@ window.NACIONAL_DATA = {
               ticks: { color: textColor, font: { size: 10 } }
             },
             y: {
-              min: 40,
-              max: 105,
+              min: yMin,
+              max: yMax,
               grid: { color: gridColor },
               ticks: {
                 color: textColor,
                 font: { size: 10 },
-                callback: v => v + '%'
+                stepSize: 5,
+                callback: v => (v <= 100 ? v + '%' : '')
               }
             }
           }
@@ -42396,6 +42402,10 @@ window.NACIONAL_DATA = {
       const labels = series.map(pt => Array.isArray(pt) ? pt[0] : (pt.dateLabel || pt.label || pt.date || (pt.value && Array.isArray(pt.value) ? pt.value[0] : '')));
       const dataPoints = series.map(pt => Array.isArray(pt) ? pt[1] : (pt.value !== undefined ? (Array.isArray(pt.value) ? pt.value[1] : pt.value) : null));
       const targetVal = targets[state.nodeChartKpi] || 95;
+      const validNodePts = dataPoints.filter(v => v !== null && v !== undefined && !isNaN(v));
+      const baseMinNode = validNodePts.length ? Math.min(...validNodePts, targetVal) : targetVal;
+      const yMinNode = baseMinNode >= 80 ? 70 : Math.max(0, Math.floor((baseMinNode - 10) / 10) * 10);
+      const yMaxNode = 105;
       const periodSub = state.period === 'mes_anterior' ? 'Ene-Nov 2026' : 'Día a Día';
 
       const isDark = state.theme === 'dark';
@@ -42433,6 +42443,7 @@ window.NACIONAL_DATA = {
         options: {
           responsive: true,
           maintainAspectRatio: false,
+          layout: { padding: { top: 8, left: 6, right: 8, bottom: 2 } },
           plugins: {
             legend: { display: false },
             tooltip: {
@@ -42447,13 +42458,14 @@ window.NACIONAL_DATA = {
               ticks: { color: textColor, font: { size: 10 } }
             },
             y: {
-              min: 30,
-              max: 105,
+              min: yMinNode,
+              max: yMaxNode,
               grid: { color: gridColor },
               ticks: {
                 color: textColor,
                 font: { size: 10 },
-                callback: v => v + '%'
+                stepSize: 5,
+                callback: v => (v <= 100 ? v + '%' : '')
               }
             }
           }
