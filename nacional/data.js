@@ -1,8 +1,9 @@
 window.NACIONAL_DATA = {
   "title": "Tablero de Control Operativo Nacional",
+  "badgeLabel": "NAC",
   "scope": "República Argentina - Correo Argentino",
   "maestroLastUpload": "01/12/2026 13:28 hs",
-  "lastSyncMoment": "01/12/2026 23:22 hs",
+  "lastSyncMoment": "01/12/2026 23:26 hs",
   "lastUpdate": "01/12/2026 13:28 hs",
   "pureDayLabel": "Día Hábil Anterior (30/11/2026)",
   "monthLabel": "Mes en Curso Acumulado (Noviembre 2026)",

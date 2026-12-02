@@ -435,6 +435,7 @@ regionalSeriesKeys.forEach(k => {
 
 const nationalData = {
   title: 'Tablero de Control Operativo Nacional',
+  badgeLabel: 'NAC',
   scope: 'República Argentina - Correo Argentino',
   maestroLastUpload: maestroFileDate,
   lastSyncMoment: syncMomentDate,
