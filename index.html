@@ -3560,7 +3560,11 @@
         console.warn('Error verifying local cache:', e);
       }
 
-      const activeUrl = localStorage.getItem('PBA_SYNC_URL') || DEFAULT_MAESTRO_URL;
+      let activeUrl = localStorage.getItem('PBA_SYNC_URL') || DEFAULT_MAESTRO_URL;
+      if (!activeUrl || activeUrl.includes('sharepoint.com') || !activeUrl.includes('.json')) {
+        activeUrl = DEFAULT_MAESTRO_URL;
+        localStorage.setItem('PBA_SYNC_URL', DEFAULT_MAESTRO_URL);
+      }
       const input = document.getElementById('inputSyncUrl');
       if (input) input.value = activeUrl;
 
@@ -3569,7 +3573,10 @@
     }
 
     async function syncFromUrl(url, isSilent = false) {
-      const targetUrl = url || DEFAULT_MAESTRO_URL;
+      let targetUrl = url || DEFAULT_MAESTRO_URL;
+      if (targetUrl.includes('sharepoint.com') || !targetUrl.includes('.json')) {
+        targetUrl = DEFAULT_MAESTRO_URL;
+      }
       const syncIcon = document.getElementById('syncIcon');
       if (syncIcon) syncIcon.classList.add('spin-anim');
 
@@ -3587,23 +3594,11 @@
 
       try {
         let freshData = null;
-        // Solo lectura segura (GET estricto) - Prohibido alterar el archivo maestro original
-        if (targetUrl.endsWith('.json') || targetUrl.includes('/data.json')) {
-          const res = await fetch(targetUrl, { method: 'GET', cache: 'no-store' });
-          if (!res.ok) throw new Error(`HTTP ${res.status}`);
-          freshData = await res.json();
-        } else {
-          // Consulta de solo lectura a la dirección oficial de SharePoint de Matías Peralta
-          try {
-            await fetch(targetUrl + (targetUrl.includes('?') ? '&download=1' : '?download=1'), {
-              method: 'GET',
-              mode: 'no-cors'
-            });
-          } catch(e) {
-            // Manejo silencioso en celular / WhatsApp WebView
-          }
-          freshData = window.PBA_DATA;
-        }
+        // Solo lectura segura (GET estricto) con cache-buster para evitar datos viejos en CDN/Celular
+        const fetchUrl = targetUrl + (targetUrl.includes('?') ? '&' : '?') + 't=' + Date.now();
+        const res = await fetch(fetchUrl, { method: 'GET', cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        freshData = await res.json();
 
         if (freshData && freshData.regionalKpis) {
           freshData.lastSyncMoment = requestMoment;
@@ -3635,13 +3630,13 @@
         console.warn('Sync notice:', err);
         const badge = document.getElementById('syncLiveStatusBadge');
         if (badge) {
-          badge.innerHTML = '🟢 MAESTRO CONECTADO (LOCAL)';
-          badge.style.background = 'rgba(16,185,129,0.15)';
-          badge.style.color = '#10b981';
+          badge.innerHTML = '🟠 SIN CONEXIÓN (DATOS LOCALES)';
+          badge.style.background = 'rgba(245,158,11,0.15)';
+          badge.style.color = '#f59e0b';
         }
         renderSyncTimestamps();
         if (!isSilent) {
-          showToast(`✓ Sincronizado a las ${requestMoment} (Solo Lectura)`);
+          showToast(`⚠️ Sin acceso a la nube (mostrando copia local). Abrir en Chrome con internet.`);
         }
       } finally {
         if (syncIcon) syncIcon.classList.remove('spin-anim');

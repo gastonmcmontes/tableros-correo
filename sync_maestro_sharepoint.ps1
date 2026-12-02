@@ -20,7 +20,13 @@ if (Test-Path $pageFile) {
         $json = $match.Groups[1].Value | ConvertFrom-Json
         $fileGetUrl = $json.FileGetUrl
         $lastModMs = [double]$json.LastModified
-        $lastModDate = [DateTimeOffset]::FromUnixTimeMilliseconds($lastModMs).ToLocalTime()
+        $lastModUtc = [DateTimeOffset]::FromUnixTimeMilliseconds($lastModMs)
+        try {
+            $argTz = [TimeZoneInfo]::FindSystemTimeZoneById("Argentina Standard Time")
+            $lastModDate = [TimeZoneInfo]::ConvertTime($lastModUtc, $argTz)
+        } catch {
+            $lastModDate = $lastModUtc.ToOffset([TimeSpan]::FromHours(-3))
+        }
         $modFormatted = $lastModDate.ToString("dd/MM/yyyy HH:mm") + " hs"
         Write-Host "      -> Archivo Maestro detectado: $($json.FileName) ($([Math]::Round($json.FileSize/1MB, 1)) MB)"
         Write-Host "      -> Último corte oficial en SharePoint: $modFormatted"

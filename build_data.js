@@ -19,10 +19,22 @@ let maestroFileDate = '24/11/2026 15:37 hs';
 const metaPath = path.join(__dirname, 'maestro_meta.json');
 const spPagePath = path.join(__dirname, 'sp_page.html');
 
+const formatArgentinaDate = (dateObj) => {
+  // Forzar siempre UTC-3 (Hora Argentina) sin depender de la zona horaria del servidor (GitHub Actions usa UTC)
+  const argMs = dateObj.getTime() - (3 * 60 * 60 * 1000);
+  const d = new Date(argMs);
+  const pad = n => String(n).padStart(2, '0');
+  return `${pad(d.getUTCDate())}/${pad(d.getUTCMonth() + 1)}/${d.getUTCFullYear()} ${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())} hs`;
+};
+
 if (fs.existsSync(metaPath)) {
   try {
     const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8').replace(/^\uFEFF/, ''));
-    if (meta.lastModified) maestroFileDate = meta.lastModified;
+    if (meta.timestampMs) {
+      maestroFileDate = formatArgentinaDate(new Date(Number(meta.timestampMs)));
+    } else if (meta.lastModified) {
+      maestroFileDate = meta.lastModified;
+    }
   } catch(e) {}
 } else if (fs.existsSync(spPagePath)) {
   try {
@@ -31,17 +43,13 @@ if (fs.existsSync(metaPath)) {
     if (m) {
       const json = JSON.parse(m[1]);
       if (json.LastModified) {
-        const d = new Date(Number(json.LastModified));
-        const pad = n => String(n).padStart(2, '0');
-        maestroFileDate = `${pad(d.getDate())}/${pad(d.getMonth() + 1)}/${d.getFullYear()} ${pad(d.getHours())}:${pad(d.getMinutes())} hs`;
+        maestroFileDate = formatArgentinaDate(new Date(Number(json.LastModified)));
       }
     }
   } catch(e) {}
 }
 
-const now = new Date();
-const pad = n => String(n).padStart(2, '0');
-const syncMomentDate = `${pad(now.getDate())}/${pad(now.getMonth() + 1)}/${now.getFullYear()} ${pad(now.getHours())}:${pad(now.getMinutes())} hs`;
+const syncMomentDate = formatArgentinaDate(new Date());
 
 const pbaNodes = nodesRaw.filter(n => n.regionId && n.regionId.includes('PBA'));
 const pbaSeries = regRaw['PBA / La Pampa'] || {};
@@ -442,6 +450,15 @@ if (fs.existsSync(liveSummaryPath)) {
           });
         }
       });
+    }
+    if (liveSummary.maxAcumDateIso) {
+      const mParts = liveSummary.maxAcumDateIso.split('-');
+      if (mParts.length === 3) {
+        const monthsFull = ['', 'Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'];
+        const mName = monthsFull[parseInt(mParts[1], 10)] || 'Mes en Curso';
+        pbaData.monthLabel = `Mes en Curso Acumulado (${mName} ${mParts[0]})`;
+        pbaData.regionalKpis.mes_anterior.periodDetail = `Acumulado ${mName} ${mParts[0]}`;
+      }
     }
     if (liveSummary.maxDiaDateIso) {
       const parts = liveSummary.maxDiaDateIso.split('-');
