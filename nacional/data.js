@@ -2,10 +2,10 @@ window.NACIONAL_DATA = {
   "title": "Tablero de Control Operativo Nacional",
   "badgeLabel": "NAC",
   "scope": "República Argentina - Correo Argentino",
-  "maestroLastUpload": "03/12/2026 15:41 hs",
-  "lastSyncMoment": "04/12/2026 06:20 hs",
-  "lastUpdate": "03/12/2026 15:41 hs",
-  "pureDayLabel": "Día Hábil Anterior (02/12/2026)",
+  "maestroLastUpload": "04/12/2026 10:36 hs",
+  "lastSyncMoment": "04/12/2026 18:30 hs",
+  "lastUpdate": "04/12/2026 10:36 hs",
+  "pureDayLabel": "Día Hábil Anterior (03/12/2026)",
   "monthLabel": "Mes en Curso Acumulado (Diciembre 2026)",
   "targets": {
     "sla_paqar": 95,
@@ -52,17 +52,17 @@ window.NACIONAL_DATA = {
           "periodName": "Consolidado Último Mes",
           "periodCode": "mes_anterior",
           "periodDetail": "Acumulado Diciembre 2026",
-          "totalVolume": 92000,
+          "totalVolume": 140242,
           "q": {
-            "total": 92000,
-            "paq_ar": 69650,
-            "pas": 22350,
-            "expreso": 5943
+            "total": 140242,
+            "paq_ar": 106956,
+            "pas": 33286,
+            "expreso": 8542
           },
           "sla_paqar": {
-            "value": 94.14,
+            "value": 93.97,
             "target": 95,
-            "delta": -0.86,
+            "delta": -1.03,
             "status": "warning",
             "series": [
               [
@@ -123,9 +123,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 88.47,
+            "value": 88.7,
             "target": 90,
-            "delta": -1.53,
+            "delta": -1.3,
             "status": "warning",
             "series": [
               [
@@ -186,9 +186,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 92.76,
+            "value": 93.34,
             "target": 95,
-            "delta": -2.24,
+            "delta": -1.66,
             "status": "warning",
             "series": [
               [
@@ -244,9 +244,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 63.04,
+            "value": 63.41,
             "target": 90,
-            "delta": -26.96,
+            "delta": -26.59,
             "status": "danger",
             "series": [
               [
@@ -302,9 +302,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 55.49,
+            "value": 55.54,
             "target": 95,
-            "delta": -39.51,
+            "delta": -39.46,
             "status": "danger",
             "series": [
               [
@@ -365,9 +365,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 88.23,
+            "value": 88.22,
             "target": 90,
-            "delta": -1.77,
+            "delta": -1.78,
             "status": "warning",
             "series": [
               [
@@ -427,30 +427,25 @@ window.NACIONAL_DATA = {
               ]
             ]
           },
-          "vencidos": 92000
+          "vencidos": 140242
         },
         "dia_puro": {
           "periodName": "Día Puro Anterior",
           "periodCode": "dia_puro",
-          "periodDetail": "02/12/2026 (Última jornada cerrada)",
-          "totalVolume": 45172,
+          "periodDetail": "03/12/2026 (Última jornada cerrada)",
+          "totalVolume": 48241,
           "q": {
-            "total": 45172,
-            "paq_ar": 32157,
-            "pas": 13015,
-            "expreso": 2736
+            "total": 48241,
+            "paq_ar": 37306,
+            "pas": 10935,
+            "expreso": 2599
           },
           "sla_paqar": {
-            "value": 93.9,
+            "value": 93.58,
             "target": 95,
-            "delta": -1.1,
+            "delta": -1.42,
             "status": "warning",
             "series": [
-              [
-                "18 Nov",
-                96.15,
-                45470
-              ],
               [
                 "19 Nov",
                 95.8,
@@ -473,42 +468,42 @@ window.NACIONAL_DATA = {
               ],
               [
                 "26 Nov",
-                95.18,
+                95.2,
                 29736
               ],
               [
                 "27 Nov",
-                94.83,
+                94.86,
                 37746
               ],
               [
                 "30 Nov",
-                96.04,
+                96.08,
                 34933
               ],
               [
                 "1 Dic",
-                94.34,
+                94.36,
                 37493
               ],
               [
                 "2 Dic",
-                93.9,
+                93.98,
                 32157
+              ],
+              [
+                "3 Dic",
+                93.58,
+                37306
               ]
             ]
           },
           "fv_paqar": {
-            "value": 88.53,
+            "value": 89.35,
             "target": 90,
-            "delta": -1.47,
+            "delta": -0.65,
             "status": "warning",
             "series": [
-              [
-                "18 Nov",
-                87.32,
-                45470
-              ],
               [
                 "19 Nov",
                 89.54,
@@ -521,52 +516,52 @@ window.NACIONAL_DATA = {
               ],
               [
                 "24 Nov",
-                88.88,
+                88.87,
                 34956
               ],
               [
                 "25 Nov",
-                88.4,
+                88.39,
                 30453
               ],
               [
                 "26 Nov",
-                87.85,
+                87.84,
                 29736
               ],
               [
                 "27 Nov",
-                88.48,
+                88.47,
                 37746
               ],
               [
                 "30 Nov",
-                89.06,
+                89.05,
                 34933
               ],
               [
                 "1 Dic",
-                88.43,
+                88.37,
                 37493
               ],
               [
                 "2 Dic",
-                88.53,
+                88.41,
                 32157
+              ],
+              [
+                "3 Dic",
+                89.35,
+                37306
               ]
             ]
           },
           "sla_pas": {
-            "value": 92.3,
+            "value": 94.51,
             "target": 95,
-            "delta": -2.7,
+            "delta": -0.49,
             "status": "warning",
             "series": [
-              [
-                "18 Nov",
-                98.17,
-                8477
-              ],
               [
                 "19 Nov",
                 97.56,
@@ -574,7 +569,7 @@ window.NACIONAL_DATA = {
               ],
               [
                 "20 Nov",
-                97.57,
+                97.58,
                 10594
               ],
               [
@@ -585,17 +580,17 @@ window.NACIONAL_DATA = {
               [
                 "25 Nov",
                 96.24,
-                10576
+                10577
               ],
               [
                 "26 Nov",
-                94.65,
-                9023
+                94.66,
+                9024
               ],
               [
                 "27 Nov",
                 94.64,
-                9340
+                9341
               ],
               [
                 "30 Nov",
@@ -604,27 +599,27 @@ window.NACIONAL_DATA = {
               ],
               [
                 "1 Dic",
-                93.41,
+                93.4,
                 9335
               ],
               [
                 "2 Dic",
                 92.3,
-                13015
+                13016
+              ],
+              [
+                "3 Dic",
+                94.51,
+                10935
               ]
             ]
           },
           "fv_pas": {
-            "value": 62.99,
+            "value": 64.16,
             "target": 90,
-            "delta": -27.01,
+            "delta": -25.84,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                62.31,
-                8477
-              ],
               [
                 "19 Nov",
                 62.32,
@@ -642,22 +637,22 @@ window.NACIONAL_DATA = {
               ],
               [
                 "25 Nov",
-                59.02,
-                10576
+                59.03,
+                10577
               ],
               [
                 "26 Nov",
-                58.89,
-                9023
+                58.9,
+                9024
               ],
               [
                 "27 Nov",
                 60.61,
-                9340
+                9341
               ],
               [
                 "30 Nov",
-                62.94,
+                62.95,
                 9575
               ],
               [
@@ -667,22 +662,22 @@ window.NACIONAL_DATA = {
               ],
               [
                 "2 Dic",
-                62.99,
-                13015
+                62.98,
+                13016
+              ],
+              [
+                "3 Dic",
+                64.16,
+                10935
               ]
             ]
           },
           "sla_expreso": {
-            "value": 55.45,
+            "value": 55.56,
             "target": 95,
-            "delta": -39.55,
+            "delta": -39.44,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                54.4,
-                2410
-              ],
               [
                 "19 Nov",
                 53.02,
@@ -705,7 +700,7 @@ window.NACIONAL_DATA = {
               ],
               [
                 "26 Nov",
-                57.67,
+                57.76,
                 2346
               ],
               [
@@ -715,32 +710,32 @@ window.NACIONAL_DATA = {
               ],
               [
                 "30 Nov",
-                71.47,
+                71.56,
                 2131
               ],
               [
                 "1 Dic",
-                55.53,
+                55.57,
                 3207
               ],
               [
                 "2 Dic",
-                55.45,
+                55.48,
                 2736
+              ],
+              [
+                "3 Dic",
+                55.56,
+                2599
               ]
             ]
           },
           "fv_expreso": {
-            "value": 88.48,
+            "value": 88.13,
             "target": 90,
-            "delta": -1.52,
+            "delta": -1.87,
             "status": "warning",
             "series": [
-              [
-                "18 Nov",
-                87.27,
-                2410
-              ],
               [
                 "19 Nov",
                 84.43,
@@ -758,37 +753,42 @@ window.NACIONAL_DATA = {
               ],
               [
                 "25 Nov",
-                85.87,
+                85.88,
                 3326
               ],
               [
                 "26 Nov",
-                86.44,
+                86.48,
                 2346
               ],
               [
                 "27 Nov",
-                87.07,
+                86.99,
                 2259
               ],
               [
                 "30 Nov",
-                83.35,
+                83.45,
                 2131
               ],
               [
                 "1 Dic",
-                88.08,
+                88.16,
                 3207
               ],
               [
                 "2 Dic",
-                88.48,
+                88.35,
                 2736
+              ],
+              [
+                "3 Dic",
+                88.13,
+                2599
               ]
             ]
           },
-          "vencidos": 45172
+          "vencidos": 48241
         }
       }
     },
@@ -802,17 +802,17 @@ window.NACIONAL_DATA = {
           "periodName": "Consolidado Último Mes",
           "periodCode": "mes_anterior",
           "periodDetail": "Acumulado Diciembre 2026",
-          "totalVolume": 68033,
+          "totalVolume": 98132,
           "q": {
-            "total": 68033,
-            "paq_ar": 53482,
-            "pas": 14551,
-            "expreso": 2332
+            "total": 98132,
+            "paq_ar": 75681,
+            "pas": 22451,
+            "expreso": 3795
           },
           "sla_paqar": {
-            "value": 96.57,
+            "value": 96.51,
             "target": 95,
-            "delta": 1.57,
+            "delta": 1.51,
             "status": "ok",
             "series": [
               [
@@ -873,9 +873,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 88.51,
+            "value": 88.58,
             "target": 90,
-            "delta": -1.49,
+            "delta": -1.42,
             "status": "warning",
             "series": [
               [
@@ -936,10 +936,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 92.13,
+            "value": 90.89,
             "target": 95,
-            "delta": -2.87,
-            "status": "warning",
+            "delta": -4.11,
+            "status": "danger",
             "series": [
               [
                 "Feb",
@@ -994,9 +994,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 66.15,
+            "value": 66.84,
             "target": 90,
-            "delta": -23.85,
+            "delta": -23.16,
             "status": "danger",
             "series": [
               [
@@ -1052,9 +1052,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 74.4,
+            "value": 75.81,
             "target": 95,
-            "delta": -20.6,
+            "delta": -19.19,
             "status": "danger",
             "series": [
               [
@@ -1115,9 +1115,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 83.59,
+            "value": 84.05,
             "target": 90,
-            "delta": -6.41,
+            "delta": -5.95,
             "status": "danger",
             "series": [
               [
@@ -1177,30 +1177,25 @@ window.NACIONAL_DATA = {
               ]
             ]
           },
-          "vencidos": 68033
+          "vencidos": 98132
         },
         "dia_puro": {
           "periodName": "Día Puro Anterior",
           "periodCode": "dia_puro",
-          "periodDetail": "02/12/2026 (Última jornada cerrada)",
-          "totalVolume": 34511,
+          "periodDetail": "03/12/2026 (Última jornada cerrada)",
+          "totalVolume": 30032,
           "q": {
-            "total": 34511,
-            "paq_ar": 27307,
-            "pas": 7204,
-            "expreso": 1239
+            "total": 30032,
+            "paq_ar": 22199,
+            "pas": 7833,
+            "expreso": 1463
           },
           "sla_paqar": {
-            "value": 96.39,
+            "value": 96.13,
             "target": 95,
-            "delta": 1.39,
+            "delta": 1.13,
             "status": "ok",
             "series": [
-              [
-                "18 Nov",
-                97.5,
-                29556
-              ],
               [
                 "19 Nov",
                 97.84,
@@ -1233,32 +1228,32 @@ window.NACIONAL_DATA = {
               ],
               [
                 "30 Nov",
-                97.09,
+                97.1,
                 20844
               ],
               [
                 "1 Dic",
-                96.76,
+                96.79,
                 26175
               ],
               [
                 "2 Dic",
-                96.39,
+                96.54,
                 27307
+              ],
+              [
+                "3 Dic",
+                96.13,
+                22199
               ]
             ]
           },
           "fv_paqar": {
-            "value": 88.58,
+            "value": 89.07,
             "target": 90,
-            "delta": -1.42,
+            "delta": -0.93,
             "status": "warning",
             "series": [
-              [
-                "18 Nov",
-                87.97,
-                29556
-              ],
               [
                 "19 Nov",
                 88.45,
@@ -1271,52 +1266,52 @@ window.NACIONAL_DATA = {
               ],
               [
                 "24 Nov",
-                88.98,
+                88.97,
                 25954
               ],
               [
                 "25 Nov",
-                88.49,
+                88.47,
                 25159
               ],
               [
                 "26 Nov",
-                88.67,
+                88.66,
                 20920
               ],
               [
                 "27 Nov",
-                88.57,
+                88.56,
                 19528
               ],
               [
                 "30 Nov",
-                88.23,
+                88.21,
                 20844
               ],
               [
                 "1 Dic",
-                88.43,
+                88.41,
                 26175
               ],
               [
                 "2 Dic",
-                88.58,
+                88.37,
                 27307
+              ],
+              [
+                "3 Dic",
+                89.07,
+                22199
               ]
             ]
           },
           "sla_pas": {
-            "value": 90.5,
+            "value": 88.69,
             "target": 95,
-            "delta": -4.5,
+            "delta": -6.31,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                95.35,
-                5253
-              ],
               [
                 "19 Nov",
                 94.79,
@@ -1334,47 +1329,47 @@ window.NACIONAL_DATA = {
               ],
               [
                 "25 Nov",
-                93.39,
-                5748
+                93.37,
+                5749
               ],
               [
                 "26 Nov",
-                90.24,
-                5126
+                90.26,
+                5135
               ],
               [
                 "27 Nov",
                 95.85,
-                7221
+                7222
               ],
               [
                 "30 Nov",
-                93.76,
+                93.74,
                 8073
               ],
               [
                 "1 Dic",
-                93.72,
-                7347
+                93.7,
+                7379
               ],
               [
                 "2 Dic",
-                90.5,
-                7204
+                90.41,
+                7239
+              ],
+              [
+                "3 Dic",
+                88.69,
+                7833
               ]
             ]
           },
           "fv_pas": {
-            "value": 65.95,
+            "value": 68.15,
             "target": 90,
-            "delta": -24.05,
+            "delta": -21.85,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                67.49,
-                5253
-              ],
               [
                 "19 Nov",
                 66.66,
@@ -1392,47 +1387,47 @@ window.NACIONAL_DATA = {
               ],
               [
                 "25 Nov",
-                65.71,
-                5748
+                65.72,
+                5749
               ],
               [
                 "26 Nov",
-                65.63,
-                5126
+                65.55,
+                5135
               ],
               [
                 "27 Nov",
                 66.21,
-                7221
+                7222
               ],
               [
                 "30 Nov",
-                63.41,
+                63.42,
                 8073
               ],
               [
                 "1 Dic",
-                66.34,
-                7347
+                66.3,
+                7379
               ],
               [
                 "2 Dic",
-                65.95,
-                7204
+                65.98,
+                7239
+              ],
+              [
+                "3 Dic",
+                68.15,
+                7833
               ]
             ]
           },
           "sla_expreso": {
-            "value": 73.69,
+            "value": 76.35,
             "target": 95,
-            "delta": -21.31,
+            "delta": -18.65,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                79.76,
-                1225
-              ],
               [
                 "19 Nov",
                 83.64,
@@ -1470,27 +1465,27 @@ window.NACIONAL_DATA = {
               ],
               [
                 "1 Dic",
-                75.21,
+                75.85,
                 1093
               ],
               [
                 "2 Dic",
-                73.69,
+                75.14,
                 1239
+              ],
+              [
+                "3 Dic",
+                76.35,
+                1463
               ]
             ]
           },
           "fv_expreso": {
-            "value": 85.26,
+            "value": 84.37,
             "target": 90,
-            "delta": -4.74,
+            "delta": -5.63,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                81.16,
-                1225
-              ],
               [
                 "19 Nov",
                 83.59,
@@ -1503,42 +1498,47 @@ window.NACIONAL_DATA = {
               ],
               [
                 "24 Nov",
-                83.68,
+                83.54,
                 1022
               ],
               [
                 "25 Nov",
-                84.69,
+                84.59,
                 1140
               ],
               [
                 "26 Nov",
-                84.76,
+                84.79,
                 988
               ],
               [
                 "27 Nov",
-                85.79,
+                85.64,
                 1774
               ],
               [
                 "30 Nov",
-                82.97,
+                82.85,
                 1262
               ],
               [
                 "1 Dic",
-                81.87,
+                82.29,
                 1093
               ],
               [
                 "2 Dic",
-                85.26,
+                85.31,
                 1239
+              ],
+              [
+                "3 Dic",
+                84.37,
+                1463
               ]
             ]
           },
-          "vencidos": 34511
+          "vencidos": 30032
         }
       }
     },
@@ -1552,17 +1552,17 @@ window.NACIONAL_DATA = {
           "periodName": "Consolidado Último Mes",
           "periodCode": "mes_anterior",
           "periodDetail": "Acumulado Diciembre 2026",
-          "totalVolume": 75611,
+          "totalVolume": 108132,
           "q": {
-            "total": 75611,
-            "paq_ar": 73252,
-            "pas": 2359,
-            "expreso": 2560
+            "total": 108132,
+            "paq_ar": 104512,
+            "pas": 3620,
+            "expreso": 4221
           },
           "sla_paqar": {
-            "value": 95.57,
+            "value": 95.66,
             "target": 95,
-            "delta": 0.57,
+            "delta": 0.66,
             "status": "ok",
             "series": [
               [
@@ -1623,9 +1623,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 86.64,
+            "value": 86.5,
             "target": 90,
-            "delta": -3.36,
+            "delta": -3.5,
             "status": "danger",
             "series": [
               [
@@ -1686,9 +1686,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 93.09,
+            "value": 92.73,
             "target": 95,
-            "delta": -1.91,
+            "delta": -2.27,
             "status": "warning",
             "series": [
               [
@@ -1744,9 +1744,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 59.05,
+            "value": 59.92,
             "target": 90,
-            "delta": -30.95,
+            "delta": -30.08,
             "status": "danger",
             "series": [
               [
@@ -1802,9 +1802,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 54.18,
+            "value": 58.94,
             "target": 95,
-            "delta": -40.82,
+            "delta": -36.06,
             "status": "danger",
             "series": [
               [
@@ -1865,9 +1865,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 88.38,
+            "value": 87.39,
             "target": 90,
-            "delta": -1.62,
+            "delta": -2.61,
             "status": "warning",
             "series": [
               [
@@ -1927,30 +1927,25 @@ window.NACIONAL_DATA = {
               ]
             ]
           },
-          "vencidos": 75611
+          "vencidos": 108132
         },
         "dia_puro": {
           "periodName": "Día Puro Anterior",
           "periodCode": "dia_puro",
-          "periodDetail": "02/12/2026 (Última jornada cerrada)",
-          "totalVolume": 38818,
+          "periodDetail": "03/12/2026 (Última jornada cerrada)",
+          "totalVolume": 32469,
           "q": {
-            "total": 38818,
-            "paq_ar": 37586,
-            "pas": 1232,
-            "expreso": 1329
+            "total": 32469,
+            "paq_ar": 31260,
+            "pas": 1209,
+            "expreso": 1661
           },
           "sla_paqar": {
-            "value": 95.35,
+            "value": 95.62,
             "target": 95,
-            "delta": 0.35,
+            "delta": 0.62,
             "status": "ok",
             "series": [
-              [
-                "18 Nov",
-                95.35,
-                40757
-              ],
               [
                 "19 Nov",
                 95.78,
@@ -1968,7 +1963,7 @@ window.NACIONAL_DATA = {
               ],
               [
                 "25 Nov",
-                95.63,
+                95.64,
                 34589
               ],
               [
@@ -1978,7 +1973,7 @@ window.NACIONAL_DATA = {
               ],
               [
                 "27 Nov",
-                96.43,
+                96.44,
                 27196
               ],
               [
@@ -1988,30 +1983,30 @@ window.NACIONAL_DATA = {
               ],
               [
                 "1 Dic",
-                95.81,
+                95.83,
                 35666
               ],
               [
                 "2 Dic",
-                95.35,
+                95.54,
                 37586
+              ],
+              [
+                "3 Dic",
+                95.62,
+                31260
               ]
             ]
           },
           "fv_paqar": {
-            "value": 86.47,
+            "value": 86.52,
             "target": 90,
-            "delta": -3.53,
+            "delta": -3.48,
             "status": "danger",
             "series": [
               [
-                "18 Nov",
-                85.86,
-                40757
-              ],
-              [
                 "19 Nov",
-                85.35,
+                85.36,
                 37916
               ],
               [
@@ -2046,27 +2041,27 @@ window.NACIONAL_DATA = {
               ],
               [
                 "1 Dic",
-                86.81,
+                86.77,
                 35666
               ],
               [
                 "2 Dic",
-                86.47,
+                86.23,
                 37586
+              ],
+              [
+                "3 Dic",
+                86.52,
+                31260
               ]
             ]
           },
           "sla_pas": {
-            "value": 94.32,
+            "value": 92.97,
             "target": 95,
-            "delta": -0.68,
+            "delta": -2.03,
             "status": "warning",
             "series": [
-              [
-                "18 Nov",
-                95.99,
-                997
-              ],
               [
                 "19 Nov",
                 91.03,
@@ -2079,8 +2074,8 @@ window.NACIONAL_DATA = {
               ],
               [
                 "24 Nov",
-                90.91,
-                902
+                90.92,
+                903
               ],
               [
                 "25 Nov",
@@ -2089,8 +2084,8 @@ window.NACIONAL_DATA = {
               ],
               [
                 "26 Nov",
-                95.61,
-                2278
+                95.62,
+                2281
               ],
               [
                 "27 Nov",
@@ -2104,30 +2099,30 @@ window.NACIONAL_DATA = {
               ],
               [
                 "1 Dic",
-                91.75,
-                1127
+                91.77,
+                1130
               ],
               [
                 "2 Dic",
-                94.32,
-                1232
+                93.36,
+                1281
+              ],
+              [
+                "3 Dic",
+                92.97,
+                1209
               ]
             ]
           },
           "fv_pas": {
-            "value": 59.9,
+            "value": 61.87,
             "target": 90,
-            "delta": -30.1,
+            "delta": -28.13,
             "status": "danger",
             "series": [
               [
-                "18 Nov",
-                60.68,
-                997
-              ],
-              [
                 "19 Nov",
-                64.13,
+                64.14,
                 948
               ],
               [
@@ -2137,8 +2132,8 @@ window.NACIONAL_DATA = {
               ],
               [
                 "24 Nov",
-                61.75,
-                902
+                61.79,
+                903
               ],
               [
                 "25 Nov",
@@ -2147,8 +2142,8 @@ window.NACIONAL_DATA = {
               ],
               [
                 "26 Nov",
-                54.08,
-                2278
+                54.01,
+                2281
               ],
               [
                 "27 Nov",
@@ -2162,27 +2157,27 @@ window.NACIONAL_DATA = {
               ],
               [
                 "1 Dic",
-                58.12,
-                1127
+                58.14,
+                1130
               ],
               [
                 "2 Dic",
-                59.9,
-                1232
+                59.64,
+                1281
+              ],
+              [
+                "3 Dic",
+                61.87,
+                1209
               ]
             ]
           },
           "sla_expreso": {
-            "value": 56.96,
+            "value": 65.74,
             "target": 95,
-            "delta": -38.04,
+            "delta": -29.26,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                64.3,
-                1199
-              ],
               [
                 "19 Nov",
                 67.16,
@@ -2200,7 +2195,7 @@ window.NACIONAL_DATA = {
               ],
               [
                 "25 Nov",
-                55.99,
+                56.07,
                 1352
               ],
               [
@@ -2225,25 +2220,25 @@ window.NACIONAL_DATA = {
               ],
               [
                 "2 Dic",
-                56.96,
+                57.64,
                 1329
+              ],
+              [
+                "3 Dic",
+                65.74,
+                1661
               ]
             ]
           },
           "fv_expreso": {
-            "value": 87.78,
+            "value": 85.96,
             "target": 90,
-            "delta": -2.22,
-            "status": "warning",
+            "delta": -4.04,
+            "status": "danger",
             "series": [
               [
-                "18 Nov",
-                83.83,
-                1199
-              ],
-              [
                 "19 Nov",
-                87.47,
+                87.49,
                 1568
               ],
               [
@@ -2258,37 +2253,42 @@ window.NACIONAL_DATA = {
               ],
               [
                 "25 Nov",
-                86.92,
+                86.93,
                 1352
               ],
               [
                 "26 Nov",
-                84.07,
+                84.11,
                 1149
               ],
               [
                 "27 Nov",
-                87.08,
+                87.01,
                 1654
               ],
               [
                 "30 Nov",
-                86.91,
+                87.19,
                 1238
               ],
               [
                 "1 Dic",
-                88.83,
+                88.97,
                 1231
               ],
               [
                 "2 Dic",
-                87.78,
+                87.19,
                 1329
+              ],
+              [
+                "3 Dic",
+                85.96,
+                1661
               ]
             ]
           },
-          "vencidos": 38818
+          "vencidos": 32469
         }
       }
     },
@@ -2302,17 +2302,17 @@ window.NACIONAL_DATA = {
           "periodName": "Consolidado Último Mes",
           "periodCode": "mes_anterior",
           "periodDetail": "Acumulado Diciembre 2026",
-          "totalVolume": 32535,
+          "totalVolume": 46355,
           "q": {
-            "total": 32535,
-            "paq_ar": 31028,
-            "pas": 1507,
-            "expreso": 628
+            "total": 46355,
+            "paq_ar": 44209,
+            "pas": 2146,
+            "expreso": 1011
           },
           "sla_paqar": {
-            "value": 96.9,
+            "value": 96.7,
             "target": 95,
-            "delta": 1.9,
+            "delta": 1.7,
             "status": "ok",
             "series": [
               [
@@ -2373,9 +2373,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 89.57,
+            "value": 89.63,
             "target": 90,
-            "delta": -0.43,
+            "delta": -0.37,
             "status": "warning",
             "series": [
               [
@@ -2436,9 +2436,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 88.12,
+            "value": 89.79,
             "target": 95,
-            "delta": -6.88,
+            "delta": -5.21,
             "status": "danger",
             "series": [
               [
@@ -2494,9 +2494,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 63.44,
+            "value": 63.56,
             "target": 90,
-            "delta": -26.56,
+            "delta": -26.44,
             "status": "danger",
             "series": [
               [
@@ -2552,9 +2552,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 58.92,
+            "value": 57.67,
             "target": 95,
-            "delta": -36.08,
+            "delta": -37.33,
             "status": "danger",
             "series": [
               [
@@ -2615,9 +2615,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 84.27,
+            "value": 86.36,
             "target": 90,
-            "delta": -5.73,
+            "delta": -3.64,
             "status": "danger",
             "series": [
               [
@@ -2677,30 +2677,25 @@ window.NACIONAL_DATA = {
               ]
             ]
           },
-          "vencidos": 32535
+          "vencidos": 46355
         },
         "dia_puro": {
           "periodName": "Día Puro Anterior",
           "periodCode": "dia_puro",
-          "periodDetail": "02/12/2026 (Última jornada cerrada)",
-          "totalVolume": 16437,
+          "periodDetail": "03/12/2026 (Última jornada cerrada)",
+          "totalVolume": 13817,
           "q": {
-            "total": 16437,
-            "paq_ar": 15749,
-            "pas": 688,
-            "expreso": 302
+            "total": 13817,
+            "paq_ar": 13181,
+            "pas": 636,
+            "expreso": 383
           },
           "sla_paqar": {
-            "value": 97.03,
+            "value": 96.01,
             "target": 95,
-            "delta": 2.03,
+            "delta": 1.01,
             "status": "ok",
             "series": [
-              [
-                "18 Nov",
-                94.91,
-                16719
-              ],
               [
                 "19 Nov",
                 96.35,
@@ -2738,27 +2733,27 @@ window.NACIONAL_DATA = {
               ],
               [
                 "1 Dic",
-                96.76,
+                96.79,
                 15279
               ],
               [
                 "2 Dic",
-                97.03,
+                97.21,
                 15749
+              ],
+              [
+                "3 Dic",
+                96.01,
+                13181
               ]
             ]
           },
           "fv_paqar": {
-            "value": 89.44,
+            "value": 90.2,
             "target": 90,
-            "delta": -0.56,
-            "status": "warning",
+            "delta": 0.2,
+            "status": "ok",
             "series": [
-              [
-                "18 Nov",
-                87.81,
-                16719
-              ],
               [
                 "19 Nov",
                 90.23,
@@ -2771,52 +2766,52 @@ window.NACIONAL_DATA = {
               ],
               [
                 "24 Nov",
-                89.26,
+                89.24,
                 15106
               ],
               [
                 "25 Nov",
-                89.43,
+                89.38,
                 15172
               ],
               [
                 "26 Nov",
-                89.63,
+                89.39,
                 12355
               ],
               [
                 "27 Nov",
-                89.65,
+                89.24,
                 11357
               ],
               [
                 "30 Nov",
-                89.88,
+                89.72,
                 12451
               ],
               [
                 "1 Dic",
-                89.7,
+                89.5,
                 15279
               ],
               [
                 "2 Dic",
-                89.44,
+                89.32,
                 15749
+              ],
+              [
+                "3 Dic",
+                90.2,
+                13181
               ]
             ]
           },
           "sla_pas": {
-            "value": 87.94,
+            "value": 93.87,
             "target": 95,
-            "delta": -7.06,
-            "status": "danger",
+            "delta": -1.13,
+            "status": "warning",
             "series": [
-              [
-                "18 Nov",
-                97.48,
-                793
-              ],
               [
                 "19 Nov",
                 94.9,
@@ -2840,7 +2835,7 @@ window.NACIONAL_DATA = {
               [
                 "26 Nov",
                 94.61,
-                1687
+                1689
               ],
               [
                 "27 Nov",
@@ -2854,27 +2849,27 @@ window.NACIONAL_DATA = {
               ],
               [
                 "1 Dic",
-                88.28,
-                819
+                88.19,
+                821
               ],
               [
                 "2 Dic",
-                87.94,
-                688
+                87.95,
+                689
+              ],
+              [
+                "3 Dic",
+                93.87,
+                636
               ]
             ]
           },
           "fv_pas": {
-            "value": 67.01,
+            "value": 64.15,
             "target": 90,
-            "delta": -22.99,
+            "delta": -25.85,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                61.92,
-                793
-              ],
               [
                 "19 Nov",
                 66.18,
@@ -2897,8 +2892,8 @@ window.NACIONAL_DATA = {
               ],
               [
                 "26 Nov",
-                59.34,
-                1687
+                59.38,
+                1689
               ],
               [
                 "27 Nov",
@@ -2912,27 +2907,27 @@ window.NACIONAL_DATA = {
               ],
               [
                 "1 Dic",
-                60.44,
-                819
+                60.29,
+                821
               ],
               [
                 "2 Dic",
-                67.01,
-                688
+                66.91,
+                689
+              ],
+              [
+                "3 Dic",
+                64.15,
+                636
               ]
             ]
           },
           "sla_expreso": {
-            "value": 59.27,
+            "value": 54.05,
             "target": 95,
-            "delta": -35.73,
+            "delta": -40.95,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                57,
-                300
-              ],
               [
                 "19 Nov",
                 60.52,
@@ -2970,27 +2965,27 @@ window.NACIONAL_DATA = {
               ],
               [
                 "1 Dic",
-                58.59,
+                59.2,
                 326
               ],
               [
                 "2 Dic",
-                59.27,
+                60.6,
                 302
+              ],
+              [
+                "3 Dic",
+                54.05,
+                383
               ]
             ]
           },
           "fv_expreso": {
-            "value": 82.65,
+            "value": 86.33,
             "target": 90,
-            "delta": -7.35,
+            "delta": -3.67,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                84.15,
-                300
-              ],
               [
                 "19 Nov",
                 90.75,
@@ -3018,27 +3013,32 @@ window.NACIONAL_DATA = {
               ],
               [
                 "27 Nov",
-                85.83,
+                85.6,
                 450
               ],
               [
                 "30 Nov",
-                83.8,
+                83.45,
                 283
               ],
               [
                 "1 Dic",
-                85.33,
+                86.63,
                 326
               ],
               [
                 "2 Dic",
-                82.65,
+                86.05,
                 302
+              ],
+              [
+                "3 Dic",
+                86.33,
+                383
               ]
             ]
           },
-          "vencidos": 16437
+          "vencidos": 13817
         }
       }
     },
@@ -3052,17 +3052,17 @@ window.NACIONAL_DATA = {
           "periodName": "Consolidado Último Mes",
           "periodCode": "mes_anterior",
           "periodDetail": "Acumulado Diciembre 2026",
-          "totalVolume": 37307,
+          "totalVolume": 52434,
           "q": {
-            "total": 37307,
-            "paq_ar": 32408,
-            "pas": 4899,
-            "expreso": 537
+            "total": 52434,
+            "paq_ar": 45758,
+            "pas": 6676,
+            "expreso": 902
           },
           "sla_paqar": {
-            "value": 92.04,
+            "value": 92.06,
             "target": 95,
-            "delta": -2.96,
+            "delta": -2.94,
             "status": "warning",
             "series": [
               [
@@ -3123,9 +3123,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 84.15,
+            "value": 84.38,
             "target": 90,
-            "delta": -5.85,
+            "delta": -5.62,
             "status": "danger",
             "series": [
               [
@@ -3186,9 +3186,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 89.49,
+            "value": 89.96,
             "target": 95,
-            "delta": -5.51,
+            "delta": -5.04,
             "status": "danger",
             "series": [
               [
@@ -3244,9 +3244,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 62.81,
+            "value": 61.37,
             "target": 90,
-            "delta": -27.19,
+            "delta": -28.63,
             "status": "danger",
             "series": [
               [
@@ -3302,9 +3302,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 49.91,
+            "value": 49,
             "target": 95,
-            "delta": -45.09,
+            "delta": -46,
             "status": "danger",
             "series": [
               [
@@ -3365,9 +3365,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 84.91,
+            "value": 86.67,
             "target": 90,
-            "delta": -5.09,
+            "delta": -3.33,
             "status": "danger",
             "series": [
               [
@@ -3427,30 +3427,25 @@ window.NACIONAL_DATA = {
               ]
             ]
           },
-          "vencidos": 37307
+          "vencidos": 52434
         },
         "dia_puro": {
           "periodName": "Día Puro Anterior",
           "periodCode": "dia_puro",
-          "periodDetail": "02/12/2026 (Última jornada cerrada)",
-          "totalVolume": 19422,
+          "periodDetail": "03/12/2026 (Última jornada cerrada)",
+          "totalVolume": 14975,
           "q": {
-            "total": 19422,
-            "paq_ar": 16471,
-            "pas": 2951,
-            "expreso": 268
+            "total": 14975,
+            "paq_ar": 13350,
+            "pas": 1625,
+            "expreso": 365
           },
           "sla_paqar": {
-            "value": 92,
+            "value": 91.75,
             "target": 95,
-            "delta": -3,
-            "status": "warning",
+            "delta": -3.25,
+            "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                91.58,
-                18105
-              ],
               [
                 "19 Nov",
                 93.05,
@@ -3483,35 +3478,35 @@ window.NACIONAL_DATA = {
               ],
               [
                 "30 Nov",
-                92.76,
+                92.77,
                 12551
               ],
               [
                 "1 Dic",
-                92.07,
+                92.09,
                 15937
               ],
               [
                 "2 Dic",
-                92,
+                92.3,
                 16471
+              ],
+              [
+                "3 Dic",
+                91.75,
+                13350
               ]
             ]
           },
           "fv_paqar": {
-            "value": 83.99,
+            "value": 84.69,
             "target": 90,
-            "delta": -6.01,
+            "delta": -5.31,
             "status": "danger",
             "series": [
               [
-                "18 Nov",
-                82.95,
-                18105
-              ],
-              [
                 "19 Nov",
-                84.87,
+                84.86,
                 16808
               ],
               [
@@ -3526,47 +3521,47 @@ window.NACIONAL_DATA = {
               ],
               [
                 "25 Nov",
-                84.12,
+                84.11,
                 15570
               ],
               [
                 "26 Nov",
-                84.11,
+                84.06,
                 12964
               ],
               [
                 "27 Nov",
-                84.31,
+                84.32,
                 11209
               ],
               [
                 "30 Nov",
-                85.51,
+                85.5,
                 12551
               ],
               [
                 "1 Dic",
-                84.32,
+                84.35,
                 15937
               ],
               [
                 "2 Dic",
-                83.99,
+                84.17,
                 16471
+              ],
+              [
+                "3 Dic",
+                84.69,
+                13350
               ]
             ]
           },
           "sla_pas": {
-            "value": 91.7,
+            "value": 91.14,
             "target": 95,
-            "delta": -3.3,
+            "delta": -3.86,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                87.02,
-                1086
-              ],
               [
                 "19 Nov",
                 83.2,
@@ -3584,8 +3579,8 @@ window.NACIONAL_DATA = {
               ],
               [
                 "25 Nov",
-                90.86,
-                1685
+                90.81,
+                1687
               ],
               [
                 "26 Nov",
@@ -3599,32 +3594,32 @@ window.NACIONAL_DATA = {
               ],
               [
                 "30 Nov",
-                85.61,
-                820
+                85.66,
+                823
               ],
               [
                 "1 Dic",
-                86.14,
-                1948
+                86.12,
+                1952
               ],
               [
                 "2 Dic",
-                91.7,
-                2951
+                91.77,
+                3099
+              ],
+              [
+                "3 Dic",
+                91.14,
+                1625
               ]
             ]
           },
           "fv_pas": {
-            "value": 61.67,
+            "value": 56.55,
             "target": 90,
-            "delta": -28.33,
+            "delta": -33.45,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                67.59,
-                1086
-              ],
               [
                 "19 Nov",
                 55.12,
@@ -3642,12 +3637,12 @@ window.NACIONAL_DATA = {
               ],
               [
                 "25 Nov",
-                64.87,
-                1685
+                64.79,
+                1687
               ],
               [
                 "26 Nov",
-                62.67,
+                62.66,
                 991
               ],
               [
@@ -3657,32 +3652,32 @@ window.NACIONAL_DATA = {
               ],
               [
                 "30 Nov",
-                59.76,
-                820
+                59.9,
+                823
               ],
               [
                 "1 Dic",
-                64.53,
-                1948
+                64.55,
+                1952
               ],
               [
                 "2 Dic",
-                61.67,
-                2951
+                61.89,
+                3099
+              ],
+              [
+                "3 Dic",
+                56.55,
+                1625
               ]
             ]
           },
           "sla_expreso": {
-            "value": 52.99,
+            "value": 47.4,
             "target": 95,
-            "delta": -42.01,
+            "delta": -47.6,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                53.31,
-                242
-              ],
               [
                 "19 Nov",
                 52.16,
@@ -3720,27 +3715,27 @@ window.NACIONAL_DATA = {
               ],
               [
                 "1 Dic",
-                46.84,
+                47.21,
                 269
               ],
               [
                 "2 Dic",
                 52.99,
                 268
+              ],
+              [
+                "3 Dic",
+                47.4,
+                365
               ]
             ]
           },
           "fv_expreso": {
-            "value": 84.52,
+            "value": 88.03,
             "target": 90,
-            "delta": -5.48,
-            "status": "danger",
+            "delta": -1.97,
+            "status": "warning",
             "series": [
-              [
-                "18 Nov",
-                87.33,
-                242
-              ],
               [
                 "19 Nov",
                 87.88,
@@ -3763,32 +3758,37 @@ window.NACIONAL_DATA = {
               ],
               [
                 "26 Nov",
-                90.51,
+                90.58,
                 236
               ],
               [
                 "27 Nov",
-                86.94,
+                87.17,
                 386
               ],
               [
                 "30 Nov",
-                93.58,
+                93.1,
                 237
               ],
               [
                 "1 Dic",
-                85.16,
+                85.52,
                 269
               ],
               [
                 "2 Dic",
-                84.52,
+                86.73,
                 268
+              ],
+              [
+                "3 Dic",
+                88.03,
+                365
               ]
             ]
           },
-          "vencidos": 19422
+          "vencidos": 14975
         }
       }
     },
@@ -3802,21 +3802,21 @@ window.NACIONAL_DATA = {
           "periodName": "Mes en Curso",
           "periodCode": "mes_anterior",
           "periodDetail": "Acumulado Diciembre 2026",
-          "totalVolume": 305489,
-          "vencidos": 305489,
+          "totalVolume": 445301,
+          "vencidos": 445301,
           "backlog": 8842,
           "a_vencer": 682450,
           "guarda_vencida": 6743,
           "q": {
-            "total": 305489,
-            "paq_ar": 259823,
-            "pas": 45666,
-            "expreso": 12000
+            "total": 445301,
+            "paq_ar": 377122,
+            "pas": 68179,
+            "expreso": 18471
           },
           "sla_paqar": {
-            "value": 95.11,
+            "value": 95.04,
             "target": 95,
-            "delta": 0.11,
+            "delta": 0.04,
             "status": "ok",
             "series": [
               [
@@ -3877,9 +3877,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 87.61,
+            "value": 87.7,
             "target": 90,
-            "delta": -2.39,
+            "delta": -2.3,
             "status": "warning",
             "series": [
               [
@@ -3940,9 +3940,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 92.07,
+            "value": 92.06,
             "target": 95,
-            "delta": -2.93,
+            "delta": -2.94,
             "status": "warning",
             "series": [
               [
@@ -3998,9 +3998,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 63.81,
+            "value": 64.16,
             "target": 90,
-            "delta": -26.19,
+            "delta": -25.84,
             "status": "danger",
             "series": [
               [
@@ -4056,9 +4056,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 58.82,
+            "value": 60.28,
             "target": 95,
-            "delta": -36.18,
+            "delta": -34.72,
             "status": "danger",
             "series": [
               [
@@ -4119,9 +4119,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 86.76,
+            "value": 86.8,
             "target": 90,
-            "delta": -3.24,
+            "delta": -3.2,
             "status": "danger",
             "series": [
               [
@@ -4185,29 +4185,24 @@ window.NACIONAL_DATA = {
         "dia_puro": {
           "periodName": "Día Hábil Anterior",
           "periodCode": "dia_puro",
-          "periodDetail": "02/12/2026 (Última jornada cerrada)",
-          "totalVolume": 154362,
-          "vencidos": 154362,
+          "periodDetail": "03/12/2026 (Última jornada cerrada)",
+          "totalVolume": 139537,
+          "vencidos": 139537,
           "backlog": 8842,
           "a_vencer": 682450,
           "guarda_vencida": 6743,
           "q": {
-            "total": 154362,
-            "paq_ar": 129272,
-            "pas": 25090,
-            "expreso": 5874
+            "total": 139537,
+            "paq_ar": 117299,
+            "pas": 22238,
+            "expreso": 6471
           },
           "sla_paqar": {
-            "value": 94.99,
+            "value": 94.67,
             "target": 95,
-            "delta": -0.01,
+            "delta": -0.33,
             "status": "warning",
             "series": [
-              [
-                "18 Nov",
-                95.51,
-                150608
-              ],
               [
                 "19 Nov",
                 96.05,
@@ -4230,42 +4225,42 @@ window.NACIONAL_DATA = {
               ],
               [
                 "26 Nov",
-                95.54,
+                95.55,
                 104716
               ],
               [
                 "27 Nov",
-                95.59,
+                95.6,
                 107036
               ],
               [
                 "30 Nov",
-                96.14,
+                96.15,
                 110780
               ],
               [
                 "1 Dic",
-                95.23,
+                95.26,
                 130551
               ],
               [
                 "2 Dic",
-                94.99,
+                95.15,
                 129272
+              ],
+              [
+                "3 Dic",
+                94.67,
+                117299
               ]
             ]
           },
           "fv_paqar": {
-            "value": 87.53,
+            "value": 88.15,
             "target": 90,
-            "delta": -2.47,
+            "delta": -1.85,
             "status": "warning",
             "series": [
-              [
-                "18 Nov",
-                86.62,
-                150608
-              ],
               [
                 "19 Nov",
                 87.84,
@@ -4283,47 +4278,47 @@ window.NACIONAL_DATA = {
               ],
               [
                 "25 Nov",
-                87.26,
+                87.25,
                 120944
               ],
               [
                 "26 Nov",
-                87.3,
+                87.26,
                 104716
               ],
               [
                 "27 Nov",
-                87.73,
+                87.68,
                 107036
               ],
               [
                 "30 Nov",
-                87.93,
+                87.91,
                 110780
               ],
               [
                 "1 Dic",
-                87.7,
+                87.64,
                 130551
               ],
               [
                 "2 Dic",
-                87.53,
+                87.38,
                 129272
+              ],
+              [
+                "3 Dic",
+                88.15,
+                117299
               ]
             ]
           },
           "sla_pas": {
-            "value": 91.69,
+            "value": 92.11,
             "target": 95,
-            "delta": -3.31,
-            "status": "danger",
+            "delta": -2.89,
+            "status": "warning",
             "series": [
-              [
-                "18 Nov",
-                96.38,
-                16606
-              ],
               [
                 "19 Nov",
                 95.3,
@@ -4337,51 +4332,51 @@ window.NACIONAL_DATA = {
               [
                 "24 Nov",
                 94,
-                17669
+                17670
               ],
               [
                 "25 Nov",
-                94.57,
-                19897
+                94.56,
+                19901
               ],
               [
                 "26 Nov",
-                93.7,
-                19105
+                93.71,
+                19120
               ],
               [
                 "27 Nov",
                 95.32,
-                20347
+                20349
               ],
               [
                 "30 Nov",
                 93.39,
-                20839
+                20842
               ],
               [
                 "1 Dic",
-                92.53,
-                20576
+                92.52,
+                20617
               ],
               [
                 "2 Dic",
-                91.69,
-                25090
+                91.63,
+                25324
+              ],
+              [
+                "3 Dic",
+                92.11,
+                22238
               ]
             ]
           },
           "fv_pas": {
-            "value": 63.64,
+            "value": 64.88,
             "target": 90,
-            "delta": -26.36,
+            "delta": -25.12,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                64.18,
-                16606
-              ],
               [
                 "19 Nov",
                 63.55,
@@ -4395,51 +4390,51 @@ window.NACIONAL_DATA = {
               [
                 "24 Nov",
                 63.24,
-                17669
+                17670
               ],
               [
                 "25 Nov",
                 61.5,
-                19897
+                19901
               ],
               [
                 "26 Nov",
-                60.36,
-                19105
+                60.34,
+                19120
               ],
               [
                 "27 Nov",
-                62.69,
-                20347
+                62.7,
+                20349
               ],
               [
                 "30 Nov",
-                62.62,
-                20839
+                62.63,
+                20842
               ],
               [
                 "1 Dic",
-                64.02,
-                20576
+                64.01,
+                20617
               ],
               [
                 "2 Dic",
                 63.64,
-                25090
+                25324
+              ],
+              [
+                "3 Dic",
+                64.88,
+                22238
               ]
             ]
           },
           "sla_expreso": {
-            "value": 59.72,
+            "value": 62.32,
             "target": 95,
-            "delta": -35.28,
+            "delta": -32.68,
             "status": "danger",
             "series": [
-              [
-                "18 Nov",
-                62.48,
-                5376
-              ],
               [
                 "19 Nov",
                 65.03,
@@ -4457,12 +4452,12 @@ window.NACIONAL_DATA = {
               ],
               [
                 "25 Nov",
-                63.7,
+                63.72,
                 6403
               ],
               [
                 "26 Nov",
-                61.65,
+                61.69,
                 5012
               ],
               [
@@ -4472,35 +4467,35 @@ window.NACIONAL_DATA = {
               ],
               [
                 "30 Nov",
-                70.21,
+                70.24,
                 5152
               ],
               [
                 "1 Dic",
-                57.95,
+                58.13,
                 6126
               ],
               [
                 "2 Dic",
-                59.72,
+                60.27,
                 5874
+              ],
+              [
+                "3 Dic",
+                62.32,
+                6471
               ]
             ]
           },
           "fv_expreso": {
-            "value": 86.9,
+            "value": 86.25,
             "target": 90,
-            "delta": -3.1,
+            "delta": -3.75,
             "status": "danger",
             "series": [
               [
-                "18 Nov",
-                84.69,
-                5376
-              ],
-              [
                 "19 Nov",
-                85.64,
+                85.65,
                 6125
               ],
               [
@@ -4510,38 +4505,43 @@ window.NACIONAL_DATA = {
               ],
               [
                 "24 Nov",
-                85.96,
+                85.92,
                 4525
               ],
               [
                 "25 Nov",
-                86.34,
+                86.32,
                 6403
               ],
               [
                 "26 Nov",
-                85.38,
+                85.42,
                 5012
               ],
               [
                 "27 Nov",
-                86.59,
+                86.5,
                 6523
               ],
               [
                 "30 Nov",
-                84.58,
+                84.65,
                 5152
               ],
               [
                 "1 Dic",
-                86.67,
+                86.94,
                 6126
               ],
               [
                 "2 Dic",
-                86.9,
+                87.11,
                 5874
+              ],
+              [
+                "3 Dic",
+                86.25,
+                6471
               ]
             ]
           }
@@ -4560,17 +4560,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 19418,
+          "totalVolume": 27876,
           "q": {
-            "total": 19418,
-            "paq_ar": 18919,
-            "pas": 499,
-            "expreso": 860
+            "total": 27876,
+            "paq_ar": 27115,
+            "pas": 761,
+            "expreso": 1359
           },
           "sla_paqar": {
-            "value": 94.1,
+            "value": 94.28,
             "target": 95,
-            "delta": -0.9,
+            "delta": -0.72,
             "status": "warning",
             "series": [
               {
@@ -4653,9 +4653,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 86.37,
+            "value": 86.31,
             "target": 90,
-            "delta": -3.63,
+            "delta": -3.69,
             "status": "danger",
             "series": [
               {
@@ -4738,9 +4738,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 82.77,
+            "value": 82.26,
             "target": 95,
-            "delta": -12.23,
+            "delta": -12.74,
             "status": "danger",
             "series": [
               {
@@ -4823,9 +4823,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 54.31,
+            "value": 57.69,
             "target": 90,
-            "delta": -35.69,
+            "delta": -32.31,
             "status": "danger",
             "series": [
               {
@@ -4908,9 +4908,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 42.33,
+            "value": 47.98,
             "target": 95,
-            "delta": -52.67,
+            "delta": -47.02,
             "status": "danger",
             "series": [
               {
@@ -4993,10 +4993,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 87.81,
+            "value": 86.36,
             "target": 90,
-            "delta": -2.19,
-            "status": "warning",
+            "delta": -3.64,
+            "status": "danger",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -5077,29 +5077,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 19418
+          "vencidos": 27876
         },
         "dia_puro": {
-          "totalVolume": 9829,
+          "totalVolume": 8440,
           "q": {
-            "total": 9829,
-            "paq_ar": 9624,
-            "pas": 205,
-            "expreso": 439
+            "total": 8440,
+            "paq_ar": 8196,
+            "pas": 244,
+            "expreso": 499
           },
           "sla_paqar": {
-            "value": 93.96,
+            "value": 94.38,
             "target": 95,
-            "delta": -1.04,
+            "delta": -0.62,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 95.97,
-                "target": 95,
-                "volume": 12937
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -5124,21 +5117,21 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 93.37,
+                "value": 93.41,
                 "target": 95,
                 "volume": 9239
               },
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 94.91,
+                "value": 94.94,
                 "target": 95,
                 "volume": 7606
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 95.12,
+                "value": 95.13,
                 "target": 95,
                 "volume": 7297
               },
@@ -5152,32 +5145,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 94.24,
+                "value": 94.25,
                 "target": 95,
                 "volume": 9295
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 93.96,
+                "value": 94.21,
                 "target": 95,
                 "volume": 9624
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 94.38,
+                "target": 95,
+                "volume": 8196
               }
             ]
           },
           "fv_paqar": {
-            "value": 86.22,
+            "value": 86.18,
             "target": 90,
-            "delta": -3.78,
+            "delta": -3.82,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 86.14,
-                "target": 90,
-                "volume": 12937
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -5202,21 +5195,21 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 84.13,
+                "value": 84.15,
                 "target": 90,
                 "volume": 9239
               },
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 85.79,
+                "value": 85.77,
                 "target": 90,
                 "volume": 7606
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 85.89,
+                "value": 85.87,
                 "target": 90,
                 "volume": 7297
               },
@@ -5230,32 +5223,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 86.53,
+                "value": 86.55,
                 "target": 90,
                 "volume": 9295
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 86.22,
+                "value": 86.19,
                 "target": 90,
                 "volume": 9624
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 86.18,
+                "target": 90,
+                "volume": 8196
               }
             ]
           },
           "sla_pas": {
-            "value": 83.9,
+            "value": 84.43,
             "target": 95,
-            "delta": -11.1,
+            "delta": -10.57,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 85.04,
-                "target": 95,
-                "volume": 231
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -5287,9 +5280,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 83.8,
+                "value": 83.81,
                 "target": 95,
-                "volume": 550
+                "volume": 553
               },
               {
                 "dateLabel": "27 Nov",
@@ -5308,32 +5301,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 89.25,
+                "value": 89.27,
                 "target": 95,
-                "volume": 294
+                "volume": 296
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 92.37,
+                "value": 90.85,
                 "target": 95,
-                "volume": 205
+                "volume": 221
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 79.69,
+                "target": 95,
+                "volume": 244
               }
             ]
           },
           "fv_pas": {
-            "value": 54.63,
+            "value": 61.89,
             "target": 90,
-            "delta": -35.37,
+            "delta": -28.11,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 66.5,
-                "target": 90,
-                "volume": 231
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -5365,9 +5358,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 53.73,
+                "value": 53.62,
                 "target": 90,
-                "volume": 550
+                "volume": 553
               },
               {
                 "dateLabel": "27 Nov",
@@ -5386,32 +5379,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 55.53,
+                "value": 55.66,
                 "target": 90,
-                "volume": 294
+                "volume": 296
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 56.31,
+                "value": 57.43,
                 "target": 90,
-                "volume": 205
+                "volume": 221
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 67.74,
+                "target": 90,
+                "volume": 244
               }
             ]
           },
           "sla_expreso": {
-            "value": 40.09,
+            "value": 57.31,
             "target": 95,
-            "delta": -54.91,
+            "delta": -37.69,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 55.81,
-                "target": 95,
-                "volume": 353
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -5436,7 +5429,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 39.55,
+                "value": 39.77,
                 "target": 95,
                 "volume": 440
               },
@@ -5471,29 +5464,29 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 40.09,
+                "value": 40.55,
                 "target": 95,
                 "volume": 439
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 57.31,
+                "target": 95,
+                "volume": 499
               }
             ]
           },
           "fv_expreso": {
-            "value": 83.5,
+            "value": 79.57,
             "target": 90,
-            "delta": -6.5,
+            "delta": -10.43,
             "status": "danger",
             "series": [
               {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 81.68,
-                "target": 90,
-                "volume": 353
-              },
-              {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
-                "value": 86.04,
+                "value": 86.08,
                 "target": 90,
                 "volume": 488
               },
@@ -5514,48 +5507,55 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 85.29,
+                "value": 85.35,
                 "target": 90,
                 "volume": 440
               },
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 82.83,
+                "value": 82.98,
                 "target": 90,
                 "volume": 377
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 88.15,
+                "value": 88.01,
                 "target": 90,
                 "volume": 495
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 87.96,
+                "value": 88,
                 "target": 90,
                 "volume": 359
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 90.34,
+                "value": 91.09,
                 "target": 90,
                 "volume": 421
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 83.5,
+                "value": 86.83,
                 "target": 90,
                 "volume": 439
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 79.57,
+                "target": 90,
+                "volume": 499
               }
             ]
           },
-          "vencidos": 9829
+          "vencidos": 8440
         }
       }
     },
@@ -5569,12 +5569,12 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 4907,
+          "totalVolume": 7147,
           "q": {
-            "total": 4907,
-            "paq_ar": 4794,
-            "pas": 113,
-            "expreso": 116
+            "total": 7147,
+            "paq_ar": 6901,
+            "pas": 246,
+            "expreso": 175
           },
           "sla_paqar": {
             "value": 98.81,
@@ -5662,9 +5662,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 91.39,
+            "value": 91.08,
             "target": 90,
-            "delta": 1.39,
+            "delta": 1.08,
             "status": "ok",
             "series": [
               {
@@ -5747,10 +5747,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 94.69,
+            "value": 95.93,
             "target": 95,
-            "delta": -0.31,
-            "status": "warning",
+            "delta": 0.93,
+            "status": "ok",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -5832,9 +5832,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 51.33,
+            "value": 56.91,
             "target": 90,
-            "delta": -38.67,
+            "delta": -33.09,
             "status": "danger",
             "series": [
               {
@@ -5917,9 +5917,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 65.52,
+            "value": 66.29,
             "target": 95,
-            "delta": -29.48,
+            "delta": -28.71,
             "status": "danger",
             "series": [
               {
@@ -6002,9 +6002,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 96.15,
+            "value": 93.9,
             "target": 90,
-            "delta": 6.15,
+            "delta": 3.9,
             "status": "ok",
             "series": [
               {
@@ -6086,29 +6086,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 4907
+          "vencidos": 7147
         },
         "dia_puro": {
-          "totalVolume": 2473,
+          "totalVolume": 2240,
           "q": {
-            "total": 2473,
-            "paq_ar": 2442,
-            "pas": 31,
-            "expreso": 61
+            "total": 2240,
+            "paq_ar": 2107,
+            "pas": 133,
+            "expreso": 59
           },
           "sla_paqar": {
-            "value": 98.94,
+            "value": 98.77,
             "target": 95,
-            "delta": 3.94,
+            "delta": 3.77,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 98.35,
-                "target": 95,
-                "volume": 2601
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -6161,7 +6154,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 98.68,
+                "value": 98.72,
                 "target": 95,
                 "volume": 2352
               },
@@ -6171,22 +6164,22 @@ window.NACIONAL_DATA = {
                 "value": 98.94,
                 "target": 95,
                 "volume": 2442
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 98.77,
+                "target": 95,
+                "volume": 2107
               }
             ]
           },
           "fv_paqar": {
-            "value": 91.64,
+            "value": 90.63,
             "target": 90,
-            "delta": 1.64,
+            "delta": 0.63,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 88.37,
-                "target": 90,
-                "volume": 2601
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -6225,14 +6218,14 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 88.26,
+                "value": 88.29,
                 "target": 90,
                 "volume": 1796
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 90.64,
+                "value": 90.68,
                 "target": 90,
                 "volume": 1860
               },
@@ -6246,25 +6239,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 91.64,
+                "value": 91.44,
                 "target": 90,
                 "volume": 2442
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.63,
+                "target": 90,
+                "volume": 2107
               }
             ]
           },
           "sla_pas": {
-            "value": 90.32,
+            "value": 96.99,
             "target": 95,
-            "delta": -4.68,
-            "status": "danger",
+            "delta": 1.99,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 97.22,
-                "target": 95,
-                "volume": 57
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -6327,22 +6320,22 @@ window.NACIONAL_DATA = {
                 "value": 76,
                 "target": 95,
                 "volume": 31
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 81.82,
+                "target": 95,
+                "volume": 133
               }
             ]
           },
           "fv_pas": {
-            "value": 61.29,
+            "value": 61.65,
             "target": 90,
-            "delta": -28.71,
+            "delta": -28.35,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 40.58,
-                "target": 90,
-                "volume": 57
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -6405,22 +6398,22 @@ window.NACIONAL_DATA = {
                 "value": 65.11,
                 "target": 90,
                 "volume": 31
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 61.87,
+                "target": 90,
+                "volume": 133
               }
             ]
           },
           "sla_expreso": {
-            "value": 70.49,
+            "value": 67.8,
             "target": 95,
-            "delta": -24.51,
+            "delta": -27.2,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 66.67,
-                "target": 95,
-                "volume": 45
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -6483,22 +6476,22 @@ window.NACIONAL_DATA = {
                 "value": 70.49,
                 "target": 95,
                 "volume": 61
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 67.8,
+                "target": 95,
+                "volume": 59
               }
             ]
           },
           "fv_expreso": {
-            "value": 95.24,
+            "value": 100,
             "target": 90,
-            "delta": 5.24,
+            "delta": 10,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 84.62,
-                "target": 90,
-                "volume": 45
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -6537,14 +6530,14 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 82.5,
+                "value": 83.33,
                 "target": 90,
                 "volume": 67
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 92.31,
+                "value": 93.33,
                 "target": 90,
                 "volume": 54
               },
@@ -6558,13 +6551,20 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 95.24,
+                "value": 84.62,
                 "target": 90,
                 "volume": 61
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 100,
+                "target": 90,
+                "volume": 59
               }
             ]
           },
-          "vencidos": 2473
+          "vencidos": 2240
         }
       }
     },
@@ -6578,17 +6578,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 8891,
+          "totalVolume": 12701,
           "q": {
-            "total": 8891,
-            "paq_ar": 8590,
-            "pas": 301,
-            "expreso": 291
+            "total": 12701,
+            "paq_ar": 12226,
+            "pas": 475,
+            "expreso": 503
           },
           "sla_paqar": {
-            "value": 98.38,
+            "value": 98.36,
             "target": 95,
-            "delta": 3.38,
+            "delta": 3.36,
             "status": "ok",
             "series": [
               {
@@ -6671,9 +6671,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 87.8,
+            "value": 87.96,
             "target": 90,
-            "delta": -2.2,
+            "delta": -2.04,
             "status": "warning",
             "series": [
               {
@@ -6756,9 +6756,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 97.68,
+            "value": 98.32,
             "target": 95,
-            "delta": 2.68,
+            "delta": 3.32,
             "status": "ok",
             "series": [
               {
@@ -6841,9 +6841,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 63.79,
+            "value": 60,
             "target": 90,
-            "delta": -26.21,
+            "delta": -30,
             "status": "danger",
             "series": [
               {
@@ -6926,9 +6926,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 81.1,
+            "value": 82.11,
             "target": 95,
-            "delta": -13.9,
+            "delta": -12.89,
             "status": "danger",
             "series": [
               {
@@ -7011,10 +7011,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 89.54,
+            "value": 90.18,
             "target": 90,
-            "delta": -0.46,
-            "status": "warning",
+            "delta": 0.18,
+            "status": "ok",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -7095,29 +7095,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 8891
+          "vencidos": 12701
         },
         "dia_puro": {
-          "totalVolume": 4724,
+          "totalVolume": 3802,
           "q": {
-            "total": 4724,
-            "paq_ar": 4446,
-            "pas": 278,
-            "expreso": 147
+            "total": 3802,
+            "paq_ar": 3636,
+            "pas": 166,
+            "expreso": 212
           },
           "sla_paqar": {
-            "value": 98.34,
+            "value": 98.24,
             "target": 95,
-            "delta": 3.34,
+            "delta": 3.24,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 97.28,
-                "target": 95,
-                "volume": 4226
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -7177,25 +7170,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 98.34,
+                "value": 98.38,
                 "target": 95,
                 "volume": 4446
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 98.24,
+                "target": 95,
+                "volume": 3636
               }
             ]
           },
           "fv_paqar": {
-            "value": 87.76,
+            "value": 88.45,
             "target": 90,
-            "delta": -2.24,
+            "delta": -1.55,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 86.61,
-                "target": 90,
-                "volume": 4226
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -7248,32 +7241,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 87.84,
+                "value": 87.9,
                 "target": 90,
                 "volume": 4144
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 87.76,
+                "value": 87.64,
                 "target": 90,
                 "volume": 4446
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 88.45,
+                "target": 90,
+                "volume": 3636
               }
             ]
           },
           "sla_pas": {
-            "value": 98.56,
+            "value": 99.4,
             "target": 95,
-            "delta": 3.56,
+            "delta": 4.4,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 99.62,
-                "target": 95,
-                "volume": 129
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -7284,7 +7277,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "20 Nov",
                 "isoDate": "2026-11-20",
-                "value": 97.46,
+                "value": 97.47,
                 "target": 95,
                 "volume": 120
               },
@@ -7333,25 +7326,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 98.91,
+                "value": 98.92,
                 "target": 95,
-                "volume": 278
+                "volume": 286
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 98.15,
+                "target": 95,
+                "volume": 166
               }
             ]
           },
           "fv_pas": {
-            "value": 65.47,
+            "value": 56.02,
             "target": 90,
-            "delta": -24.53,
+            "delta": -33.98,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 55.43,
-                "target": 90,
-                "volume": 129
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -7397,7 +7390,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 64.34,
+                "value": 64.33,
                 "target": 90,
                 "volume": 149
               },
@@ -7411,25 +7404,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 79.07,
+                "value": 78.77,
                 "target": 90,
-                "volume": 278
+                "volume": 286
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 69.21,
+                "target": 90,
+                "volume": 166
               }
             ]
           },
           "sla_expreso": {
-            "value": 82.99,
+            "value": 83.49,
             "target": 95,
-            "delta": -12.01,
+            "delta": -11.51,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 83.95,
-                "target": 95,
-                "volume": 162
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -7492,22 +7485,22 @@ window.NACIONAL_DATA = {
                 "value": 82.99,
                 "target": 95,
                 "volume": 147
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 83.49,
+                "target": 95,
+                "volume": 212
               }
             ]
           },
           "fv_expreso": {
-            "value": 85.92,
+            "value": 90.74,
             "target": 90,
-            "delta": -4.08,
-            "status": "danger",
+            "delta": 0.74,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 91.49,
-                "target": 90,
-                "volume": 162
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -7553,27 +7546,34 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 91.86,
+                "value": 91.95,
                 "target": 90,
                 "volume": 162
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 92.68,
+                "value": 93.1,
                 "target": 90,
                 "volume": 144
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 85.92,
+                "value": 86.25,
                 "target": 90,
                 "volume": 147
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.74,
+                "target": 90,
+                "volume": 212
               }
             ]
           },
-          "vencidos": 4724
+          "vencidos": 3802
         }
       }
     },
@@ -7587,17 +7587,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 3900,
+          "totalVolume": 5488,
           "q": {
-            "total": 3900,
-            "paq_ar": 3691,
-            "pas": 209,
-            "expreso": 81
+            "total": 5488,
+            "paq_ar": 5221,
+            "pas": 267,
+            "expreso": 132
           },
           "sla_paqar": {
-            "value": 96.99,
+            "value": 97.13,
             "target": 95,
-            "delta": 1.99,
+            "delta": 2.13,
             "status": "ok",
             "series": [
               {
@@ -7680,9 +7680,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 87.38,
+            "value": 87.7,
             "target": 90,
-            "delta": -2.62,
+            "delta": -2.3,
             "status": "warning",
             "series": [
               {
@@ -7765,9 +7765,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 99.52,
+            "value": 99.63,
             "target": 95,
-            "delta": 4.52,
+            "delta": 4.63,
             "status": "ok",
             "series": [
               {
@@ -7850,9 +7850,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 53.59,
+            "value": 55.06,
             "target": 90,
-            "delta": -36.41,
+            "delta": -34.94,
             "status": "danger",
             "series": [
               {
@@ -7935,9 +7935,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 66.67,
+            "value": 65.91,
             "target": 95,
-            "delta": -28.33,
+            "delta": -29.09,
             "status": "danger",
             "series": [
               {
@@ -8020,9 +8020,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 68.42,
+            "value": 73.13,
             "target": 90,
-            "delta": -21.58,
+            "delta": -16.87,
             "status": "danger",
             "series": [
               {
@@ -8104,29 +8104,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 3900
+          "vencidos": 5488
         },
         "dia_puro": {
-          "totalVolume": 2009,
+          "totalVolume": 1585,
           "q": {
-            "total": 2009,
-            "paq_ar": 1905,
-            "pas": 104,
-            "expreso": 40
+            "total": 1585,
+            "paq_ar": 1530,
+            "pas": 55,
+            "expreso": 51
           },
           "sla_paqar": {
-            "value": 96.85,
+            "value": 97.45,
             "target": 95,
-            "delta": 1.85,
+            "delta": 2.45,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.26,
-                "target": 95,
-                "volume": 1736
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -8165,7 +8158,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 96.42,
+                "value": 96.5,
                 "target": 95,
                 "volume": 1286
               },
@@ -8189,22 +8182,22 @@ window.NACIONAL_DATA = {
                 "value": 96.85,
                 "target": 95,
                 "volume": 1905
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 97.45,
+                "target": 95,
+                "volume": 1530
               }
             ]
           },
           "fv_paqar": {
-            "value": 87.85,
+            "value": 88.37,
             "target": 90,
-            "delta": -2.15,
+            "delta": -1.63,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 88.53,
-                "target": 90,
-                "volume": 1736
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -8250,23 +8243,30 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 88.28,
+                "value": 88.29,
                 "target": 90,
                 "volume": 1465
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 86.89,
+                "value": 86.96,
                 "target": 90,
                 "volume": 1786
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 87.85,
+                "value": 87.88,
                 "target": 90,
                 "volume": 1905
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 88.37,
+                "target": 90,
+                "volume": 1530
               }
             ]
           },
@@ -8276,13 +8276,6 @@ window.NACIONAL_DATA = {
             "delta": 5,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.67,
-                "target": 95,
-                "volume": 73
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -8344,23 +8337,23 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-12-02",
                 "value": 100,
                 "target": 95,
-                "volume": 104
+                "volume": 107
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 100,
+                "target": 95,
+                "volume": 55
               }
             ]
           },
           "fv_pas": {
-            "value": 54.81,
+            "value": 63.64,
             "target": 90,
-            "delta": -35.19,
+            "delta": -26.36,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 58.43,
-                "target": 90,
-                "volume": 73
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -8406,7 +8399,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 53.34,
+                "value": 53.35,
                 "target": 90,
                 "volume": 45
               },
@@ -8420,25 +8413,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 65.7,
+                "value": 64.58,
                 "target": 90,
-                "volume": 104
+                "volume": 107
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 64.1,
+                "target": 90,
+                "volume": 55
               }
             ]
           },
           "sla_expreso": {
-            "value": 62.5,
+            "value": 64.71,
             "target": 95,
-            "delta": -32.5,
+            "delta": -30.29,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 58.62,
-                "target": 95,
-                "volume": 29
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -8501,22 +8494,22 @@ window.NACIONAL_DATA = {
                 "value": 62.5,
                 "target": 95,
                 "volume": 40
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 64.71,
+                "target": 95,
+                "volume": 51
               }
             ]
           },
           "fv_expreso": {
-            "value": 80,
+            "value": 76.92,
             "target": 90,
-            "delta": -10,
+            "delta": -13.08,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 76.92,
-                "target": 90,
-                "volume": 29
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -8562,27 +8555,34 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 86.67,
+                "value": 87.5,
                 "target": 90,
                 "volume": 38
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 60.87,
+                "value": 62.5,
                 "target": 90,
                 "volume": 41
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 80,
+                "value": 82.35,
                 "target": 90,
                 "volume": 40
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 76.92,
+                "target": 90,
+                "volume": 51
               }
             ]
           },
-          "vencidos": 2009
+          "vencidos": 1585
         }
       }
     },
@@ -8596,17 +8596,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 6925,
+          "totalVolume": 9822,
           "q": {
-            "total": 6925,
-            "paq_ar": 6816,
-            "pas": 109,
-            "expreso": 97
+            "total": 9822,
+            "paq_ar": 9600,
+            "pas": 222,
+            "expreso": 186
           },
           "sla_paqar": {
-            "value": 95.31,
+            "value": 96.12,
             "target": 95,
-            "delta": 0.31,
+            "delta": 1.12,
             "status": "ok",
             "series": [
               {
@@ -8689,9 +8689,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 81.04,
+            "value": 80.44,
             "target": 90,
-            "delta": -8.96,
+            "delta": -9.56,
             "status": "danger",
             "series": [
               {
@@ -8774,9 +8774,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 96.33,
+            "value": 95.05,
             "target": 95,
-            "delta": 1.33,
+            "delta": 0.05,
             "status": "ok",
             "series": [
               {
@@ -8859,9 +8859,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 62.39,
+            "value": 60.36,
             "target": 90,
-            "delta": -27.61,
+            "delta": -29.64,
             "status": "danger",
             "series": [
               {
@@ -8944,9 +8944,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 58.76,
+            "value": 68.82,
             "target": 95,
-            "delta": -36.24,
+            "delta": -26.18,
             "status": "danger",
             "series": [
               {
@@ -9029,10 +9029,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 92,
+            "value": 87.63,
             "target": 90,
-            "delta": 2,
-            "status": "ok",
+            "delta": -2.37,
+            "status": "warning",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -9113,29 +9113,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 6925
+          "vencidos": 9822
         },
         "dia_puro": {
-          "totalVolume": 3463,
+          "totalVolume": 2896,
           "q": {
-            "total": 3463,
-            "paq_ar": 3413,
-            "pas": 50,
-            "expreso": 43
+            "total": 2896,
+            "paq_ar": 2784,
+            "pas": 112,
+            "expreso": 89
           },
           "sla_paqar": {
-            "value": 94.58,
+            "value": 97.67,
             "target": 95,
-            "delta": -0.42,
-            "status": "warning",
+            "delta": 2.67,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 94.93,
-                "target": 95,
-                "volume": 3271
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -9181,43 +9174,43 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 98.31,
+                "value": 98.35,
                 "target": 95,
                 "volume": 2545
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 96.03,
+                "value": 96.09,
                 "target": 95,
                 "volume": 3403
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 94.58,
+                "value": 94.9,
                 "target": 95,
                 "volume": 3413
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 97.67,
+                "target": 95,
+                "volume": 2784
               }
             ]
           },
           "fv_paqar": {
-            "value": 81.6,
+            "value": 80.64,
             "target": 90,
-            "delta": -8.4,
+            "delta": -9.36,
             "status": "danger",
             "series": [
               {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 82.71,
-                "target": 90,
-                "volume": 3271
-              },
-              {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
-                "value": 79.9,
+                "value": 79.91,
                 "target": 90,
                 "volume": 2966
               },
@@ -9245,7 +9238,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 81.89,
+                "value": 81.91,
                 "target": 90,
                 "volume": 2657
               },
@@ -9259,39 +9252,39 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 83.93,
+                "value": 83.91,
                 "target": 90,
                 "volume": 2545
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 80.5,
+                "value": 80.32,
                 "target": 90,
                 "volume": 3403
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 81.6,
+                "value": 80.4,
                 "target": 90,
                 "volume": 3413
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 80.64,
+                "target": 90,
+                "volume": 2784
               }
             ]
           },
           "sla_pas": {
-            "value": 92,
+            "value": 93.75,
             "target": 95,
-            "delta": -3,
+            "delta": -1.25,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 98.41,
-                "target": 95,
-                "volume": 126
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -9351,29 +9344,29 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 97.63,
+                "value": 97.7,
                 "target": 95,
-                "volume": 50
+                "volume": 51
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.46,
+                "target": 95,
+                "volume": 112
               }
             ]
           },
           "fv_pas": {
-            "value": 50,
+            "value": 58.93,
             "target": 90,
-            "delta": -40,
+            "delta": -31.07,
             "status": "danger",
             "series": [
               {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 51.96,
-                "target": 90,
-                "volume": 126
-              },
-              {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
-                "value": 68.2,
+                "value": 68.21,
                 "target": 90,
                 "volume": 99
               },
@@ -9394,7 +9387,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 61.06,
+                "value": 61.05,
                 "target": 90,
                 "volume": 105
               },
@@ -9429,25 +9422,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 49.57,
+                "value": 49.07,
                 "target": 90,
-                "volume": 50
+                "volume": 51
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 51.62,
+                "target": 90,
+                "volume": 112
               }
             ]
           },
           "sla_expreso": {
-            "value": 69.77,
+            "value": 79.78,
             "target": 95,
-            "delta": -25.23,
+            "delta": -15.22,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 66.67,
-                "target": 95,
-                "volume": 54
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -9510,22 +9503,22 @@ window.NACIONAL_DATA = {
                 "value": 69.77,
                 "target": 95,
                 "volume": 43
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 79.78,
+                "target": 95,
+                "volume": 89
               }
             ]
           },
           "fv_expreso": {
-            "value": 94.12,
+            "value": 83.78,
             "target": 90,
-            "delta": 4.12,
-            "status": "ok",
+            "delta": -6.22,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 72.73,
-                "target": 90,
-                "volume": 54
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -9571,27 +9564,34 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 87.5,
+                "value": 87.88,
                 "target": 90,
                 "volume": 64
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 90.91,
+                "value": 89.74,
                 "target": 90,
                 "volume": 54
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 94.12,
+                "value": 90.48,
                 "target": 90,
                 "volume": 43
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 83.78,
+                "target": 90,
+                "volume": 89
               }
             ]
           },
-          "vencidos": 3463
+          "vencidos": 2896
         }
       }
     },
@@ -9605,17 +9605,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 1219,
+          "totalVolume": 1772,
           "q": {
-            "total": 1219,
-            "paq_ar": 1178,
-            "pas": 41,
-            "expreso": 35
+            "total": 1772,
+            "paq_ar": 1697,
+            "pas": 75,
+            "expreso": 62
           },
           "sla_paqar": {
-            "value": 94.48,
+            "value": 94.34,
             "target": 95,
-            "delta": -0.52,
+            "delta": -0.66,
             "status": "warning",
             "series": [
               {
@@ -9698,9 +9698,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 89.44,
+            "value": 89.09,
             "target": 90,
-            "delta": -0.56,
+            "delta": -0.91,
             "status": "warning",
             "series": [
               {
@@ -9783,9 +9783,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 80.49,
+            "value": 82.67,
             "target": 95,
-            "delta": -14.51,
+            "delta": -12.33,
             "status": "danger",
             "series": [
               {
@@ -9868,9 +9868,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 58.54,
+            "value": 56,
             "target": 90,
-            "delta": -31.46,
+            "delta": -34,
             "status": "danger",
             "series": [
               {
@@ -9953,9 +9953,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 14.29,
+            "value": 14.52,
             "target": 95,
-            "delta": -80.71,
+            "delta": -80.48,
             "status": "danger",
             "series": [
               {
@@ -10038,9 +10038,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 77.78,
+            "value": 82.35,
             "target": 90,
-            "delta": -12.22,
+            "delta": -7.65,
             "status": "danger",
             "series": [
               {
@@ -10122,29 +10122,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 1219
+          "vencidos": 1772
         },
         "dia_puro": {
-          "totalVolume": 630,
+          "totalVolume": 552,
           "q": {
-            "total": 630,
-            "paq_ar": 620,
-            "pas": 10,
-            "expreso": 14
+            "total": 552,
+            "paq_ar": 519,
+            "pas": 33,
+            "expreso": 27
           },
           "sla_paqar": {
-            "value": 95.97,
+            "value": 94.03,
             "target": 95,
-            "delta": 0.97,
-            "status": "ok",
+            "delta": -0.97,
+            "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 90.06,
-                "target": 95,
-                "volume": 674
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -10207,22 +10200,22 @@ window.NACIONAL_DATA = {
                 "value": 95.97,
                 "target": 95,
                 "volume": 620
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 94.03,
+                "target": 95,
+                "volume": 519
               }
             ]
           },
           "fv_paqar": {
-            "value": 88.67,
+            "value": 88.28,
             "target": 90,
-            "delta": -1.33,
+            "delta": -1.72,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 87.59,
-                "target": 90,
-                "volume": 674
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -10275,32 +10268,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 90.31,
+                "value": 89.94,
                 "target": 90,
                 "volume": 558
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 88.67,
+                "value": 88.98,
                 "target": 90,
                 "volume": 620
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 88.28,
+                "target": 90,
+                "volume": 519
               }
             ]
           },
           "sla_pas": {
-            "value": 100,
+            "value": 84.85,
             "target": 95,
-            "delta": 5,
-            "status": "ok",
+            "delta": -10.15,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 66.67,
-                "target": 95,
-                "volume": 15
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -10362,23 +10355,23 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-12-02",
                 "value": 100,
                 "target": 95,
-                "volume": 10
+                "volume": 11
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 80.84,
+                "target": 95,
+                "volume": 33
               }
             ]
           },
           "fv_pas": {
-            "value": 50,
+            "value": 54.55,
             "target": 90,
-            "delta": -40,
+            "delta": -35.45,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 84.38,
-                "target": 90,
-                "volume": 15
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -10424,7 +10417,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 52.97,
+                "value": 52.98,
                 "target": 90,
                 "volume": 15
               },
@@ -10438,25 +10431,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 50,
+                "value": 46.67,
                 "target": 90,
-                "volume": 10
+                "volume": 11
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 62.21,
+                "target": 90,
+                "volume": 33
               }
             ]
           },
           "sla_expreso": {
-            "value": 14.29,
+            "value": 14.81,
             "target": 95,
-            "delta": -80.71,
+            "delta": -80.19,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 50,
-                "target": 95,
-                "volume": 20
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -10519,22 +10512,22 @@ window.NACIONAL_DATA = {
                 "value": 14.29,
                 "target": 95,
                 "volume": 14
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 14.81,
+                "target": 95,
+                "volume": 27
               }
             ]
           },
           "fv_expreso": {
-            "value": 50,
+            "value": 100,
             "target": 90,
-            "delta": -40,
-            "status": "danger",
+            "delta": 10,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 100,
-                "target": 90,
-                "volume": 20
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -10587,20 +10580,27 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 85.71,
+                "value": 83.33,
                 "target": 90,
                 "volume": 21
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 50,
+                "value": 75,
                 "target": 90,
                 "volume": 14
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 100,
+                "target": 90,
+                "volume": 27
               }
             ]
           },
-          "vencidos": 630
+          "vencidos": 552
         }
       }
     },
@@ -10614,17 +10614,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 14350,
+          "totalVolume": 20470,
           "q": {
-            "total": 14350,
-            "paq_ar": 13725,
-            "pas": 625,
-            "expreso": 576
+            "total": 20470,
+            "paq_ar": 19619,
+            "pas": 851,
+            "expreso": 952
           },
           "sla_paqar": {
-            "value": 93.03,
+            "value": 92.9,
             "target": 95,
-            "delta": -1.97,
+            "delta": -2.1,
             "status": "warning",
             "series": [
               {
@@ -10707,9 +10707,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 82.07,
+            "value": 82.17,
             "target": 90,
-            "delta": -7.93,
+            "delta": -7.83,
             "status": "danger",
             "series": [
               {
@@ -10792,9 +10792,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 97.12,
+            "value": 97.18,
             "target": 95,
-            "delta": 2.12,
+            "delta": 2.18,
             "status": "ok",
             "series": [
               {
@@ -10877,9 +10877,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 56.96,
+            "value": 58.75,
             "target": 90,
-            "delta": -33.04,
+            "delta": -31.25,
             "status": "danger",
             "series": [
               {
@@ -10962,9 +10962,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 48.09,
+            "value": 54.83,
             "target": 95,
-            "delta": -46.91,
+            "delta": -40.17,
             "status": "danger",
             "series": [
               {
@@ -11047,9 +11047,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 85.78,
+            "value": 85.65,
             "target": 90,
-            "delta": -4.22,
+            "delta": -4.35,
             "status": "danger",
             "series": [
               {
@@ -11131,29 +11131,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 14350
+          "vencidos": 20470
         },
         "dia_puro": {
-          "totalVolume": 7332,
+          "totalVolume": 6113,
           "q": {
-            "total": 7332,
-            "paq_ar": 7045,
-            "pas": 287,
-            "expreso": 307
+            "total": 6113,
+            "paq_ar": 5894,
+            "pas": 219,
+            "expreso": 376
           },
           "sla_paqar": {
-            "value": 92.56,
+            "value": 92.31,
             "target": 95,
-            "delta": -2.44,
+            "delta": -2.69,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 91.29,
-                "target": 95,
-                "volume": 7018
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -11199,39 +11192,39 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 95.63,
+                "value": 95.64,
                 "target": 95,
                 "volume": 5898
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 93.53,
+                "value": 93.58,
                 "target": 95,
                 "volume": 6680
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 92.56,
+                "value": 92.76,
                 "target": 95,
                 "volume": 7045
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 92.31,
+                "target": 95,
+                "volume": 5894
               }
             ]
           },
           "fv_paqar": {
-            "value": 80.67,
+            "value": 82.7,
             "target": 90,
-            "delta": -9.33,
+            "delta": -7.3,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 80.13,
-                "target": 90,
-                "volume": 7018
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -11249,7 +11242,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "24 Nov",
                 "isoDate": "2026-11-24",
-                "value": 80.59,
+                "value": 80.6,
                 "target": 90,
                 "volume": 6466
               },
@@ -11270,46 +11263,46 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 82.25,
+                "value": 82.26,
                 "target": 90,
                 "volume": 5152
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 80.88,
+                "value": 80.95,
                 "target": 90,
                 "volume": 5898
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 83.53,
+                "value": 83.47,
                 "target": 90,
                 "volume": 6680
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 80.67,
+                "value": 80.54,
                 "target": 90,
                 "volume": 7045
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 82.7,
+                "target": 90,
+                "volume": 5894
               }
             ]
           },
           "sla_pas": {
-            "value": 96.17,
+            "value": 97.26,
             "target": 95,
-            "delta": 1.17,
+            "delta": 2.26,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 98.46,
-                "target": 95,
-                "volume": 156
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -11369,25 +11362,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 90.95,
+                "value": 91.01,
                 "target": 95,
-                "volume": 287
+                "volume": 294
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 98.89,
+                "target": 95,
+                "volume": 219
               }
             ]
           },
           "fv_pas": {
-            "value": 56.45,
+            "value": 64.84,
             "target": 90,
-            "delta": -33.55,
+            "delta": -25.16,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 56.3,
-                "target": 90,
-                "volume": 156
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -11405,7 +11398,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "24 Nov",
                 "isoDate": "2026-11-24",
-                "value": 62.6,
+                "value": 62.61,
                 "target": 90,
                 "volume": 183
               },
@@ -11447,25 +11440,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 63.09,
+                "value": 63.19,
                 "target": 90,
-                "volume": 287
+                "volume": 294
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 60.42,
+                "target": 90,
+                "volume": 219
               }
             ]
           },
           "sla_expreso": {
-            "value": 54.72,
+            "value": 63.83,
             "target": 95,
-            "delta": -40.28,
+            "delta": -31.17,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 56.55,
-                "target": 95,
-                "volume": 290
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -11525,25 +11518,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 54.72,
+                "value": 56.35,
                 "target": 95,
                 "volume": 307
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 63.83,
+                "target": 95,
+                "volume": 376
               }
             ]
           },
           "fv_expreso": {
-            "value": 86.6,
+            "value": 87.04,
             "target": 90,
-            "delta": -3.4,
-            "status": "danger",
+            "delta": -2.96,
+            "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 78.38,
-                "target": 90,
-                "volume": 290
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -11582,34 +11575,41 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 85.33,
+                "value": 85.09,
                 "target": 90,
                 "volume": 369
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 80.99,
+                "value": 82.35,
                 "target": 90,
                 "volume": 252
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 85.12,
+                "value": 83.92,
                 "target": 90,
                 "volume": 269
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 86.6,
+                "value": 85.81,
                 "target": 90,
                 "volume": 307
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 87.04,
+                "target": 90,
+                "volume": 376
               }
             ]
           },
-          "vencidos": 7332
+          "vencidos": 6113
         }
       }
     },
@@ -11623,17 +11623,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 11786,
+          "totalVolume": 16888,
           "q": {
-            "total": 11786,
-            "paq_ar": 11494,
-            "pas": 292,
-            "expreso": 368
+            "total": 16888,
+            "paq_ar": 16405,
+            "pas": 483,
+            "expreso": 624
           },
           "sla_paqar": {
-            "value": 97.29,
+            "value": 97.27,
             "target": 95,
-            "delta": 2.29,
+            "delta": 2.27,
             "status": "ok",
             "series": [
               {
@@ -11716,9 +11716,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 92.6,
+            "value": 92.28,
             "target": 90,
-            "delta": 2.6,
+            "delta": 2.28,
             "status": "ok",
             "series": [
               {
@@ -11801,10 +11801,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 94.52,
+            "value": 95.45,
             "target": 95,
-            "delta": -0.48,
-            "status": "warning",
+            "delta": 0.45,
+            "status": "ok",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -11886,9 +11886,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 68.49,
+            "value": 64.8,
             "target": 90,
-            "delta": -21.51,
+            "delta": -25.2,
             "status": "danger",
             "series": [
               {
@@ -11971,9 +11971,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 64.95,
+            "value": 67.79,
             "target": 95,
-            "delta": -30.05,
+            "delta": -27.21,
             "status": "danger",
             "series": [
               {
@@ -12056,9 +12056,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 91.06,
+            "value": 90.19,
             "target": 90,
-            "delta": 1.06,
+            "delta": 0.19,
             "status": "ok",
             "series": [
               {
@@ -12140,29 +12140,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 11786
+          "vencidos": 16888
         },
         "dia_puro": {
-          "totalVolume": 6103,
+          "totalVolume": 5098,
           "q": {
-            "total": 6103,
-            "paq_ar": 5952,
-            "pas": 151,
-            "expreso": 202
+            "total": 5098,
+            "paq_ar": 4911,
+            "pas": 187,
+            "expreso": 256
           },
           "sla_paqar": {
-            "value": 96.88,
+            "value": 97.03,
             "target": 95,
-            "delta": 1.88,
+            "delta": 2.03,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.36,
-                "target": 95,
-                "volume": 5571
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -12222,25 +12215,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 96.88,
+                "value": 97.03,
                 "target": 95,
                 "volume": 5952
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 97.03,
+                "target": 95,
+                "volume": 4911
               }
             ]
           },
           "fv_paqar": {
-            "value": 92.59,
+            "value": 91.61,
             "target": 90,
-            "delta": 2.59,
+            "delta": 1.61,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 91.08,
-                "target": 90,
-                "volume": 5571
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -12279,7 +12272,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 91.77,
+                "value": 91.78,
                 "target": 90,
                 "volume": 4153
               },
@@ -12293,32 +12286,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 92.6,
+                "value": 92.52,
                 "target": 90,
                 "volume": 5542
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 92.59,
+                "value": 92.58,
                 "target": 90,
                 "volume": 5952
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 91.61,
+                "target": 90,
+                "volume": 4911
               }
             ]
           },
           "sla_pas": {
-            "value": 92.72,
+            "value": 97.33,
             "target": 95,
-            "delta": -2.28,
-            "status": "warning",
+            "delta": 2.33,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 94.12,
-                "target": 95,
-                "volume": 172
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -12338,7 +12331,7 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-11-24",
                 "value": 98.33,
                 "target": 95,
-                "volume": 117
+                "volume": 118
               },
               {
                 "dateLabel": "25 Nov",
@@ -12378,25 +12371,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 91.9,
+                "value": 91.56,
                 "target": 95,
-                "volume": 151
+                "volume": 155
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.83,
+                "target": 95,
+                "volume": 187
               }
             ]
           },
           "fv_pas": {
-            "value": 67.55,
+            "value": 59.89,
             "target": 90,
-            "delta": -22.45,
+            "delta": -30.11,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 75.69,
-                "target": 90,
-                "volume": 172
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -12414,9 +12407,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "24 Nov",
                 "isoDate": "2026-11-24",
-                "value": 64.18,
+                "value": 64.23,
                 "target": 90,
-                "volume": 117
+                "volume": 118
               },
               {
                 "dateLabel": "25 Nov",
@@ -12456,25 +12449,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 52.65,
+                "value": 52.14,
                 "target": 90,
-                "volume": 151
+                "volume": 155
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 71.87,
+                "target": 90,
+                "volume": 187
               }
             ]
           },
           "sla_expreso": {
-            "value": 73.27,
+            "value": 71.48,
             "target": 95,
-            "delta": -21.73,
+            "delta": -23.52,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 76.92,
-                "target": 95,
-                "volume": 182
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -12534,25 +12527,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 73.27,
+                "value": 73.76,
                 "target": 95,
                 "volume": 202
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 71.48,
+                "target": 95,
+                "volume": 256
               }
             ]
           },
           "fv_expreso": {
-            "value": 92.47,
+            "value": 90.83,
             "target": 90,
-            "delta": 2.47,
+            "delta": 0.83,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 89.47,
-                "target": 90,
-                "volume": 182
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -12598,27 +12591,34 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 88.33,
+                "value": 88.52,
                 "target": 90,
                 "volume": 215
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 89.53,
+                "value": 89.36,
                 "target": 90,
                 "volume": 166
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 92.47,
+                "value": 90.27,
                 "target": 90,
                 "volume": 202
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.83,
+                "target": 90,
+                "volume": 256
               }
             ]
           },
-          "vencidos": 6103
+          "vencidos": 5098
         }
       }
     },
@@ -12632,17 +12632,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 4215,
+          "totalVolume": 5968,
           "q": {
-            "total": 4215,
-            "paq_ar": 4045,
-            "pas": 170,
-            "expreso": 136
+            "total": 5968,
+            "paq_ar": 5728,
+            "pas": 240,
+            "expreso": 228
           },
           "sla_paqar": {
-            "value": 95.87,
+            "value": 95.79,
             "target": 95,
-            "delta": 0.87,
+            "delta": 0.79,
             "status": "ok",
             "series": [
               {
@@ -12725,9 +12725,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 88.33,
+            "value": 87.99,
             "target": 90,
-            "delta": -1.67,
+            "delta": -2.01,
             "status": "warning",
             "series": [
               {
@@ -12810,9 +12810,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 90,
+            "value": 83.75,
             "target": 95,
-            "delta": -5,
+            "delta": -11.25,
             "status": "danger",
             "series": [
               {
@@ -12895,9 +12895,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 65.88,
+            "value": 70.42,
             "target": 90,
-            "delta": -24.12,
+            "delta": -19.58,
             "status": "danger",
             "series": [
               {
@@ -12980,9 +12980,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 58.09,
+            "value": 60.53,
             "target": 95,
-            "delta": -36.91,
+            "delta": -34.47,
             "status": "danger",
             "series": [
               {
@@ -13065,9 +13065,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 95.65,
+            "value": 90.1,
             "target": 90,
-            "delta": 5.65,
+            "delta": 0.1,
             "status": "ok",
             "series": [
               {
@@ -13149,29 +13149,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 4215
+          "vencidos": 5968
         },
         "dia_puro": {
-          "totalVolume": 2255,
+          "totalVolume": 1743,
           "q": {
-            "total": 2255,
-            "paq_ar": 2139,
-            "pas": 116,
-            "expreso": 76
+            "total": 1743,
+            "paq_ar": 1683,
+            "pas": 60,
+            "expreso": 92
           },
           "sla_paqar": {
-            "value": 96.03,
+            "value": 95.07,
             "target": 95,
-            "delta": 1.03,
+            "delta": 0.07,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.18,
-                "target": 95,
-                "volume": 2723
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -13210,7 +13203,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 96.31,
+                "value": 96.37,
                 "target": 95,
                 "volume": 1516
               },
@@ -13224,32 +13217,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 95.7,
+                "value": 95.75,
                 "target": 95,
                 "volume": 1906
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 96.03,
+                "value": 96.4,
                 "target": 95,
                 "volume": 2139
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 95.07,
+                "target": 95,
+                "volume": 1683
               }
             ]
           },
           "fv_paqar": {
-            "value": 88.21,
+            "value": 87.34,
             "target": 90,
-            "delta": -1.79,
+            "delta": -2.66,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 88.3,
-                "target": 90,
-                "volume": 2723
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -13281,53 +13274,53 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 88.8,
+                "value": 88.82,
                 "target": 90,
                 "volume": 1553
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 89.57,
+                "value": 89.58,
                 "target": 90,
                 "volume": 1516
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 88.29,
+                "value": 88.22,
                 "target": 90,
                 "volume": 1549
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 88.47,
+                "value": 88.54,
                 "target": 90,
                 "volume": 1906
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 88.21,
+                "value": 88.02,
                 "target": 90,
                 "volume": 2139
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 87.34,
+                "target": 90,
+                "volume": 1683
               }
             ]
           },
           "sla_pas": {
-            "value": 96.55,
+            "value": 68.33,
             "target": 95,
-            "delta": 1.55,
-            "status": "ok",
+            "delta": -26.67,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 72.54,
-                "target": 95,
-                "volume": 38
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -13338,7 +13331,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "20 Nov",
                 "isoDate": "2026-11-20",
-                "value": 80.17,
+                "value": 80.16,
                 "target": 95,
                 "volume": 69
               },
@@ -13380,32 +13373,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 64.15,
+                "value": 71.29,
                 "target": 95,
-                "volume": 54
+                "volume": 55
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 96.49,
+                "value": 84.63,
                 "target": 95,
-                "volume": 116
+                "volume": 125
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 65.84,
+                "target": 95,
+                "volume": 60
               }
             ]
           },
           "fv_pas": {
-            "value": 63.79,
+            "value": 81.67,
             "target": 90,
-            "delta": -26.21,
+            "delta": -8.33,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 58.89,
-                "target": 90,
-                "volume": 38
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -13458,32 +13451,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 78.2,
+                "value": 71.06,
                 "target": 90,
-                "volume": 54
+                "volume": 55
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 66.83,
+                "value": 71.62,
                 "target": 90,
-                "volume": 116
+                "volume": 125
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 86.58,
+                "target": 90,
+                "volume": 60
               }
             ]
           },
           "sla_expreso": {
-            "value": 56.58,
+            "value": 63.04,
             "target": 95,
-            "delta": -38.42,
+            "delta": -31.96,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 64.06,
-                "target": 95,
-                "volume": 64
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -13543,25 +13536,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 56.58,
+                "value": 57.89,
                 "target": 95,
                 "volume": 76
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 63.04,
+                "target": 95,
+                "volume": 92
               }
             ]
           },
           "fv_expreso": {
-            "value": 95.65,
+            "value": 83.78,
             "target": 90,
-            "delta": 5.65,
-            "status": "ok",
+            "delta": -6.22,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 88.1,
-                "target": 90,
-                "volume": 64
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -13607,27 +13600,34 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 83.67,
+                "value": 82.35,
                 "target": 90,
                 "volume": 81
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 95.65,
+                "value": 96.67,
                 "target": 90,
                 "volume": 60
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 95.65,
+                "value": 91.18,
                 "target": 90,
                 "volume": 76
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 83.78,
+                "target": 90,
+                "volume": 92
               }
             ]
           },
-          "vencidos": 2255
+          "vencidos": 1743
         }
       }
     },
@@ -13641,17 +13641,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 944,
+          "totalVolume": 1360,
           "q": {
-            "total": 944,
-            "paq_ar": 834,
-            "pas": 110,
-            "expreso": 26
+            "total": 1360,
+            "paq_ar": 1198,
+            "pas": 162,
+            "expreso": 40
           },
           "sla_paqar": {
-            "value": 95.2,
+            "value": 95.08,
             "target": 95,
-            "delta": 0.2,
+            "delta": 0.08,
             "status": "ok",
             "series": [
               {
@@ -13734,9 +13734,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 94.31,
+            "value": 94.76,
             "target": 90,
-            "delta": 4.31,
+            "delta": 4.76,
             "status": "ok",
             "series": [
               {
@@ -13819,9 +13819,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 70.91,
+            "value": 77.16,
             "target": 95,
-            "delta": -24.09,
+            "delta": -17.84,
             "status": "danger",
             "series": [
               {
@@ -13904,9 +13904,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 57.27,
+            "value": 59.88,
             "target": 90,
-            "delta": -32.73,
+            "delta": -30.12,
             "status": "danger",
             "series": [
               {
@@ -13989,9 +13989,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 19.23,
+            "value": 40,
             "target": 95,
-            "delta": -75.77,
+            "delta": -55,
             "status": "danger",
             "series": [
               {
@@ -14074,9 +14074,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 60,
+            "value": 81.25,
             "target": 90,
-            "delta": -30,
+            "delta": -8.75,
             "status": "danger",
             "series": [
               {
@@ -14158,29 +14158,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 944
+          "vencidos": 1360
         },
         "dia_puro": {
-          "totalVolume": 465,
+          "totalVolume": 416,
           "q": {
-            "total": 465,
-            "paq_ar": 427,
-            "pas": 38,
-            "expreso": 12
+            "total": 416,
+            "paq_ar": 364,
+            "pas": 52,
+            "expreso": 14
           },
           "sla_paqar": {
-            "value": 94.85,
+            "value": 94.78,
             "target": 95,
-            "delta": -0.15,
+            "delta": -0.22,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 87.74,
-                "target": 95,
-                "volume": 530
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -14243,22 +14236,22 @@ window.NACIONAL_DATA = {
                 "value": 94.85,
                 "target": 95,
                 "volume": 427
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 94.78,
+                "target": 95,
+                "volume": 364
               }
             ]
           },
           "fv_paqar": {
-            "value": 95.91,
+            "value": 96.23,
             "target": 90,
-            "delta": 5.91,
+            "delta": 6.23,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 92.25,
-                "target": 90,
-                "volume": 530
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -14304,39 +14297,39 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 90.31,
+                "value": 90.35,
                 "target": 90,
                 "volume": 454
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 92.57,
+                "value": 92.72,
                 "target": 90,
                 "volume": 407
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 95.91,
+                "value": 95.59,
                 "target": 90,
                 "volume": 427
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 96.23,
+                "target": 90,
+                "volume": 364
               }
             ]
           },
           "sla_pas": {
-            "value": 52.63,
+            "value": 90.38,
             "target": 95,
-            "delta": -42.37,
+            "delta": -4.62,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 100,
-                "target": 95,
-                "volume": 47
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -14399,22 +14392,22 @@ window.NACIONAL_DATA = {
                 "value": 70.82,
                 "target": 95,
                 "volume": 38
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 94.44,
+                "target": 95,
+                "volume": 52
               }
             ]
           },
           "fv_pas": {
-            "value": 78.95,
+            "value": 65.38,
             "target": 90,
-            "delta": -11.05,
+            "delta": -24.62,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 82.27,
-                "target": 90,
-                "volume": 47
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -14477,22 +14470,22 @@ window.NACIONAL_DATA = {
                 "value": 82.2,
                 "target": 90,
                 "volume": 38
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 60.45,
+                "target": 90,
+                "volume": 52
               }
             ]
           },
           "sla_expreso": {
-            "value": 25,
+            "value": 78.57,
             "target": 95,
-            "delta": -70,
+            "delta": -16.43,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 27.78,
-                "target": 95,
-                "volume": 18
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -14555,22 +14548,22 @@ window.NACIONAL_DATA = {
                 "value": 25,
                 "target": 95,
                 "volume": 12
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 78.57,
+                "target": 95,
+                "volume": 14
               }
             ]
           },
           "fv_expreso": {
-            "value": 100,
+            "value": 85.71,
             "target": 90,
-            "delta": 10,
-            "status": "ok",
+            "delta": -4.29,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 72.73,
-                "target": 90,
-                "volume": 18
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -14616,14 +14609,14 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 80,
+                "value": 83.33,
                 "target": 90,
                 "volume": 8
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 50,
+                "value": 75,
                 "target": 90,
                 "volume": 14
               },
@@ -14633,10 +14626,17 @@ window.NACIONAL_DATA = {
                 "value": 100,
                 "target": 90,
                 "volume": 12
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 85.71,
+                "target": 90,
+                "volume": 14
               }
             ]
           },
-          "vencidos": 465
+          "vencidos": 416
         }
       }
     },
@@ -14650,17 +14650,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 1069,
+          "totalVolume": 1547,
           "q": {
-            "total": 1069,
-            "paq_ar": 1052,
-            "pas": 17,
-            "expreso": 23
+            "total": 1547,
+            "paq_ar": 1521,
+            "pas": 26,
+            "expreso": 36
           },
           "sla_paqar": {
-            "value": 96.01,
+            "value": 95.86,
             "target": 95,
-            "delta": 1.01,
+            "delta": 0.86,
             "status": "ok",
             "series": [
               {
@@ -14743,9 +14743,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 87.4,
+            "value": 87.7,
             "target": 90,
-            "delta": -2.6,
+            "delta": -2.3,
             "status": "warning",
             "series": [
               {
@@ -14913,9 +14913,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 41.18,
+            "value": 50,
             "target": 90,
-            "delta": -48.82,
+            "delta": -40,
             "status": "danger",
             "series": [
               {
@@ -14998,9 +14998,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 21.74,
+            "value": 22.22,
             "target": 95,
-            "delta": -73.26,
+            "delta": -72.78,
             "status": "danger",
             "series": [
               {
@@ -15167,29 +15167,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 1069
+          "vencidos": 1547
         },
         "dia_puro": {
-          "totalVolume": 501,
+          "totalVolume": 478,
           "q": {
-            "total": 501,
-            "paq_ar": 487,
-            "pas": 14,
-            "expreso": 8
+            "total": 478,
+            "paq_ar": 469,
+            "pas": 9,
+            "expreso": 13
           },
           "sla_paqar": {
-            "value": 97.33,
+            "value": 95.31,
             "target": 95,
-            "delta": 2.33,
+            "delta": 0.31,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 95.5,
-                "target": 95,
-                "volume": 666
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -15249,25 +15242,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 97.33,
+                "value": 97.54,
                 "target": 95,
                 "volume": 487
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 95.31,
+                "target": 95,
+                "volume": 469
               }
             ]
           },
           "fv_paqar": {
-            "value": 85.48,
+            "value": 87.89,
             "target": 90,
-            "delta": -4.52,
-            "status": "danger",
+            "delta": -2.11,
+            "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 88.46,
-                "target": 90,
-                "volume": 666
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -15299,7 +15292,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 84.86,
+                "value": 84.95,
                 "target": 90,
                 "volume": 369
               },
@@ -15313,23 +15306,30 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 87.01,
+                "value": 87.11,
                 "target": 90,
                 "volume": 524
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 89.09,
+                "value": 89.21,
                 "target": 90,
                 "volume": 565
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 85.48,
+                "value": 85.83,
                 "target": 90,
                 "volume": 487
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 87.89,
+                "target": 90,
+                "volume": 469
               }
             ]
           },
@@ -15339,13 +15339,6 @@ window.NACIONAL_DATA = {
             "delta": 5,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 100,
-                "target": 95,
-                "volume": 15
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -15408,22 +15401,22 @@ window.NACIONAL_DATA = {
                 "value": 100,
                 "target": 95,
                 "volume": 14
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 100,
+                "target": 95,
+                "volume": 9
               }
             ]
           },
           "fv_pas": {
-            "value": 28.57,
+            "value": 66.67,
             "target": 90,
-            "delta": -61.43,
+            "delta": -23.33,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 45.24,
-                "target": 90,
-                "volume": 15
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -15441,7 +15434,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "24 Nov",
                 "isoDate": "2026-11-24",
-                "value": 43.26,
+                "value": 43.25,
                 "target": 90,
                 "volume": 18
               },
@@ -15486,22 +15479,22 @@ window.NACIONAL_DATA = {
                 "value": 30,
                 "target": 90,
                 "volume": 14
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 60,
+                "target": 90,
+                "volume": 9
               }
             ]
           },
           "sla_expreso": {
-            "value": 25,
+            "value": 23.08,
             "target": 95,
-            "delta": -70,
+            "delta": -71.92,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 25,
-                "target": 95,
-                "volume": 12
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -15564,6 +15557,13 @@ window.NACIONAL_DATA = {
                 "value": 25,
                 "target": 95,
                 "volume": 8
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 23.08,
+                "target": 95,
+                "volume": 13
               }
             ]
           },
@@ -15573,13 +15573,6 @@ window.NACIONAL_DATA = {
             "delta": -4.29,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 83.33,
-                "target": 90,
-                "volume": 12
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -15625,7 +15618,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 75,
+                "value": 80,
                 "target": 90,
                 "volume": 7
               },
@@ -15639,13 +15632,20 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 0,
+                "value": 100,
                 "target": 90,
                 "volume": 8
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 0,
+                "target": 90,
+                "volume": 13
               }
             ]
           },
-          "vencidos": 501
+          "vencidos": 478
         }
       }
     },
@@ -15659,17 +15659,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 3183,
+          "totalVolume": 4529,
           "q": {
-            "total": 3183,
-            "paq_ar": 3076,
-            "pas": 107,
-            "expreso": 52
+            "total": 4529,
+            "paq_ar": 4370,
+            "pas": 159,
+            "expreso": 74
           },
           "sla_paqar": {
-            "value": 94.47,
+            "value": 94.53,
             "target": 95,
-            "delta": -0.53,
+            "delta": -0.47,
             "status": "warning",
             "series": [
               {
@@ -15752,9 +15752,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 91.62,
+            "value": 91.12,
             "target": 90,
-            "delta": 1.62,
+            "delta": 1.12,
             "status": "ok",
             "series": [
               {
@@ -15837,9 +15837,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 71.03,
+            "value": 72.33,
             "target": 95,
-            "delta": -23.97,
+            "delta": -22.67,
             "status": "danger",
             "series": [
               {
@@ -15922,9 +15922,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 69.16,
+            "value": 67.3,
             "target": 90,
-            "delta": -20.84,
+            "delta": -22.7,
             "status": "danger",
             "series": [
               {
@@ -16007,9 +16007,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 46.15,
+            "value": 48.65,
             "target": 95,
-            "delta": -48.85,
+            "delta": -46.35,
             "status": "danger",
             "series": [
               {
@@ -16092,9 +16092,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 63.64,
+            "value": 82.61,
             "target": 90,
-            "delta": -26.36,
+            "delta": -7.39,
             "status": "danger",
             "series": [
               {
@@ -16176,29 +16176,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 3183
+          "vencidos": 4529
         },
         "dia_puro": {
-          "totalVolume": 1574,
+          "totalVolume": 1343,
           "q": {
-            "total": 1574,
-            "paq_ar": 1545,
-            "pas": 29,
-            "expreso": 25
+            "total": 1343,
+            "paq_ar": 1294,
+            "pas": 49,
+            "expreso": 22
           },
           "sla_paqar": {
-            "value": 94.3,
+            "value": 94.36,
             "target": 95,
-            "delta": -0.7,
+            "delta": -0.64,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 85.98,
-                "target": 95,
-                "volume": 1655
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -16258,25 +16251,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 94.3,
+                "value": 94.56,
                 "target": 95,
                 "volume": 1545
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 94.36,
+                "target": 95,
+                "volume": 1294
               }
             ]
           },
           "fv_paqar": {
-            "value": 90.57,
+            "value": 92.89,
             "target": 90,
-            "delta": 0.57,
+            "delta": 2.89,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 91.23,
-                "target": 90,
-                "volume": 1655
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -16287,74 +16280,74 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "20 Nov",
                 "isoDate": "2026-11-20",
-                "value": 91.45,
+                "value": 91.46,
                 "target": 90,
                 "volume": 1375
               },
               {
                 "dateLabel": "24 Nov",
                 "isoDate": "2026-11-24",
-                "value": 88.54,
+                "value": 88.37,
                 "target": 90,
                 "volume": 1499
               },
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 89.64,
+                "value": 89.18,
                 "target": 90,
                 "volume": 1480
               },
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 89.88,
+                "value": 87.6,
                 "target": 90,
                 "volume": 1157
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 89.86,
+                "value": 86.12,
                 "target": 90,
                 "volume": 1102
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 90.2,
+                "value": 88.37,
                 "target": 90,
                 "volume": 1151
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 92.62,
+                "value": 90.7,
                 "target": 90,
                 "volume": 1531
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 90.57,
+                "value": 90.1,
                 "target": 90,
                 "volume": 1545
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 92.89,
+                "target": 90,
+                "volume": 1294
               }
             ]
           },
           "sla_pas": {
-            "value": 79.31,
+            "value": 75.51,
             "target": 95,
-            "delta": -15.69,
+            "delta": -19.49,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 95.94,
-                "target": 95,
-                "volume": 60
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -16386,7 +16379,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 90.74,
+                "value": 90.75,
                 "target": 95,
                 "volume": 94
               },
@@ -16407,32 +16400,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 88.69,
+                "value": 88.15,
                 "target": 95,
-                "volume": 78
+                "volume": 79
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 87.26,
+                "value": 88.22,
                 "target": 95,
-                "volume": 29
+                "volume": 31
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 64.15,
+                "target": 95,
+                "volume": 49
               }
             ]
           },
           "fv_pas": {
-            "value": 79.31,
+            "value": 65.31,
             "target": 90,
-            "delta": -10.69,
+            "delta": -24.69,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 76.12,
-                "target": 90,
-                "volume": 60
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -16485,32 +16478,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 51.46,
+                "value": 51.06,
                 "target": 90,
-                "volume": 78
+                "volume": 79
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 71.32,
+                "value": 70.85,
                 "target": 90,
-                "volume": 29
+                "volume": 31
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 64.19,
+                "target": 90,
+                "volume": 49
               }
             ]
           },
           "sla_expreso": {
-            "value": 52,
+            "value": 54.55,
             "target": 95,
-            "delta": -43,
+            "delta": -40.45,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 31.82,
-                "target": 95,
-                "volume": 22
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -16573,22 +16566,22 @@ window.NACIONAL_DATA = {
                 "value": 52,
                 "target": 95,
                 "volume": 25
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 54.55,
+                "target": 95,
+                "volume": 22
               }
             ]
           },
           "fv_expreso": {
-            "value": 40,
+            "value": 100,
             "target": 90,
-            "delta": -50,
-            "status": "danger",
+            "delta": 10,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 86.67,
-                "target": 90,
-                "volume": 22
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -16641,20 +16634,27 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 83.33,
+                "value": 90.91,
                 "target": 90,
                 "volume": 27
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 40,
+                "value": 57.14,
                 "target": 90,
                 "volume": 25
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 100,
+                "target": 90,
+                "volume": 22
               }
             ]
           },
-          "vencidos": 1574
+          "vencidos": 1343
         }
       }
     },
@@ -16668,17 +16668,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 7986,
+          "totalVolume": 11337,
           "q": {
-            "total": 7986,
-            "paq_ar": 7405,
-            "pas": 581,
-            "expreso": 167
+            "total": 11337,
+            "paq_ar": 10506,
+            "pas": 831,
+            "expreso": 281
           },
           "sla_paqar": {
-            "value": 97.19,
+            "value": 97,
             "target": 95,
-            "delta": 2.19,
+            "delta": 2,
             "status": "ok",
             "series": [
               {
@@ -16761,9 +16761,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 90.2,
+            "value": 90.44,
             "target": 90,
-            "delta": 0.2,
+            "delta": 0.44,
             "status": "ok",
             "series": [
               {
@@ -16846,9 +16846,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 96.9,
+            "value": 97.35,
             "target": 95,
-            "delta": 1.9,
+            "delta": 2.35,
             "status": "ok",
             "series": [
               {
@@ -16931,9 +16931,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 63.34,
+            "value": 63.3,
             "target": 90,
-            "delta": -26.66,
+            "delta": -26.7,
             "status": "danger",
             "series": [
               {
@@ -17016,9 +17016,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 65.27,
+            "value": 58.72,
             "target": 95,
-            "delta": -29.73,
+            "delta": -36.28,
             "status": "danger",
             "series": [
               {
@@ -17101,10 +17101,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 89.53,
+            "value": 90.54,
             "target": 90,
-            "delta": -0.47,
-            "status": "warning",
+            "delta": 0.54,
+            "status": "ok",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -17185,29 +17185,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 7986
+          "vencidos": 11337
         },
         "dia_puro": {
-          "totalVolume": 4064,
+          "totalVolume": 3351,
           "q": {
-            "total": 4064,
-            "paq_ar": 3766,
-            "pas": 298,
-            "expreso": 82
+            "total": 3351,
+            "paq_ar": 3101,
+            "pas": 250,
+            "expreso": 114
           },
           "sla_paqar": {
-            "value": 97.93,
+            "value": 96.52,
             "target": 95,
-            "delta": 2.93,
+            "delta": 1.52,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.19,
-                "target": 95,
-                "volume": 3750
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -17267,25 +17260,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 97.93,
+                "value": 97.96,
                 "target": 95,
                 "volume": 3766
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 96.52,
+                "target": 95,
+                "volume": 3101
               }
             ]
           },
           "fv_paqar": {
-            "value": 90.52,
+            "value": 91.1,
             "target": 90,
-            "delta": 0.52,
+            "delta": 1.1,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 86.61,
-                "target": 90,
-                "volume": 3750
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -17324,46 +17317,46 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 90.63,
+                "value": 90.64,
                 "target": 90,
                 "volume": 2681
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 91.62,
+                "value": 91.63,
                 "target": 90,
                 "volume": 2645
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 89.86,
+                "value": 89.91,
                 "target": 90,
                 "volume": 3639
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 90.52,
+                "value": 90.42,
                 "target": 90,
                 "volume": 3766
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 91.1,
+                "target": 90,
+                "volume": 3101
               }
             ]
           },
           "sla_pas": {
-            "value": 98.99,
+            "value": 98.4,
             "target": 95,
-            "delta": 3.99,
+            "delta": 3.4,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 97.99,
-                "target": 95,
-                "volume": 341
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -17397,7 +17390,7 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-11-26",
                 "value": 99.28,
                 "target": 95,
-                "volume": 799
+                "volume": 800
               },
               {
                 "dateLabel": "27 Nov",
@@ -17426,22 +17419,22 @@ window.NACIONAL_DATA = {
                 "value": 99.51,
                 "target": 95,
                 "volume": 298
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 99.47,
+                "target": 95,
+                "volume": 250
               }
             ]
           },
           "fv_pas": {
-            "value": 66.44,
+            "value": 63.2,
             "target": 90,
-            "delta": -23.56,
+            "delta": -26.8,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 72.9,
-                "target": 90,
-                "volume": 341
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -17473,9 +17466,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 72.07,
+                "value": 72.09,
                 "target": 90,
-                "volume": 799
+                "volume": 800
               },
               {
                 "dateLabel": "27 Nov",
@@ -17504,22 +17497,22 @@ window.NACIONAL_DATA = {
                 "value": 84.26,
                 "target": 90,
                 "volume": 298
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 77.99,
+                "target": 90,
+                "volume": 250
               }
             ]
           },
           "sla_expreso": {
-            "value": 78.05,
+            "value": 49.12,
             "target": 95,
-            "delta": -16.95,
+            "delta": -45.88,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 75,
-                "target": 95,
-                "volume": 64
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -17582,22 +17575,22 @@ window.NACIONAL_DATA = {
                 "value": 78.05,
                 "target": 95,
                 "volume": 82
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 49.12,
+                "target": 95,
+                "volume": 114
               }
             ]
           },
           "fv_expreso": {
-            "value": 90.24,
+            "value": 90.91,
             "target": 90,
-            "delta": 0.24,
+            "delta": 0.91,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 78.95,
-                "target": 90,
-                "volume": 64
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -17636,7 +17629,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 92.78,
+                "value": 92.86,
                 "target": 90,
                 "volume": 151
               },
@@ -17650,20 +17643,27 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 88.89,
+                "value": 90,
                 "target": 90,
                 "volume": 85
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 90.24,
+                "value": 90.7,
                 "target": 90,
                 "volume": 82
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.91,
+                "target": 90,
+                "volume": 114
               }
             ]
           },
-          "vencidos": 4064
+          "vencidos": 3351
         }
       }
     },
@@ -17677,17 +17677,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 5225,
+          "totalVolume": 7513,
           "q": {
-            "total": 5225,
-            "paq_ar": 5134,
-            "pas": 91,
-            "expreso": 107
+            "total": 7513,
+            "paq_ar": 7343,
+            "pas": 170,
+            "expreso": 177
           },
           "sla_paqar": {
-            "value": 97.08,
+            "value": 96.23,
             "target": 95,
-            "delta": 2.08,
+            "delta": 1.23,
             "status": "ok",
             "series": [
               {
@@ -17770,9 +17770,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 84.17,
+            "value": 84.13,
             "target": 90,
-            "delta": -5.83,
+            "delta": -5.87,
             "status": "danger",
             "series": [
               {
@@ -17855,10 +17855,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 93.41,
+            "value": 96.47,
             "target": 95,
-            "delta": -1.59,
-            "status": "warning",
+            "delta": 1.47,
+            "status": "ok",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -17940,9 +17940,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 56.04,
+            "value": 57.65,
             "target": 90,
-            "delta": -33.96,
+            "delta": -32.35,
             "status": "danger",
             "series": [
               {
@@ -18025,9 +18025,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 68.22,
+            "value": 67.23,
             "target": 95,
-            "delta": -26.78,
+            "delta": -27.77,
             "status": "danger",
             "series": [
               {
@@ -18110,9 +18110,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 89.74,
+            "value": 87.32,
             "target": 90,
-            "delta": -0.26,
+            "delta": -2.68,
             "status": "warning",
             "series": [
               {
@@ -18194,29 +18194,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 5225
+          "vencidos": 7513
         },
         "dia_puro": {
-          "totalVolume": 2659,
+          "totalVolume": 2288,
           "q": {
-            "total": 2659,
-            "paq_ar": 2640,
-            "pas": 19,
-            "expreso": 52
+            "total": 2288,
+            "paq_ar": 2209,
+            "pas": 79,
+            "expreso": 70
           },
           "sla_paqar": {
-            "value": 96.7,
+            "value": 94.11,
             "target": 95,
-            "delta": 1.7,
-            "status": "ok",
+            "delta": -0.89,
+            "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 95.54,
-                "target": 95,
-                "volume": 2781
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -18276,25 +18269,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 96.7,
+                "value": 96.82,
                 "target": 95,
                 "volume": 2640
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 94.11,
+                "target": 95,
+                "volume": 2209
               }
             ]
           },
           "fv_paqar": {
-            "value": 83.22,
+            "value": 84.02,
             "target": 90,
-            "delta": -6.78,
+            "delta": -5.98,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 81.49,
-                "target": 90,
-                "volume": 2781
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -18326,53 +18319,53 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 85.16,
+                "value": 85.17,
                 "target": 90,
                 "volume": 2032
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 84.76,
+                "value": 84.77,
                 "target": 90,
                 "volume": 1849
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 86.45,
+                "value": 86.38,
                 "target": 90,
                 "volume": 2117
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 85.19,
+                "value": 85.17,
                 "target": 90,
                 "volume": 2494
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 83.22,
+                "value": 83.26,
                 "target": 90,
                 "volume": 2640
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 84.02,
+                "target": 90,
+                "volume": 2209
               }
             ]
           },
           "sla_pas": {
-            "value": 94.74,
+            "value": 100,
             "target": 95,
-            "delta": -0.26,
-            "status": "warning",
+            "delta": 5,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 100,
-                "target": 95,
-                "volume": 72
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -18435,22 +18428,22 @@ window.NACIONAL_DATA = {
                 "value": 91.67,
                 "target": 95,
                 "volume": 19
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 100,
+                "target": 95,
+                "volume": 79
               }
             ]
           },
           "fv_pas": {
-            "value": 68.42,
+            "value": 59.49,
             "target": 90,
-            "delta": -21.58,
+            "delta": -30.51,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 67.13,
-                "target": 90,
-                "volume": 72
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -18513,22 +18506,22 @@ window.NACIONAL_DATA = {
                 "value": 70.24,
                 "target": 90,
                 "volume": 19
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 68.04,
+                "target": 90,
+                "volume": 79
               }
             ]
           },
           "sla_expreso": {
-            "value": 69.23,
+            "value": 65.71,
             "target": 95,
-            "delta": -25.77,
+            "delta": -29.29,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 67.21,
-                "target": 95,
-                "volume": 61
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -18591,22 +18584,22 @@ window.NACIONAL_DATA = {
                 "value": 69.23,
                 "target": 95,
                 "volume": 52
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 65.71,
+                "target": 95,
+                "volume": 70
               }
             ]
           },
           "fv_expreso": {
-            "value": 84.21,
+            "value": 85.19,
             "target": 90,
-            "delta": -5.79,
+            "delta": -4.81,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 83.33,
-                "target": 90,
-                "volume": 61
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -18645,14 +18638,14 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 88.89,
+                "value": 89.29,
                 "target": 90,
                 "volume": 68
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 81.82,
+                "value": 75,
                 "target": 90,
                 "volume": 44
               },
@@ -18666,13 +18659,20 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 84.21,
+                "value": 83.33,
                 "target": 90,
                 "volume": 52
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 85.19,
+                "target": 90,
+                "volume": 70
               }
             ]
           },
-          "vencidos": 2659
+          "vencidos": 2288
         }
       }
     },
@@ -18686,17 +18686,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 2822,
+          "totalVolume": 4015,
           "q": {
-            "total": 2822,
-            "paq_ar": 2682,
-            "pas": 140,
-            "expreso": 53
+            "total": 4015,
+            "paq_ar": 3835,
+            "pas": 180,
+            "expreso": 85
           },
           "sla_paqar": {
-            "value": 96.09,
+            "value": 96.58,
             "target": 95,
-            "delta": 1.09,
+            "delta": 1.58,
             "status": "ok",
             "series": [
               {
@@ -18779,9 +18779,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 85.38,
+            "value": 85.56,
             "target": 90,
-            "delta": -4.62,
+            "delta": -4.44,
             "status": "danger",
             "series": [
               {
@@ -18864,9 +18864,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 63.57,
+            "value": 71.67,
             "target": 95,
-            "delta": -31.43,
+            "delta": -23.33,
             "status": "danger",
             "series": [
               {
@@ -18949,9 +18949,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 55.72,
+            "value": 58.89,
             "target": 90,
-            "delta": -34.28,
+            "delta": -31.11,
             "status": "danger",
             "series": [
               {
@@ -19034,9 +19034,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 50.94,
+            "value": 51.76,
             "target": 95,
-            "delta": -44.06,
+            "delta": -43.24,
             "status": "danger",
             "series": [
               {
@@ -19119,9 +19119,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 50,
+            "value": 60,
             "target": 90,
-            "delta": -40,
+            "delta": -30,
             "status": "danger",
             "series": [
               {
@@ -19203,29 +19203,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 2822
+          "vencidos": 4015
         },
         "dia_puro": {
-          "totalVolume": 1425,
+          "totalVolume": 1193,
           "q": {
-            "total": 1425,
-            "paq_ar": 1354,
-            "pas": 71,
-            "expreso": 25
+            "total": 1193,
+            "paq_ar": 1153,
+            "pas": 40,
+            "expreso": 32
           },
           "sla_paqar": {
-            "value": 96.82,
+            "value": 97.48,
             "target": 95,
-            "delta": 1.82,
+            "delta": 2.48,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 94.9,
-                "target": 95,
-                "volume": 1589
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -19278,32 +19271,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 95.33,
+                "value": 95.41,
                 "target": 95,
                 "volume": 1328
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 96.82,
+                "value": 96.97,
                 "target": 95,
                 "volume": 1354
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 97.48,
+                "target": 95,
+                "volume": 1153
               }
             ]
           },
           "fv_paqar": {
-            "value": 87.01,
+            "value": 86.01,
             "target": 90,
-            "delta": -2.99,
-            "status": "warning",
+            "delta": -3.99,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 87.83,
-                "target": 90,
-                "volume": 1589
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -19342,46 +19335,46 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 86.81,
+                "value": 86.7,
                 "target": 90,
                 "volume": 1043
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 86.38,
+                "value": 86.46,
                 "target": 90,
                 "volume": 1141
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 83.62,
+                "value": 83.59,
                 "target": 90,
                 "volume": 1328
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 87.01,
+                "value": 87,
                 "target": 90,
                 "volume": 1354
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 86.01,
+                "target": 90,
+                "volume": 1153
               }
             ]
           },
           "sla_pas": {
-            "value": 50.7,
+            "value": 100,
             "target": 95,
-            "delta": -44.3,
-            "status": "danger",
+            "delta": 5,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 97.78,
-                "target": 95,
-                "volume": 93
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -19413,9 +19406,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 74.63,
+                "value": 75.53,
                 "target": 95,
-                "volume": 107
+                "volume": 108
               },
               {
                 "dateLabel": "27 Nov",
@@ -19434,7 +19427,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 78.1,
+                "value": 78.11,
                 "target": 95,
                 "volume": 69
               },
@@ -19444,22 +19437,22 @@ window.NACIONAL_DATA = {
                 "value": 68.11,
                 "target": 95,
                 "volume": 71
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 100,
+                "target": 95,
+                "volume": 40
               }
             ]
           },
           "fv_pas": {
-            "value": 54.93,
+            "value": 70,
             "target": 90,
-            "delta": -35.07,
+            "delta": -20,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 63.65,
-                "target": 90,
-                "volume": 93
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -19491,9 +19484,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 81.39,
+                "value": 81.69,
                 "target": 90,
-                "volume": 107
+                "volume": 108
               },
               {
                 "dateLabel": "27 Nov",
@@ -19522,22 +19515,22 @@ window.NACIONAL_DATA = {
                 "value": 70.91,
                 "target": 90,
                 "volume": 71
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 68.81,
+                "target": 90,
+                "volume": 40
               }
             ]
           },
           "sla_expreso": {
-            "value": 44,
+            "value": 53.12,
             "target": 95,
-            "delta": -51,
+            "delta": -41.88,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 30.43,
-                "target": 95,
-                "volume": 23
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -19600,22 +19593,22 @@ window.NACIONAL_DATA = {
                 "value": 44,
                 "target": 95,
                 "volume": 25
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 53.12,
+                "target": 95,
+                "volume": 32
               }
             ]
           },
           "fv_expreso": {
-            "value": 62.5,
+            "value": 68.75,
             "target": 90,
-            "delta": -27.5,
+            "delta": -21.25,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 91.67,
-                "target": 90,
-                "volume": 23
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -19654,7 +19647,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 35.71,
+                "value": 33.33,
                 "target": 90,
                 "volume": 27
               },
@@ -19668,20 +19661,27 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 43.75,
+                "value": 41.18,
                 "target": 90,
                 "volume": 28
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 62.5,
+                "value": 75,
                 "target": 90,
                 "volume": 25
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 68.75,
+                "target": 90,
+                "volume": 32
               }
             ]
           },
-          "vencidos": 1425
+          "vencidos": 1193
         }
       }
     },
@@ -19695,17 +19695,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 2832,
+          "totalVolume": 4063,
           "q": {
-            "total": 2832,
-            "paq_ar": 2619,
-            "pas": 213,
-            "expreso": 48
+            "total": 4063,
+            "paq_ar": 3743,
+            "pas": 320,
+            "expreso": 86
           },
           "sla_paqar": {
-            "value": 97.02,
+            "value": 96.93,
             "target": 95,
-            "delta": 2.02,
+            "delta": 1.93,
             "status": "ok",
             "series": [
               {
@@ -19788,9 +19788,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 93.77,
+            "value": 94.11,
             "target": 90,
-            "delta": 3.77,
+            "delta": 4.11,
             "status": "ok",
             "series": [
               {
@@ -19873,9 +19873,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 87.33,
+            "value": 89.69,
             "target": 95,
-            "delta": -7.67,
+            "delta": -5.31,
             "status": "danger",
             "series": [
               {
@@ -19958,9 +19958,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 72.77,
+            "value": 72.19,
             "target": 90,
-            "delta": -17.23,
+            "delta": -17.81,
             "status": "danger",
             "series": [
               {
@@ -20043,9 +20043,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 52.08,
+            "value": 55.81,
             "target": 95,
-            "delta": -42.92,
+            "delta": -39.19,
             "status": "danger",
             "series": [
               {
@@ -20128,10 +20128,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 85.71,
+            "value": 89.74,
             "target": 90,
-            "delta": -4.29,
-            "status": "danger",
+            "delta": -0.26,
+            "status": "warning",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -20212,29 +20212,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 2832
+          "vencidos": 4063
         },
         "dia_puro": {
-          "totalVolume": 1481,
+          "totalVolume": 1231,
           "q": {
-            "total": 1481,
-            "paq_ar": 1364,
-            "pas": 117,
-            "expreso": 22
+            "total": 1231,
+            "paq_ar": 1124,
+            "pas": 107,
+            "expreso": 38
           },
           "sla_paqar": {
-            "value": 96.99,
+            "value": 96.62,
             "target": 95,
-            "delta": 1.99,
+            "delta": 1.62,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.09,
-                "target": 95,
-                "volume": 1408
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -20287,7 +20280,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 97.05,
+                "value": 97.13,
                 "target": 95,
                 "volume": 1255
               },
@@ -20297,22 +20290,22 @@ window.NACIONAL_DATA = {
                 "value": 96.99,
                 "target": 95,
                 "volume": 1364
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 96.62,
+                "target": 95,
+                "volume": 1124
               }
             ]
           },
           "fv_paqar": {
-            "value": 94.53,
+            "value": 95.39,
             "target": 90,
-            "delta": 4.53,
+            "delta": 5.39,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 91.55,
-                "target": 90,
-                "volume": 1408
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -20337,7 +20330,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 94.62,
+                "value": 94.63,
                 "target": 90,
                 "volume": 1304
               },
@@ -20365,32 +20358,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 92.95,
+                "value": 92.98,
                 "target": 90,
                 "volume": 1255
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 94.53,
+                "value": 94.15,
                 "target": 90,
                 "volume": 1364
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 95.39,
+                "target": 90,
+                "volume": 1124
               }
             ]
           },
           "sla_pas": {
-            "value": 89.75,
+            "value": 94.39,
             "target": 95,
-            "delta": -5.25,
-            "status": "danger",
+            "delta": -0.61,
+            "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 94.17,
-                "target": 95,
-                "volume": 77
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -20450,25 +20443,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 77.6,
+                "value": 77.59,
                 "target": 95,
                 "volume": 117
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 96.83,
+                "target": 95,
+                "volume": 107
               }
             ]
           },
           "fv_pas": {
-            "value": 76.07,
+            "value": 71.03,
             "target": 90,
-            "delta": -13.93,
+            "delta": -18.97,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 85.28,
-                "target": 90,
-                "volume": 77
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -20531,22 +20524,22 @@ window.NACIONAL_DATA = {
                 "value": 84.22,
                 "target": 90,
                 "volume": 117
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 64.62,
+                "target": 90,
+                "volume": 107
               }
             ]
           },
           "sla_expreso": {
-            "value": 40.91,
+            "value": 60.53,
             "target": 95,
-            "delta": -54.09,
+            "delta": -34.47,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 33.33,
-                "target": 95,
-                "volume": 27
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -20609,22 +20602,22 @@ window.NACIONAL_DATA = {
                 "value": 40.91,
                 "target": 95,
                 "volume": 22
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 60.53,
+                "target": 95,
+                "volume": 38
               }
             ]
           },
           "fv_expreso": {
-            "value": 83.33,
+            "value": 90.91,
             "target": 90,
-            "delta": -6.67,
-            "status": "danger",
+            "delta": 0.91,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 100,
-                "target": 90,
-                "volume": 27
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -20677,20 +20670,27 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 86.67,
+                "value": 88.24,
                 "target": 90,
                 "volume": 26
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 83.33,
+                "value": 90.91,
                 "target": 90,
                 "volume": 22
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.91,
+                "target": 90,
+                "volume": 38
               }
             ]
           },
-          "vencidos": 1481
+          "vencidos": 1231
         }
       }
     },
@@ -20704,17 +20704,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 4897,
+          "totalVolume": 6875,
           "q": {
-            "total": 4897,
-            "paq_ar": 4719,
-            "pas": 178,
-            "expreso": 112
+            "total": 6875,
+            "paq_ar": 6671,
+            "pas": 204,
+            "expreso": 163
           },
           "sla_paqar": {
-            "value": 98.28,
+            "value": 98.1,
             "target": 95,
-            "delta": 3.28,
+            "delta": 3.1,
             "status": "ok",
             "series": [
               {
@@ -20797,9 +20797,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 90.23,
+            "value": 90.43,
             "target": 90,
-            "delta": 0.23,
+            "delta": 0.43,
             "status": "ok",
             "series": [
               {
@@ -20882,10 +20882,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 96.07,
+            "value": 91.67,
             "target": 95,
-            "delta": 1.07,
-            "status": "ok",
+            "delta": -3.33,
+            "status": "danger",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -20967,9 +20967,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 62.92,
+            "value": 59.8,
             "target": 90,
-            "delta": -27.08,
+            "delta": -30.2,
             "status": "danger",
             "series": [
               {
@@ -21052,9 +21052,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 71.43,
+            "value": 66.87,
             "target": 95,
-            "delta": -23.57,
+            "delta": -28.13,
             "status": "danger",
             "series": [
               {
@@ -21137,9 +21137,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 89.58,
+            "value": 88.57,
             "target": 90,
-            "delta": -0.42,
+            "delta": -1.43,
             "status": "warning",
             "series": [
               {
@@ -21221,29 +21221,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 4897
+          "vencidos": 6875
         },
         "dia_puro": {
-          "totalVolume": 2503,
+          "totalVolume": 1978,
           "q": {
-            "total": 2503,
-            "paq_ar": 2424,
-            "pas": 79,
-            "expreso": 56
+            "total": 1978,
+            "paq_ar": 1952,
+            "pas": 26,
+            "expreso": 51
           },
           "sla_paqar": {
-            "value": 97.98,
+            "value": 97.23,
             "target": 95,
-            "delta": 2.98,
+            "delta": 2.23,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.77,
-                "target": 95,
-                "volume": 2601
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -21296,32 +21289,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 98.61,
+                "value": 98.69,
                 "target": 95,
                 "volume": 2295
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 97.98,
+                "value": 98.23,
                 "target": 95,
                 "volume": 2424
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 97.23,
+                "target": 95,
+                "volume": 1952
               }
             ]
           },
           "fv_paqar": {
-            "value": 89.46,
+            "value": 90.98,
             "target": 90,
-            "delta": -0.54,
-            "status": "warning",
+            "delta": 0.98,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 87.17,
-                "target": 90,
-                "volume": 2601
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -21353,14 +21346,14 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 88.14,
+                "value": 88.15,
                 "target": 90,
                 "volume": 1872
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 90.63,
+                "value": 90.64,
                 "target": 90,
                 "volume": 1699
               },
@@ -21374,32 +21367,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 91.06,
+                "value": 91.08,
                 "target": 90,
                 "volume": 2295
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 89.46,
+                "value": 89.4,
                 "target": 90,
                 "volume": 2424
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.98,
+                "target": 90,
+                "volume": 1952
               }
             ]
           },
           "sla_pas": {
-            "value": 94.94,
+            "value": 61.54,
             "target": 95,
-            "delta": -0.06,
-            "status": "warning",
+            "delta": -33.46,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 100,
-                "target": 95,
-                "volume": 64
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -21410,7 +21403,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "20 Nov",
                 "isoDate": "2026-11-20",
-                "value": 99.64,
+                "value": 99.65,
                 "target": 95,
                 "volume": 85
               },
@@ -21462,22 +21455,22 @@ window.NACIONAL_DATA = {
                 "value": 97.43,
                 "target": 95,
                 "volume": 79
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 45.24,
+                "target": 95,
+                "volume": 26
               }
             ]
           },
           "fv_pas": {
-            "value": 65.82,
+            "value": 38.46,
             "target": 90,
-            "delta": -24.18,
+            "delta": -51.54,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 69.61,
-                "target": 90,
-                "volume": 64
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -21509,7 +21502,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 62.2,
+                "value": 62.19,
                 "target": 90,
                 "volume": 206
               },
@@ -21540,22 +21533,22 @@ window.NACIONAL_DATA = {
                 "value": 70.83,
                 "target": 90,
                 "volume": 79
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 42.86,
+                "target": 90,
+                "volume": 26
               }
             ]
           },
           "sla_expreso": {
-            "value": 60.71,
+            "value": 45.1,
             "target": 95,
-            "delta": -34.29,
+            "delta": -49.9,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 71.74,
-                "target": 95,
-                "volume": 46
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -21608,32 +21601,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 82.14,
+                "value": 85.71,
                 "target": 95,
                 "volume": 56
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 60.71,
+                "value": 67.86,
                 "target": 95,
                 "volume": 56
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 45.1,
+                "target": 95,
+                "volume": 51
               }
             ]
           },
           "fv_expreso": {
-            "value": 81.25,
+            "value": 75,
             "target": 90,
-            "delta": -8.75,
+            "delta": -15,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 75,
-                "target": 90,
-                "volume": 46
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -21686,20 +21679,27 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 93.75,
+                "value": 94.12,
                 "target": 90,
                 "volume": 56
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 81.25,
+                "value": 87.5,
                 "target": 90,
                 "volume": 56
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 75,
+                "target": 90,
+                "volume": 51
               }
             ]
           },
-          "vencidos": 2503
+          "vencidos": 1978
         }
       }
     },
@@ -21713,17 +21713,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 3577,
+          "totalVolume": 5116,
           "q": {
-            "total": 3577,
-            "paq_ar": 3507,
-            "pas": 70,
-            "expreso": 40
+            "total": 5116,
+            "paq_ar": 5022,
+            "pas": 94,
+            "expreso": 69
           },
           "sla_paqar": {
-            "value": 97.49,
+            "value": 97.39,
             "target": 95,
-            "delta": 2.49,
+            "delta": 2.39,
             "status": "ok",
             "series": [
               {
@@ -21806,9 +21806,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 92.16,
+            "value": 92.03,
             "target": 90,
-            "delta": 2.16,
+            "delta": 2.03,
             "status": "ok",
             "series": [
               {
@@ -21891,9 +21891,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 90,
+            "value": 90.43,
             "target": 95,
-            "delta": -5,
+            "delta": -4.57,
             "status": "danger",
             "series": [
               {
@@ -21976,9 +21976,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 68.57,
+            "value": 68.09,
             "target": 90,
-            "delta": -21.43,
+            "delta": -21.91,
             "status": "danger",
             "series": [
               {
@@ -22061,9 +22061,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 55,
+            "value": 55.07,
             "target": 95,
-            "delta": -40,
+            "delta": -39.93,
             "status": "danger",
             "series": [
               {
@@ -22230,29 +22230,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 3577
+          "vencidos": 5116
         },
         "dia_puro": {
-          "totalVolume": 1765,
+          "totalVolume": 1539,
           "q": {
-            "total": 1765,
-            "paq_ar": 1742,
-            "pas": 23,
-            "expreso": 20
+            "total": 1539,
+            "paq_ar": 1515,
+            "pas": 24,
+            "expreso": 29
           },
           "sla_paqar": {
-            "value": 97.36,
+            "value": 96.5,
             "target": 95,
-            "delta": 2.36,
+            "delta": 1.5,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 97.87,
-                "target": 95,
-                "volume": 1739
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -22312,25 +22305,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 97.36,
+                "value": 97.93,
                 "target": 95,
                 "volume": 1742
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 96.5,
+                "target": 95,
+                "volume": 1515
               }
             ]
           },
           "fv_paqar": {
-            "value": 91.94,
+            "value": 91.81,
             "target": 90,
-            "delta": 1.94,
+            "delta": 1.81,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 92.86,
-                "target": 90,
-                "volume": 1739
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -22362,7 +22355,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 90.16,
+                "value": 90.18,
                 "target": 90,
                 "volume": 1412
               },
@@ -22376,39 +22369,39 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 92.52,
+                "value": 92.53,
                 "target": 90,
                 "volume": 1334
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 92.38,
+                "value": 92.34,
                 "target": 90,
                 "volume": 1765
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 91.94,
+                "value": 91.91,
                 "target": 90,
                 "volume": 1742
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 91.81,
+                "target": 90,
+                "volume": 1515
               }
             ]
           },
           "sla_pas": {
-            "value": 82.61,
+            "value": 91.67,
             "target": 95,
-            "delta": -12.39,
+            "delta": -3.33,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 100,
-                "target": 95,
-                "volume": 24
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -22463,30 +22456,30 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-12-01",
                 "value": 95.54,
                 "target": 95,
-                "volume": 47
+                "volume": 48
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 85.56,
+                "value": 81.94,
                 "target": 95,
-                "volume": 23
+                "volume": 22
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 83.67,
+                "target": 95,
+                "volume": 24
               }
             ]
           },
           "fv_pas": {
-            "value": 56.52,
+            "value": 70.83,
             "target": 90,
-            "delta": -33.48,
+            "delta": -19.17,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 66.11,
-                "target": 90,
-                "volume": 24
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -22511,7 +22504,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 64.28,
+                "value": 64.29,
                 "target": 90,
                 "volume": 19
               },
@@ -22539,32 +22532,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 72.32,
+                "value": 70.28,
                 "target": 90,
-                "volume": 47
+                "volume": 48
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 63.89,
+                "value": 54.86,
                 "target": 90,
-                "volume": 23
+                "volume": 22
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 64.01,
+                "target": 90,
+                "volume": 24
               }
             ]
           },
           "sla_expreso": {
-            "value": 35,
+            "value": 55.17,
             "target": 95,
-            "delta": -60,
+            "delta": -39.83,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 66.67,
-                "target": 95,
-                "volume": 27
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -22627,6 +22620,13 @@ window.NACIONAL_DATA = {
                 "value": 35,
                 "target": 95,
                 "volume": 20
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 55.17,
+                "target": 95,
+                "volume": 29
               }
             ]
           },
@@ -22636,13 +22636,6 @@ window.NACIONAL_DATA = {
             "delta": 10,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 100,
-                "target": 90,
-                "volume": 27
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -22705,10 +22698,17 @@ window.NACIONAL_DATA = {
                 "value": 100,
                 "target": 90,
                 "volume": 20
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 100,
+                "target": 90,
+                "volume": 29
               }
             ]
           },
-          "vencidos": 1765
+          "vencidos": 1539
         }
       }
     },
@@ -22722,17 +22722,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CTP",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 29641,
+          "totalVolume": 45878,
           "q": {
-            "total": 29641,
-            "paq_ar": 23656,
-            "pas": 5985,
-            "expreso": 1919
+            "total": 45878,
+            "paq_ar": 36551,
+            "pas": 9327,
+            "expreso": 2717
           },
           "sla_paqar": {
-            "value": 94.18,
+            "value": 94.21,
             "target": 95,
-            "delta": -0.82,
+            "delta": -0.79,
             "status": "warning",
             "series": [
               {
@@ -22815,9 +22815,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 87.53,
+            "value": 87.75,
             "target": 90,
-            "delta": -2.47,
+            "delta": -2.25,
             "status": "warning",
             "series": [
               {
@@ -22900,9 +22900,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 82.12,
+            "value": 84.17,
             "target": 95,
-            "delta": -12.88,
+            "delta": -10.83,
             "status": "danger",
             "series": [
               {
@@ -22985,9 +22985,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 60.05,
+            "value": 60,
             "target": 90,
-            "delta": -29.95,
+            "delta": -30,
             "status": "danger",
             "series": [
               {
@@ -23070,9 +23070,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 52.84,
+            "value": 53.51,
             "target": 95,
-            "delta": -42.16,
+            "delta": -41.49,
             "status": "danger",
             "series": [
               {
@@ -23155,9 +23155,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 89.74,
+            "value": 89.87,
             "target": 90,
-            "delta": -0.26,
+            "delta": -0.13,
             "status": "warning",
             "series": [
               {
@@ -23239,29 +23239,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 29641
+          "vencidos": 45878
         },
         "dia_puro": {
-          "totalVolume": 14539,
+          "totalVolume": 16237,
           "q": {
-            "total": 14539,
-            "paq_ar": 10822,
-            "pas": 3717,
-            "expreso": 877
+            "total": 16237,
+            "paq_ar": 12895,
+            "pas": 3342,
+            "expreso": 798
           },
           "sla_paqar": {
-            "value": 93.8,
+            "value": 94.06,
             "target": 95,
-            "delta": -1.2,
+            "delta": -0.94,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.11,
-                "target": 95,
-                "volume": 16642
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -23300,46 +23293,46 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 95.26,
+                "value": 95.27,
                 "target": 95,
                 "volume": 12884
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 95.93,
+                "value": 95.96,
                 "target": 95,
                 "volume": 12067
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 94.5,
+                "value": 94.54,
                 "target": 95,
                 "volume": 12834
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 93.8,
+                "value": 94,
                 "target": 95,
                 "volume": 10822
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 94.06,
+                "target": 95,
+                "volume": 12895
               }
             ]
           },
           "fv_paqar": {
-            "value": 87.71,
+            "value": 88.34,
             "target": 90,
-            "delta": -2.29,
+            "delta": -1.66,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 85.97,
-                "target": 90,
-                "volume": 16642
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -23364,60 +23357,60 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 87.27,
+                "value": 87.25,
                 "target": 90,
                 "volume": 10200
               },
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 86.35,
+                "value": 86.33,
                 "target": 90,
                 "volume": 9986
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 87.48,
+                "value": 87.46,
                 "target": 90,
                 "volume": 12884
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 89.13,
+                "value": 89.14,
                 "target": 90,
                 "volume": 12067
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 87.39,
+                "value": 87.34,
                 "target": 90,
                 "volume": 12834
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 87.71,
+                "value": 87.63,
                 "target": 90,
                 "volume": 10822
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 88.34,
+                "target": 90,
+                "volume": 12895
               }
             ]
           },
           "sla_pas": {
-            "value": 81.44,
+            "value": 87.85,
             "target": 95,
-            "delta": -13.56,
+            "delta": -7.15,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.2,
-                "target": 95,
-                "volume": 2159
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -23444,7 +23437,7 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-11-25",
                 "value": 82.2,
                 "target": 95,
-                "volume": 2920
+                "volume": 2921
               },
               {
                 "dateLabel": "26 Nov",
@@ -23470,7 +23463,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 82.89,
+                "value": 82.86,
                 "target": 95,
                 "volume": 2268
               },
@@ -23480,22 +23473,22 @@ window.NACIONAL_DATA = {
                 "value": 76.25,
                 "target": 95,
                 "volume": 3717
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 85.23,
+                "target": 95,
+                "volume": 3342
               }
             ]
           },
           "fv_pas": {
-            "value": 61.04,
+            "value": 59.9,
             "target": 90,
-            "delta": -28.96,
+            "delta": -30.1,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 66.51,
-                "target": 90,
-                "volume": 2159
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -23520,9 +23513,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 47.7,
+                "value": 47.74,
                 "target": 90,
-                "volume": 2920
+                "volume": 2921
               },
               {
                 "dateLabel": "26 Nov",
@@ -23558,22 +23551,22 @@ window.NACIONAL_DATA = {
                 "value": 63.04,
                 "target": 90,
                 "volume": 3717
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 55.38,
+                "target": 90,
+                "volume": 3342
               }
             ]
           },
           "sla_expreso": {
-            "value": 54.73,
+            "value": 55.14,
             "target": 95,
-            "delta": -40.27,
+            "delta": -39.86,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 50.86,
-                "target": 95,
-                "volume": 755
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -23619,7 +23612,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 68.02,
+                "value": 68.32,
                 "target": 95,
                 "volume": 666
               },
@@ -23636,22 +23629,22 @@ window.NACIONAL_DATA = {
                 "value": 54.73,
                 "target": 95,
                 "volume": 877
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 55.14,
+                "target": 95,
+                "volume": 798
               }
             ]
           },
           "fv_expreso": {
-            "value": 90.73,
+            "value": 90.76,
             "target": 90,
-            "delta": 0.73,
+            "delta": 0.76,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 86.25,
-                "target": 90,
-                "volume": 755
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -23683,41 +23676,48 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 83.92,
+                "value": 83.97,
                 "target": 90,
                 "volume": 703
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 87.4,
+                "value": 87.43,
                 "target": 90,
                 "volume": 709
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 87.69,
+                "value": 87.95,
                 "target": 90,
                 "volume": 666
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 89.15,
+                "value": 89.26,
                 "target": 90,
                 "volume": 1042
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 90.73,
+                "value": 90.08,
                 "target": 90,
                 "volume": 877
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.76,
+                "target": 90,
+                "volume": 798
               }
             ]
           },
-          "vencidos": 14539
+          "vencidos": 16237
         }
       }
     },
@@ -23731,17 +23731,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CTP",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 19470,
+          "totalVolume": 29156,
           "q": {
-            "total": 19470,
-            "paq_ar": 14796,
-            "pas": 4674,
-            "expreso": 1008
+            "total": 29156,
+            "paq_ar": 22289,
+            "pas": 6867,
+            "expreso": 1485
           },
           "sla_paqar": {
-            "value": 94.1,
+            "value": 93.84,
             "target": 95,
-            "delta": -0.9,
+            "delta": -1.16,
             "status": "warning",
             "series": [
               {
@@ -23824,9 +23824,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 88.33,
+            "value": 88.87,
             "target": 90,
-            "delta": -1.67,
+            "delta": -1.13,
             "status": "warning",
             "series": [
               {
@@ -23909,9 +23909,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 95.71,
+            "value": 95.79,
             "target": 95,
-            "delta": 0.71,
+            "delta": 0.79,
             "status": "ok",
             "series": [
               {
@@ -23994,9 +23994,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 56.4,
+            "value": 56.31,
             "target": 90,
-            "delta": -33.6,
+            "delta": -33.69,
             "status": "danger",
             "series": [
               {
@@ -24079,9 +24079,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 55.75,
+            "value": 56.23,
             "target": 95,
-            "delta": -39.25,
+            "delta": -38.77,
             "status": "danger",
             "series": [
               {
@@ -24164,9 +24164,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 85.71,
+            "value": 85.69,
             "target": 90,
-            "delta": -4.29,
+            "delta": -4.31,
             "status": "danger",
             "series": [
               {
@@ -24248,29 +24248,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 19470
+          "vencidos": 29156
         },
         "dia_puro": {
-          "totalVolume": 9665,
+          "totalVolume": 9685,
           "q": {
-            "total": 9665,
-            "paq_ar": 6840,
-            "pas": 2825,
-            "expreso": 470
+            "total": 9685,
+            "paq_ar": 7493,
+            "pas": 2192,
+            "expreso": 477
           },
           "sla_paqar": {
-            "value": 93.89,
+            "value": 93.33,
             "target": 95,
-            "delta": -1.11,
+            "delta": -1.67,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.08,
-                "target": 95,
-                "volume": 9046
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -24316,14 +24309,14 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 95.96,
+                "value": 95.98,
                 "target": 95,
                 "volume": 7181
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 94.28,
+                "value": 94.29,
                 "target": 95,
                 "volume": 7956
               },
@@ -24333,22 +24326,22 @@ window.NACIONAL_DATA = {
                 "value": 93.89,
                 "target": 95,
                 "volume": 6840
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 93.33,
+                "target": 95,
+                "volume": 7493
               }
             ]
           },
           "fv_paqar": {
-            "value": 88.67,
+            "value": 90.3,
             "target": 90,
-            "delta": -1.33,
-            "status": "warning",
+            "delta": 0.3,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 89.11,
-                "target": 90,
-                "volume": 9046
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -24366,21 +24359,21 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "24 Nov",
                 "isoDate": "2026-11-24",
-                "value": 90.03,
+                "value": 90,
                 "target": 90,
                 "volume": 7724
               },
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 89.79,
+                "value": 89.78,
                 "target": 90,
                 "volume": 6697
               },
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 88.95,
+                "value": 88.93,
                 "target": 90,
                 "volume": 6460
               },
@@ -24401,32 +24394,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 88.05,
+                "value": 87.98,
                 "target": 90,
                 "volume": 7956
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 88.67,
+                "value": 88.49,
                 "target": 90,
                 "volume": 6840
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.3,
+                "target": 90,
+                "volume": 7493
               }
             ]
           },
           "sla_pas": {
-            "value": 95.45,
+            "value": 95.97,
             "target": 95,
-            "delta": 0.45,
+            "delta": 0.97,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 94.42,
-                "target": 95,
-                "volume": 1820
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -24467,7 +24460,7 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-11-27",
                 "value": 90.39,
                 "target": 95,
-                "volume": 1842
+                "volume": 1843
               },
               {
                 "dateLabel": "30 Nov",
@@ -24488,23 +24481,23 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-12-02",
                 "value": 81.41,
                 "target": 95,
-                "volume": 2825
+                "volume": 2826
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 94.89,
+                "target": 95,
+                "volume": 2192
               }
             ]
           },
           "fv_pas": {
-            "value": 54.87,
+            "value": 56.16,
             "target": 90,
-            "delta": -35.13,
+            "delta": -33.84,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 64.47,
-                "target": 90,
-                "volume": 1820
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -24543,9 +24536,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 42.58,
+                "value": 42.59,
                 "target": 90,
-                "volume": 1842
+                "volume": 1843
               },
               {
                 "dateLabel": "30 Nov",
@@ -24566,23 +24559,23 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-12-02",
                 "value": 48.85,
                 "target": 90,
-                "volume": 2825
+                "volume": 2826
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 57.49,
+                "target": 90,
+                "volume": 2192
               }
             ]
           },
           "sla_expreso": {
-            "value": 55.11,
+            "value": 57.23,
             "target": 95,
-            "delta": -39.89,
+            "delta": -37.77,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 52.08,
-                "target": 95,
-                "volume": 409
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -24645,22 +24638,22 @@ window.NACIONAL_DATA = {
                 "value": 55.11,
                 "target": 95,
                 "volume": 470
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 57.23,
+                "target": 95,
+                "volume": 477
               }
             ]
           },
           "fv_expreso": {
-            "value": 86.26,
+            "value": 84.21,
             "target": 90,
-            "delta": -3.74,
+            "delta": -5.79,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 83.76,
-                "target": 90,
-                "volume": 409
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -24685,7 +24678,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 83.75,
+                "value": 83.8,
                 "target": 90,
                 "volume": 598
               },
@@ -24699,34 +24692,41 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 84.48,
+                "value": 84.92,
                 "target": 90,
                 "volume": 376
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 74.39,
+                "value": 74.7,
                 "target": 90,
                 "volume": 339
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 85.42,
+                "value": 84.91,
                 "target": 90,
                 "volume": 538
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 86.26,
+                "value": 87.76,
                 "target": 90,
                 "volume": 470
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 84.21,
+                "target": 90,
+                "volume": 477
               }
             ]
           },
-          "vencidos": 9665
+          "vencidos": 9685
         }
       }
     },
@@ -24740,17 +24740,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CTP",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 14258,
+          "totalVolume": 21559,
           "q": {
-            "total": 14258,
-            "paq_ar": 10272,
-            "pas": 3986,
-            "expreso": 865
+            "total": 21559,
+            "paq_ar": 15719,
+            "pas": 5840,
+            "expreso": 1251
           },
           "sla_paqar": {
-            "value": 94.47,
+            "value": 94.44,
             "target": 95,
-            "delta": -0.53,
+            "delta": -0.56,
             "status": "warning",
             "series": [
               {
@@ -24833,9 +24833,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 88.05,
+            "value": 88.33,
             "target": 90,
-            "delta": -1.95,
+            "delta": -1.67,
             "status": "warning",
             "series": [
               {
@@ -24918,10 +24918,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 94.62,
+            "value": 95.49,
             "target": 95,
-            "delta": -0.38,
-            "status": "warning",
+            "delta": 0.49,
+            "status": "ok",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -25003,9 +25003,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 68.46,
+            "value": 68.96,
             "target": 90,
-            "delta": -21.54,
+            "delta": -21.04,
             "status": "danger",
             "series": [
               {
@@ -25088,9 +25088,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 56.07,
+            "value": 56.83,
             "target": 95,
-            "delta": -38.93,
+            "delta": -38.17,
             "status": "danger",
             "series": [
               {
@@ -25173,9 +25173,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 80.55,
+            "value": 81.22,
             "target": 90,
-            "delta": -9.45,
+            "delta": -8.78,
             "status": "danger",
             "series": [
               {
@@ -25257,29 +25257,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 14258
+          "vencidos": 21559
         },
         "dia_puro": {
-          "totalVolume": 7040,
+          "totalVolume": 7301,
           "q": {
-            "total": 7040,
-            "paq_ar": 4787,
-            "pas": 2253,
-            "expreso": 400
+            "total": 7301,
+            "paq_ar": 5447,
+            "pas": 1854,
+            "expreso": 386
           },
           "sla_paqar": {
-            "value": 94.63,
+            "value": 94.33,
             "target": 95,
-            "delta": -0.37,
+            "delta": -0.67,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 95.91,
-                "target": 95,
-                "volume": 6431
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -25311,53 +25304,53 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 95.52,
+                "value": 95.6,
                 "target": 95,
                 "volume": 4571
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 94.72,
+                "value": 94.84,
                 "target": 95,
                 "volume": 5645
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 95.82,
+                "value": 96,
                 "target": 95,
                 "volume": 5098
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 94.33,
+                "value": 94.37,
                 "target": 95,
                 "volume": 5485
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 94.63,
+                "value": 94.65,
                 "target": 95,
                 "volume": 4787
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 94.33,
+                "target": 95,
+                "volume": 5447
               }
             ]
           },
           "fv_paqar": {
-            "value": 87.74,
+            "value": 89.22,
             "target": 90,
-            "delta": -2.26,
+            "delta": -0.78,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 87.19,
-                "target": 90,
-                "volume": 6431
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -25396,46 +25389,46 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 88.2,
+                "value": 88.15,
                 "target": 90,
                 "volume": 5645
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 87.21,
+                "value": 87.2,
                 "target": 90,
                 "volume": 5098
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 88.3,
+                "value": 88.21,
                 "target": 90,
                 "volume": 5485
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 87.74,
+                "value": 87.5,
                 "target": 90,
                 "volume": 4787
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 89.22,
+                "target": 90,
+                "volume": 5447
               }
             ]
           },
           "sla_pas": {
-            "value": 94.86,
+            "value": 97.35,
             "target": 95,
-            "delta": -0.14,
-            "status": "warning",
+            "delta": 2.35,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 98.69,
-                "target": 95,
-                "volume": 1406
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -25469,7 +25462,7 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-11-26",
                 "value": 91.12,
                 "target": 95,
-                "volume": 1615
+                "volume": 1616
               },
               {
                 "dateLabel": "27 Nov",
@@ -25498,22 +25491,22 @@ window.NACIONAL_DATA = {
                 "value": 86.7,
                 "target": 95,
                 "volume": 2253
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 96.48,
+                "target": 95,
+                "volume": 1854
               }
             ]
           },
           "fv_pas": {
-            "value": 68.49,
+            "value": 70.01,
             "target": 90,
-            "delta": -21.51,
+            "delta": -19.99,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 70.13,
-                "target": 90,
-                "volume": 1406
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -25547,7 +25540,7 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-11-26",
                 "value": 78.4,
                 "target": 90,
-                "volume": 1615
+                "volume": 1616
               },
               {
                 "dateLabel": "27 Nov",
@@ -25576,22 +25569,22 @@ window.NACIONAL_DATA = {
                 "value": 68.77,
                 "target": 90,
                 "volume": 2253
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 65.83,
+                "target": 90,
+                "volume": 1854
               }
             ]
           },
           "sla_expreso": {
-            "value": 55.25,
+            "value": 58.29,
             "target": 95,
-            "delta": -39.75,
+            "delta": -36.71,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 52.88,
-                "target": 95,
-                "volume": 382
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -25623,7 +25616,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 57.18,
+                "value": 57.72,
                 "target": 95,
                 "volume": 369
               },
@@ -25651,25 +25644,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 55.25,
+                "value": 55.5,
                 "target": 95,
                 "volume": 400
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 58.29,
+                "target": 95,
+                "volume": 386
               }
             ]
           },
           "fv_expreso": {
-            "value": 82,
+            "value": 82.08,
             "target": 90,
-            "delta": -8,
+            "delta": -7.92,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 84.41,
-                "target": 90,
-                "volume": 382
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -25708,34 +25701,41 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 81.18,
+                "value": 80.7,
                 "target": 90,
                 "volume": 371
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 75,
+                "value": 74.83,
                 "target": 90,
                 "volume": 310
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 79.79,
+                "value": 80.09,
                 "target": 90,
                 "volume": 465
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 82,
+                "value": 82.17,
                 "target": 90,
                 "volume": 400
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 82.08,
+                "target": 90,
+                "volume": 386
               }
             ]
           },
-          "vencidos": 7040
+          "vencidos": 7301
         }
       }
     },
@@ -25749,17 +25749,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CTP",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 16230,
+          "totalVolume": 24498,
           "q": {
-            "total": 16230,
-            "paq_ar": 11276,
-            "pas": 4954,
-            "expreso": 1119
+            "total": 24498,
+            "paq_ar": 17402,
+            "pas": 7096,
+            "expreso": 1596
           },
           "sla_paqar": {
-            "value": 94.56,
+            "value": 94.64,
             "target": 95,
-            "delta": -0.44,
+            "delta": -0.36,
             "status": "warning",
             "series": [
               {
@@ -25842,9 +25842,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 88.41,
+            "value": 88.42,
             "target": 90,
-            "delta": -1.59,
+            "delta": -1.58,
             "status": "warning",
             "series": [
               {
@@ -25927,9 +25927,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 99.91,
+            "value": 99.93,
             "target": 95,
-            "delta": 4.91,
+            "delta": 4.93,
             "status": "ok",
             "series": [
               {
@@ -26012,9 +26012,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 65.99,
+            "value": 67.29,
             "target": 90,
-            "delta": -24.01,
+            "delta": -22.71,
             "status": "danger",
             "series": [
               {
@@ -26097,9 +26097,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 59.34,
+            "value": 58.15,
             "target": 95,
-            "delta": -35.66,
+            "delta": -36.85,
             "status": "danger",
             "series": [
               {
@@ -26182,10 +26182,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 90.02,
+            "value": 88.73,
             "target": 90,
-            "delta": 0.02,
-            "status": "ok",
+            "delta": -1.27,
+            "status": "warning",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -26266,29 +26266,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 16230
+          "vencidos": 24498
         },
         "dia_puro": {
-          "totalVolume": 7915,
+          "totalVolume": 8268,
           "q": {
-            "total": 7915,
-            "paq_ar": 5167,
-            "pas": 2748,
-            "expreso": 506
+            "total": 8268,
+            "paq_ar": 6126,
+            "pas": 2142,
+            "expreso": 477
           },
           "sla_paqar": {
-            "value": 94.48,
+            "value": 94.76,
             "target": 95,
-            "delta": -0.52,
+            "delta": -0.24,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.3,
-                "target": 95,
-                "volume": 7373
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -26341,32 +26334,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 94.63,
+                "value": 94.65,
                 "target": 95,
                 "volume": 6109
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 94.48,
+                "value": 94.5,
                 "target": 95,
                 "volume": 5167
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 94.76,
+                "target": 95,
+                "volume": 6126
               }
             ]
           },
           "fv_paqar": {
-            "value": 87.66,
+            "value": 88.58,
             "target": 90,
-            "delta": -2.34,
+            "delta": -1.42,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 85.52,
-                "target": 90,
-                "volume": 7373
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -26391,60 +26384,60 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 86.75,
+                "value": 86.71,
                 "target": 90,
                 "volume": 4824
               },
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 87.16,
+                "value": 87.17,
                 "target": 90,
                 "volume": 4786
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 87.65,
+                "value": 87.67,
                 "target": 90,
                 "volume": 6131
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 88.31,
+                "value": 88.29,
                 "target": 90,
                 "volume": 5793
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 88.99,
+                "value": 88.96,
                 "target": 90,
                 "volume": 6109
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 87.66,
+                "value": 87.54,
                 "target": 90,
                 "volume": 5167
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 88.58,
+                "target": 90,
+                "volume": 6126
               }
             ]
           },
           "sla_pas": {
-            "value": 100,
+            "value": 99.95,
             "target": 95,
-            "delta": 5,
+            "delta": 4.95,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 100,
-                "target": 95,
-                "volume": 2166
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -26507,22 +26500,22 @@ window.NACIONAL_DATA = {
                 "value": 100,
                 "target": 95,
                 "volume": 2748
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 99.79,
+                "target": 95,
+                "volume": 2142
               }
             ]
           },
           "fv_pas": {
-            "value": 66.7,
+            "value": 70.31,
             "target": 90,
-            "delta": -23.3,
+            "delta": -19.69,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 69.35,
-                "target": 90,
-                "volume": 2166
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -26585,22 +26578,22 @@ window.NACIONAL_DATA = {
                 "value": 68.14,
                 "target": 90,
                 "volume": 2748
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 75.42,
+                "target": 90,
+                "volume": 2142
               }
             ]
           },
           "sla_expreso": {
-            "value": 58.89,
+            "value": 55.14,
             "target": 95,
-            "delta": -36.11,
+            "delta": -39.86,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 57.65,
-                "target": 95,
-                "volume": 477
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -26653,7 +26646,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 59.71,
+                "value": 59.87,
                 "target": 95,
                 "volume": 613
               },
@@ -26663,22 +26656,22 @@ window.NACIONAL_DATA = {
                 "value": 58.89,
                 "target": 95,
                 "volume": 506
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 55.14,
+                "target": 95,
+                "volume": 477
               }
             ]
           },
           "fv_expreso": {
-            "value": 89.73,
+            "value": 86.82,
             "target": 90,
-            "delta": -0.27,
-            "status": "warning",
+            "delta": -3.18,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 88.94,
-                "target": 90,
-                "volume": 477
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -26710,14 +26703,14 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 86.51,
+                "value": 86.57,
                 "target": 90,
                 "volume": 480
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 87.5,
+                "value": 87.57,
                 "target": 90,
                 "volume": 379
               },
@@ -26731,20 +26724,27 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 90.2,
+                "value": 90.36,
                 "target": 90,
                 "volume": 613
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 89.73,
+                "value": 87.74,
                 "target": 90,
                 "volume": 506
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 86.82,
+                "target": 90,
+                "volume": 477
               }
             ]
           },
-          "vencidos": 7915
+          "vencidos": 8268
         }
       }
     },
@@ -26758,17 +26758,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CTP",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 12401,
+          "totalVolume": 19151,
           "q": {
-            "total": 12401,
-            "paq_ar": 9650,
-            "pas": 2751,
-            "expreso": 1032
+            "total": 19151,
+            "paq_ar": 14995,
+            "pas": 4156,
+            "expreso": 1493
           },
           "sla_paqar": {
-            "value": 93.24,
+            "value": 92.32,
             "target": 95,
-            "delta": -1.76,
+            "delta": -2.68,
             "status": "warning",
             "series": [
               {
@@ -26851,9 +26851,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 91.52,
+            "value": 91.44,
             "target": 90,
-            "delta": 1.52,
+            "delta": 1.44,
             "status": "ok",
             "series": [
               {
@@ -26936,9 +26936,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 95.33,
+            "value": 95.58,
             "target": 95,
-            "delta": 0.33,
+            "delta": 0.58,
             "status": "ok",
             "series": [
               {
@@ -27021,9 +27021,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 67.68,
+            "value": 68.36,
             "target": 90,
-            "delta": -22.32,
+            "delta": -21.64,
             "status": "danger",
             "series": [
               {
@@ -27106,9 +27106,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 55.52,
+            "value": 54.66,
             "target": 95,
-            "delta": -39.48,
+            "delta": -40.34,
             "status": "danger",
             "series": [
               {
@@ -27191,9 +27191,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 92.18,
+            "value": 93.17,
             "target": 90,
-            "delta": 2.18,
+            "delta": 3.17,
             "status": "ok",
             "series": [
               {
@@ -27275,29 +27275,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 12401
+          "vencidos": 19151
         },
         "dia_puro": {
-          "totalVolume": 6013,
+          "totalVolume": 6750,
           "q": {
-            "total": 6013,
-            "paq_ar": 4541,
-            "pas": 1472,
-            "expreso": 483
+            "total": 6750,
+            "paq_ar": 5345,
+            "pas": 1405,
+            "expreso": 461
           },
           "sla_paqar": {
-            "value": 92.75,
+            "value": 90.65,
             "target": 95,
-            "delta": -2.25,
-            "status": "warning",
+            "delta": -4.35,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.47,
-                "target": 95,
-                "volume": 5978
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -27357,25 +27350,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 92.75,
+                "value": 92.78,
                 "target": 95,
                 "volume": 4541
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.65,
+                "target": 95,
+                "volume": 5345
               }
             ]
           },
           "fv_paqar": {
-            "value": 91.91,
+            "value": 91.26,
             "target": 90,
-            "delta": 1.91,
+            "delta": 1.26,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 90.34,
-                "target": 90,
-                "volume": 5978
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -27407,53 +27400,53 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 91.06,
+                "value": 91.07,
                 "target": 90,
                 "volume": 3933
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 92.41,
+                "value": 92.39,
                 "target": 90,
                 "volume": 5431
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 92.09,
+                "value": 92.06,
                 "target": 90,
                 "volume": 4794
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 91.21,
+                "value": 91.17,
                 "target": 90,
                 "volume": 5109
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 91.91,
+                "value": 91.94,
                 "target": 90,
                 "volume": 4541
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 91.26,
+                "target": 90,
+                "volume": 5345
               }
             ]
           },
           "sla_pas": {
-            "value": 95.4,
+            "value": 96.06,
             "target": 95,
-            "delta": 0.4,
+            "delta": 1.06,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 95.63,
-                "target": 95,
-                "volume": 926
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -27516,22 +27509,22 @@ window.NACIONAL_DATA = {
                 "value": 90.47,
                 "target": 95,
                 "volume": 1472
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 93.07,
+                "target": 95,
+                "volume": 1405
               }
             ]
           },
           "fv_pas": {
-            "value": 68.14,
+            "value": 69.68,
             "target": 90,
-            "delta": -21.86,
+            "delta": -20.32,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 64.99,
-                "target": 90,
-                "volume": 926
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -27594,22 +27587,22 @@ window.NACIONAL_DATA = {
                 "value": 76.93,
                 "target": 90,
                 "volume": 1472
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 70.97,
+                "target": 90,
+                "volume": 1405
               }
             ]
           },
           "sla_expreso": {
-            "value": 53.62,
+            "value": 52.71,
             "target": 95,
-            "delta": -41.38,
+            "delta": -42.29,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 61.24,
-                "target": 95,
-                "volume": 387
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -27672,22 +27665,22 @@ window.NACIONAL_DATA = {
                 "value": 53.62,
                 "target": 95,
                 "volume": 483
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 52.71,
+                "target": 95,
+                "volume": 461
               }
             ]
           },
           "fv_expreso": {
-            "value": 89.84,
+            "value": 94.55,
             "target": 90,
-            "delta": -0.16,
-            "status": "warning",
+            "delta": 4.55,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 94.35,
-                "target": 90,
-                "volume": 387
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -27719,14 +27712,14 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 95.11,
+                "value": 95.14,
                 "target": 90,
                 "volume": 399
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 93.96,
+                "value": 93.44,
                 "target": 90,
                 "volume": 424
               },
@@ -27740,20 +27733,27 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 93.48,
+                "value": 93.93,
                 "target": 90,
                 "volume": 549
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 89.84,
+                "value": 91.35,
                 "target": 90,
                 "volume": 483
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 94.55,
+                "target": 90,
+                "volume": 461
               }
             ]
           },
-          "vencidos": 6013
+          "vencidos": 6750
         }
       }
     },
@@ -27767,17 +27767,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 11125,
+          "totalVolume": 15793,
           "q": {
-            "total": 11125,
-            "paq_ar": 8616,
-            "pas": 2509,
-            "expreso": 303
+            "total": 15793,
+            "paq_ar": 12234,
+            "pas": 3559,
+            "expreso": 503
           },
           "sla_paqar": {
-            "value": 97.16,
+            "value": 96.85,
             "target": 95,
-            "delta": 2.16,
+            "delta": 1.85,
             "status": "ok",
             "series": [
               {
@@ -27860,9 +27860,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 90.84,
+            "value": 90.58,
             "target": 90,
-            "delta": 0.84,
+            "delta": 0.58,
             "status": "ok",
             "series": [
               {
@@ -27945,9 +27945,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 86.49,
+            "value": 83.17,
             "target": 95,
-            "delta": -8.51,
+            "delta": -11.83,
             "status": "danger",
             "series": [
               {
@@ -28030,9 +28030,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 74.73,
+            "value": 74.82,
             "target": 90,
-            "delta": -15.27,
+            "delta": -15.18,
             "status": "danger",
             "series": [
               {
@@ -28115,9 +28115,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 64.03,
+            "value": 66.8,
             "target": 95,
-            "delta": -30.97,
+            "delta": -28.2,
             "status": "danger",
             "series": [
               {
@@ -28200,10 +28200,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 86.71,
+            "value": 87.04,
             "target": 90,
-            "delta": -3.29,
-            "status": "danger",
+            "delta": -2.96,
+            "status": "warning",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -28284,29 +28284,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 11125
+          "vencidos": 15793
         },
         "dia_puro": {
-          "totalVolume": 5617,
+          "totalVolume": 4651,
           "q": {
-            "total": 5617,
-            "paq_ar": 4435,
-            "pas": 1182,
-            "expreso": 164
+            "total": 4651,
+            "paq_ar": 3618,
+            "pas": 1033,
+            "expreso": 200
           },
           "sla_paqar": {
-            "value": 96.93,
+            "value": 96.08,
             "target": 95,
-            "delta": 1.93,
+            "delta": 1.08,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 97.66,
-                "target": 95,
-                "volume": 5253
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -28366,43 +28359,43 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 96.93,
+                "value": 96.98,
                 "target": 95,
                 "volume": 4435
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 96.08,
+                "target": 95,
+                "volume": 3618
               }
             ]
           },
           "fv_paqar": {
-            "value": 91.01,
+            "value": 90.1,
             "target": 90,
-            "delta": 1.01,
+            "delta": 0.1,
             "status": "ok",
             "series": [
               {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 90.87,
-                "target": 90,
-                "volume": 5253
-              },
-              {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
-                "value": 90.02,
+                "value": 90.03,
                 "target": 90,
                 "volume": 6496
               },
               {
                 "dateLabel": "20 Nov",
                 "isoDate": "2026-11-20",
-                "value": 90.48,
+                "value": 90.49,
                 "target": 90,
                 "volume": 4799
               },
               {
                 "dateLabel": "24 Nov",
                 "isoDate": "2026-11-24",
-                "value": 88.97,
+                "value": 88.93,
                 "target": 90,
                 "volume": 4352
               },
@@ -28423,46 +28416,46 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 88.92,
+                "value": 88.93,
                 "target": 90,
                 "volume": 3105
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 89.41,
+                "value": 89.44,
                 "target": 90,
                 "volume": 3485
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 90.65,
+                "value": 90.62,
                 "target": 90,
                 "volume": 4181
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 91.01,
+                "value": 90.93,
                 "target": 90,
                 "volume": 4435
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.1,
+                "target": 90,
+                "volume": 3618
               }
             ]
           },
           "sla_pas": {
-            "value": 82.58,
+            "value": 75.51,
             "target": 95,
-            "delta": -12.42,
+            "delta": -19.49,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 87.94,
-                "target": 95,
-                "volume": 876
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -28522,25 +28515,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 88.84,
+                "value": 88.62,
                 "target": 95,
-                "volume": 1182
+                "volume": 1199
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 67.64,
+                "target": 95,
+                "volume": 1033
               }
             ]
           },
           "fv_pas": {
-            "value": 73.35,
+            "value": 74.64,
             "target": 90,
-            "delta": -16.65,
+            "delta": -15.36,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 81.13,
-                "target": 90,
-                "volume": 876
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -28600,25 +28593,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 78.45,
+                "value": 79.26,
                 "target": 90,
-                "volume": 1182
+                "volume": 1199
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 74.96,
+                "target": 90,
+                "volume": 1033
               }
             ]
           },
           "sla_expreso": {
-            "value": 64.63,
+            "value": 70.5,
             "target": 95,
-            "delta": -30.37,
+            "delta": -24.5,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 69.57,
-                "target": 95,
-                "volume": 161
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -28678,25 +28671,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 64.63,
+                "value": 65.24,
                 "target": 95,
                 "volume": 164
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 70.5,
+                "target": 95,
+                "volume": 200
               }
             ]
           },
           "fv_expreso": {
-            "value": 88.89,
+            "value": 85.06,
             "target": 90,
-            "delta": -1.11,
-            "status": "warning",
+            "delta": -4.94,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 93.07,
-                "target": 90,
-                "volume": 161
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -28742,27 +28735,34 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 86.27,
+                "value": 86.67,
                 "target": 90,
                 "volume": 157
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 84.51,
+                "value": 86.67,
                 "target": 90,
                 "volume": 139
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 88.89,
+                "value": 89.25,
                 "target": 90,
                 "volume": 164
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 85.06,
+                "target": 90,
+                "volume": 200
               }
             ]
           },
-          "vencidos": 5617
+          "vencidos": 4651
         }
       }
     },
@@ -28776,17 +28776,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 13483,
+          "totalVolume": 20197,
           "q": {
-            "total": 13483,
-            "paq_ar": 10596,
-            "pas": 2887,
-            "expreso": 475
+            "total": 20197,
+            "paq_ar": 14940,
+            "pas": 5257,
+            "expreso": 753
           },
           "sla_paqar": {
-            "value": 96.41,
+            "value": 96.22,
             "target": 95,
-            "delta": 1.41,
+            "delta": 1.22,
             "status": "ok",
             "series": [
               {
@@ -28869,9 +28869,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 89.1,
+            "value": 88.5,
             "target": 90,
-            "delta": -0.9,
+            "delta": -1.5,
             "status": "warning",
             "series": [
               {
@@ -28954,9 +28954,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 97.57,
+            "value": 96.58,
             "target": 95,
-            "delta": 2.57,
+            "delta": 1.58,
             "status": "ok",
             "series": [
               {
@@ -29039,9 +29039,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 63.8,
+            "value": 64.62,
             "target": 90,
-            "delta": -26.2,
+            "delta": -25.38,
             "status": "danger",
             "series": [
               {
@@ -29124,9 +29124,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 73.05,
+            "value": 73.84,
             "target": 95,
-            "delta": -21.95,
+            "delta": -21.16,
             "status": "danger",
             "series": [
               {
@@ -29209,9 +29209,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 85.97,
+            "value": 86.76,
             "target": 90,
-            "delta": -4.03,
+            "delta": -3.24,
             "status": "danger",
             "series": [
               {
@@ -29293,29 +29293,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 13483
+          "vencidos": 20197
         },
         "dia_puro": {
-          "totalVolume": 6411,
+          "totalVolume": 6711,
           "q": {
-            "total": 6411,
-            "paq_ar": 5378,
-            "pas": 1033,
-            "expreso": 255
+            "total": 6711,
+            "paq_ar": 4344,
+            "pas": 2367,
+            "expreso": 278
           },
           "sla_paqar": {
-            "value": 95.39,
+            "value": 95.51,
             "target": 95,
-            "delta": 0.39,
+            "delta": 0.51,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 97.4,
-                "target": 95,
-                "volume": 5306
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -29368,32 +29361,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 97.47,
+                "value": 97.49,
                 "target": 95,
                 "volume": 5218
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 95.39,
+                "value": 95.56,
                 "target": 95,
                 "volume": 5378
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 95.51,
+                "target": 95,
+                "volume": 4344
               }
             ]
           },
           "fv_paqar": {
-            "value": 89.66,
+            "value": 87.73,
             "target": 90,
-            "delta": -0.34,
+            "delta": -2.27,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 89.02,
-                "target": 90,
-                "volume": 5306
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -29432,46 +29425,46 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 90.17,
+                "value": 90.18,
                 "target": 90,
                 "volume": 3795
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 88.12,
+                "value": 87.98,
                 "target": 90,
                 "volume": 3835
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 88.54,
+                "value": 88.47,
                 "target": 90,
                 "volume": 5218
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 89.66,
+                "value": 89.14,
                 "target": 90,
                 "volume": 5378
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 87.73,
+                "target": 90,
+                "volume": 4344
               }
             ]
           },
           "sla_pas": {
-            "value": 97.68,
+            "value": 95.35,
             "target": 95,
-            "delta": 2.68,
+            "delta": 0.35,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 93.53,
-                "target": 95,
-                "volume": 1486
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -29503,9 +29496,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 93.04,
+                "value": 93.07,
                 "target": 95,
-                "volume": 1482
+                "volume": 1489
               },
               {
                 "dateLabel": "27 Nov",
@@ -29526,30 +29519,30 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-12-01",
                 "value": 93.85,
                 "target": 95,
-                "volume": 1854
+                "volume": 1856
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
                 "value": 85.63,
                 "target": 95,
-                "volume": 1033
+                "volume": 1034
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 86.58,
+                "target": 95,
+                "volume": 2367
               }
             ]
           },
           "fv_pas": {
-            "value": 66.02,
+            "value": 65.57,
             "target": 90,
-            "delta": -23.98,
+            "delta": -24.43,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 71.3,
-                "target": 90,
-                "volume": 1486
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -29581,9 +29574,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 77.09,
+                "value": 76.86,
                 "target": 90,
-                "volume": 1482
+                "volume": 1489
               },
               {
                 "dateLabel": "27 Nov",
@@ -29602,32 +29595,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 68.41,
+                "value": 68.42,
                 "target": 90,
-                "volume": 1854
+                "volume": 1856
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 63.57,
+                "value": 63.58,
                 "target": 90,
-                "volume": 1033
+                "volume": 1034
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 69.37,
+                "target": 90,
+                "volume": 2367
               }
             ]
           },
           "sla_expreso": {
-            "value": 70.59,
+            "value": 75.18,
             "target": 95,
-            "delta": -24.41,
+            "delta": -19.82,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 84.05,
-                "target": 95,
-                "volume": 257
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -29690,22 +29683,22 @@ window.NACIONAL_DATA = {
                 "value": 70.59,
                 "target": 95,
                 "volume": 255
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 75.18,
+                "target": 95,
+                "volume": 278
               }
             ]
           },
           "fv_expreso": {
-            "value": 90,
+            "value": 88.5,
             "target": 90,
-            "delta": 0,
-            "status": "ok",
+            "delta": -1.5,
+            "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 94.74,
-                "target": 90,
-                "volume": 257
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -29744,34 +29737,41 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 88.5,
+                "value": 88.61,
                 "target": 90,
                 "volume": 353
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 87.22,
+                "value": 85.51,
                 "target": 90,
                 "volume": 259
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 81.98,
+                "value": 81.75,
                 "target": 90,
                 "volume": 220
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 90,
+                "value": 90.08,
                 "target": 90,
                 "volume": 255
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 88.5,
+                "target": 90,
+                "volume": 278
               }
             ]
           },
-          "vencidos": 6411
+          "vencidos": 6711
         }
       }
     },
@@ -29785,17 +29785,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 12955,
+          "totalVolume": 18831,
           "q": {
-            "total": 12955,
-            "paq_ar": 9512,
-            "pas": 3443,
-            "expreso": 383
+            "total": 18831,
+            "paq_ar": 13471,
+            "pas": 5360,
+            "expreso": 617
           },
           "sla_paqar": {
-            "value": 94.18,
+            "value": 94.93,
             "target": 95,
-            "delta": -0.82,
+            "delta": -0.07,
             "status": "warning",
             "series": [
               {
@@ -29878,9 +29878,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 88.57,
+            "value": 88.69,
             "target": 90,
-            "delta": -1.43,
+            "delta": -1.31,
             "status": "warning",
             "series": [
               {
@@ -29963,9 +29963,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 86.52,
+            "value": 85.9,
             "target": 95,
-            "delta": -8.48,
+            "delta": -9.1,
             "status": "danger",
             "series": [
               {
@@ -30048,9 +30048,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 57.39,
+            "value": 59.93,
             "target": 90,
-            "delta": -32.61,
+            "delta": -30.07,
             "status": "danger",
             "series": [
               {
@@ -30133,9 +30133,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 67.62,
+            "value": 70.18,
             "target": 95,
-            "delta": -27.38,
+            "delta": -24.82,
             "status": "danger",
             "series": [
               {
@@ -30218,10 +30218,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 88.17,
+            "value": 86.27,
             "target": 90,
-            "delta": -1.83,
-            "status": "warning",
+            "delta": -3.73,
+            "status": "danger",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -30302,29 +30302,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 12955
+          "vencidos": 18831
         },
         "dia_puro": {
-          "totalVolume": 7016,
+          "totalVolume": 5836,
           "q": {
-            "total": 7016,
-            "paq_ar": 4899,
-            "pas": 2117,
-            "expreso": 199
+            "total": 5836,
+            "paq_ar": 3959,
+            "pas": 1877,
+            "expreso": 234
           },
           "sla_paqar": {
-            "value": 94.79,
+            "value": 96.67,
             "target": 95,
-            "delta": -0.21,
-            "status": "warning",
+            "delta": 1.67,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 97.94,
-                "target": 95,
-                "volume": 5726
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -30377,32 +30370,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 93.52,
+                "value": 93.54,
                 "target": 95,
                 "volume": 4613
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 94.79,
+                "value": 94.84,
                 "target": 95,
                 "volume": 4899
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 96.67,
+                "target": 95,
+                "volume": 3959
               }
             ]
           },
           "fv_paqar": {
-            "value": 88.93,
+            "value": 88.99,
             "target": 90,
-            "delta": -1.07,
+            "delta": -1.01,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 87.87,
-                "target": 90,
-                "volume": 5726
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -30441,46 +30434,46 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 87.81,
+                "value": 87.78,
                 "target": 90,
                 "volume": 3465
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 86.39,
+                "value": 86.41,
                 "target": 90,
                 "volume": 4115
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 88.21,
+                "value": 88.27,
                 "target": 90,
                 "volume": 4613
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 88.93,
+                "value": 88.86,
                 "target": 90,
                 "volume": 4899
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 88.99,
+                "target": 90,
+                "volume": 3959
               }
             ]
           },
           "sla_pas": {
-            "value": 86.87,
+            "value": 84.6,
             "target": 95,
-            "delta": -8.13,
+            "delta": -10.4,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 79.96,
-                "target": 95,
-                "volume": 807
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -30505,7 +30498,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 78.06,
+                "value": 78.05,
                 "target": 95,
                 "volume": 1202
               },
@@ -30526,39 +30519,39 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 78.1,
+                "value": 78.08,
                 "target": 95,
-                "volume": 2158
+                "volume": 2159
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 80.45,
+                "value": 80.56,
                 "target": 95,
-                "volume": 1326
+                "volume": 1356
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 80.38,
+                "value": 80.39,
                 "target": 95,
-                "volume": 2117
+                "volume": 2127
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 65.11,
+                "target": 95,
+                "volume": 1877
               }
             ]
           },
           "fv_pas": {
-            "value": 57.39,
+            "value": 64.89,
             "target": 90,
-            "delta": -32.61,
+            "delta": -25.11,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 65.27,
-                "target": 90,
-                "volume": 807
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -30604,39 +30597,39 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 65.84,
+                "value": 65.85,
                 "target": 90,
-                "volume": 2158
+                "volume": 2159
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 56.85,
+                "value": 56.28,
                 "target": 90,
-                "volume": 1326
+                "volume": 1356
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 53.33,
+                "value": 53.27,
                 "target": 90,
-                "volume": 2117
+                "volume": 2127
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 64.35,
+                "target": 90,
+                "volume": 1877
               }
             ]
           },
           "sla_expreso": {
-            "value": 66.83,
+            "value": 73.5,
             "target": 95,
-            "delta": -28.17,
+            "delta": -21.5,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 69.27,
-                "target": 95,
-                "volume": 192
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -30689,32 +30682,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 68.48,
+                "value": 69.02,
                 "target": 95,
                 "volume": 184
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 66.83,
+                "value": 67.34,
                 "target": 95,
                 "volume": 199
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 73.5,
+                "target": 95,
+                "volume": 234
               }
             ]
           },
           "fv_expreso": {
-            "value": 90.91,
+            "value": 82.2,
             "target": 90,
-            "delta": 0.91,
-            "status": "ok",
+            "delta": -7.8,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 77.78,
-                "target": 90,
-                "volume": 192
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -30753,7 +30746,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 82.35,
+                "value": 82.04,
                 "target": 90,
                 "volume": 283
               },
@@ -30767,7 +30760,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 85.71,
+                "value": 85.98,
                 "target": 90,
                 "volume": 184
               },
@@ -30777,10 +30770,17 @@ window.NACIONAL_DATA = {
                 "value": 90.91,
                 "target": 90,
                 "volume": 199
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 82.2,
+                "target": 90,
+                "volume": 234
               }
             ]
           },
-          "vencidos": 7016
+          "vencidos": 5836
         }
       }
     },
@@ -30794,17 +30794,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 11933,
+          "totalVolume": 16776,
           "q": {
-            "total": 11933,
-            "paq_ar": 9244,
-            "pas": 2689,
-            "expreso": 380
+            "total": 16776,
+            "paq_ar": 13054,
+            "pas": 3722,
+            "expreso": 607
           },
           "sla_paqar": {
-            "value": 97.35,
+            "value": 97.54,
             "target": 95,
-            "delta": 2.35,
+            "delta": 2.54,
             "status": "ok",
             "series": [
               {
@@ -30887,9 +30887,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 88.79,
+            "value": 89.15,
             "target": 90,
-            "delta": -1.21,
+            "delta": -0.85,
             "status": "warning",
             "series": [
               {
@@ -30972,10 +30972,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 94.17,
+            "value": 91.81,
             "target": 95,
-            "delta": -0.83,
-            "status": "warning",
+            "delta": -3.19,
+            "status": "danger",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -31057,9 +31057,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 71.33,
+            "value": 71.84,
             "target": 90,
-            "delta": -18.67,
+            "delta": -18.16,
             "status": "danger",
             "series": [
               {
@@ -31142,9 +31142,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 76.84,
+            "value": 81.71,
             "target": 95,
-            "delta": -18.16,
+            "delta": -13.29,
             "status": "danger",
             "series": [
               {
@@ -31227,9 +31227,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 82.43,
+            "value": 82.41,
             "target": 90,
-            "delta": -7.57,
+            "delta": -7.59,
             "status": "danger",
             "series": [
               {
@@ -31311,29 +31311,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 11933
+          "vencidos": 16776
         },
         "dia_puro": {
-          "totalVolume": 5976,
+          "totalVolume": 4840,
           "q": {
-            "total": 5976,
-            "paq_ar": 4708,
-            "pas": 1268,
-            "expreso": 224
+            "total": 4840,
+            "paq_ar": 3810,
+            "pas": 1030,
+            "expreso": 227
           },
           "sla_paqar": {
-            "value": 97.32,
+            "value": 97.53,
             "target": 95,
-            "delta": 2.32,
+            "delta": 2.53,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 97.49,
-                "target": 95,
-                "volume": 5060
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -31386,32 +31379,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 97.38,
+                "value": 97.42,
                 "target": 95,
                 "volume": 4536
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 97.32,
+                "value": 97.66,
                 "target": 95,
                 "volume": 4708
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 97.53,
+                "target": 95,
+                "volume": 3810
               }
             ]
           },
           "fv_paqar": {
-            "value": 88.79,
+            "value": 90.98,
             "target": 90,
-            "delta": -1.21,
-            "status": "warning",
+            "delta": 0.98,
+            "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 88.82,
-                "target": 90,
-                "volume": 5060
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -31429,7 +31422,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "24 Nov",
                 "isoDate": "2026-11-24",
-                "value": 89.9,
+                "value": 89.87,
                 "target": 90,
                 "volume": 4598
               },
@@ -31450,46 +31443,46 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 89.33,
+                "value": 89.34,
                 "target": 90,
                 "volume": 3466
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 90,
+                "value": 89.98,
                 "target": 90,
                 "volume": 3461
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 88.79,
+                "value": 88.73,
                 "target": 90,
                 "volume": 4536
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 88.79,
+                "value": 88.13,
                 "target": 90,
                 "volume": 4708
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.98,
+                "target": 90,
+                "volume": 3810
               }
             ]
           },
           "sla_pas": {
-            "value": 92.01,
+            "value": 85.73,
             "target": 95,
-            "delta": -2.99,
-            "status": "warning",
+            "delta": -9.27,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 97.33,
-                "target": 95,
-                "volume": 930
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -31514,16 +31507,16 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 91.26,
+                "value": 90.7,
                 "target": 95,
-                "volume": 853
+                "volume": 854
               },
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 81.29,
+                "value": 81.31,
                 "target": 95,
-                "volume": 615
+                "volume": 616
               },
               {
                 "dateLabel": "27 Nov",
@@ -31549,25 +31542,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 85.39,
+                "value": 85.27,
                 "target": 95,
-                "volume": 1268
+                "volume": 1271
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 81.58,
+                "target": 95,
+                "volume": 1030
               }
             ]
           },
           "fv_pas": {
-            "value": 73.03,
+            "value": 73.11,
             "target": 90,
-            "delta": -16.97,
+            "delta": -16.89,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 66.12,
-                "target": 90,
-                "volume": 930
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -31585,23 +31578,23 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "24 Nov",
                 "isoDate": "2026-11-24",
-                "value": 72.19,
+                "value": 72.2,
                 "target": 90,
                 "volume": 1107
               },
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 66.98,
+                "value": 67.25,
                 "target": 90,
-                "volume": 853
+                "volume": 854
               },
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 72.39,
+                "value": 72.41,
                 "target": 90,
-                "volume": 615
+                "volume": 616
               },
               {
                 "dateLabel": "27 Nov",
@@ -31627,25 +31620,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 70.65,
+                "value": 70.75,
                 "target": 90,
-                "volume": 1268
+                "volume": 1271
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 70.88,
+                "target": 90,
+                "volume": 1030
               }
             ]
           },
           "sla_expreso": {
-            "value": 78.12,
+            "value": 84.58,
             "target": 95,
-            "delta": -16.88,
+            "delta": -10.42,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 77.9,
-                "target": 95,
-                "volume": 181
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -31698,32 +31691,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 75,
+                "value": 76.28,
                 "target": 95,
                 "volume": 156
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 78.12,
+                "value": 82.59,
                 "target": 95,
                 "volume": 224
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 84.58,
+                "target": 95,
+                "volume": 227
               }
             ]
           },
           "fv_expreso": {
-            "value": 83.59,
+            "value": 84.56,
             "target": 90,
-            "delta": -6.41,
+            "delta": -5.44,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 86.21,
-                "target": 90,
-                "volume": 181
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -31741,7 +31734,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "24 Nov",
                 "isoDate": "2026-11-24",
-                "value": 83.67,
+                "value": 82.83,
                 "target": 90,
                 "volume": 157
               },
@@ -31755,41 +31748,48 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 90.09,
+                "value": 90.18,
                 "target": 90,
                 "volume": 169
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 88.65,
+                "value": 88.7,
                 "target": 90,
                 "volume": 326
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 82.95,
+                "value": 83.21,
                 "target": 90,
                 "volume": 209
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 80.85,
+                "value": 80.61,
                 "target": 90,
                 "volume": 156
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 83.59,
+                "value": 81.46,
                 "target": 90,
                 "volume": 224
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 84.56,
+                "target": 90,
+                "volume": 227
               }
             ]
           },
-          "vencidos": 5976
+          "vencidos": 4840
         }
       }
     },
@@ -31803,17 +31803,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 14105,
+          "totalVolume": 20171,
           "q": {
-            "total": 14105,
-            "paq_ar": 11143,
-            "pas": 2962,
-            "expreso": 687
+            "total": 20171,
+            "paq_ar": 15718,
+            "pas": 4453,
+            "expreso": 1141
           },
           "sla_paqar": {
-            "value": 97.77,
+            "value": 97.67,
             "target": 95,
-            "delta": 2.77,
+            "delta": 2.67,
             "status": "ok",
             "series": [
               {
@@ -31896,9 +31896,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 88.03,
+            "value": 88.11,
             "target": 90,
-            "delta": -1.97,
+            "delta": -1.89,
             "status": "warning",
             "series": [
               {
@@ -31981,9 +31981,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 96.45,
+            "value": 95.8,
             "target": 95,
-            "delta": 1.45,
+            "delta": 0.8,
             "status": "ok",
             "series": [
               {
@@ -32066,9 +32066,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 66.61,
+            "value": 67.17,
             "target": 90,
-            "delta": -23.39,
+            "delta": -22.83,
             "status": "danger",
             "series": [
               {
@@ -32151,9 +32151,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 84.43,
+            "value": 84.84,
             "target": 95,
-            "delta": -10.57,
+            "delta": -10.16,
             "status": "danger",
             "series": [
               {
@@ -32236,9 +32236,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 80.89,
+            "value": 81.88,
             "target": 90,
-            "delta": -9.11,
+            "delta": -8.12,
             "status": "danger",
             "series": [
               {
@@ -32320,29 +32320,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 14105
+          "vencidos": 20171
         },
         "dia_puro": {
-          "totalVolume": 7233,
+          "totalVolume": 6063,
           "q": {
-            "total": 7233,
-            "paq_ar": 5655,
-            "pas": 1578,
-            "expreso": 346
+            "total": 6063,
+            "paq_ar": 4575,
+            "pas": 1488,
+            "expreso": 454
           },
           "sla_paqar": {
-            "value": 97.49,
+            "value": 97.09,
             "target": 95,
-            "delta": 2.49,
+            "delta": 2.09,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 97.32,
-                "target": 95,
-                "volume": 6129
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -32388,39 +32381,39 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 97.75,
+                "value": 97.77,
                 "target": 95,
                 "volume": 4440
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 98.07,
+                "value": 98.14,
                 "target": 95,
                 "volume": 5488
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 97.49,
+                "value": 97.68,
                 "target": 95,
                 "volume": 5655
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 97.09,
+                "target": 95,
+                "volume": 4575
               }
             ]
           },
           "fv_paqar": {
-            "value": 88.11,
+            "value": 88.32,
             "target": 90,
-            "delta": -1.89,
+            "delta": -1.68,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 86.84,
-                "target": 90,
-                "volume": 6129
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -32431,7 +32424,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "20 Nov",
                 "isoDate": "2026-11-20",
-                "value": 88.85,
+                "value": 88.86,
                 "target": 90,
                 "volume": 7100
               },
@@ -32445,64 +32438,64 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 88.43,
+                "value": 88.39,
                 "target": 90,
                 "volume": 5422
               },
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 87.82,
+                "value": 87.76,
                 "target": 90,
                 "volume": 4433
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 88.17,
+                "value": 88.15,
                 "target": 90,
                 "volume": 4277
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 88.48,
+                "value": 88.47,
                 "target": 90,
                 "volume": 4440
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 87.95,
+                "value": 87.96,
                 "target": 90,
                 "volume": 5488
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 88.11,
+                "value": 88.09,
                 "target": 90,
                 "volume": 5655
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 88.32,
+                "target": 90,
+                "volume": 4575
               }
             ]
           },
           "sla_pas": {
-            "value": 95.56,
+            "value": 94.56,
             "target": 95,
-            "delta": 0.56,
-            "status": "ok",
+            "delta": -0.44,
+            "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 98.29,
-                "target": 95,
-                "volume": 1120
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
-                "value": 96.68,
+                "value": 96.67,
                 "target": 95,
                 "volume": 1395
               },
@@ -32523,7 +32516,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 92.87,
+                "value": 92.88,
                 "target": 95,
                 "volume": 1109
               },
@@ -32539,14 +32532,14 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-11-27",
                 "value": 93.35,
                 "target": 95,
-                "volume": 1487
+                "volume": 1488
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
                 "value": 93.48,
                 "target": 95,
-                "volume": 959
+                "volume": 958
               },
               {
                 "dateLabel": "1 Dic",
@@ -32560,23 +32553,23 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-12-02",
                 "value": 84.67,
                 "target": 95,
-                "volume": 1578
+                "volume": 1581
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 75.89,
+                "target": 95,
+                "volume": 1488
               }
             ]
           },
           "fv_pas": {
-            "value": 66.16,
+            "value": 68.28,
             "target": 90,
-            "delta": -23.84,
+            "delta": -21.72,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 74.28,
-                "target": 90,
-                "volume": 1120
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -32608,7 +32601,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 66.06,
+                "value": 66.05,
                 "target": 90,
                 "volume": 1295
               },
@@ -32617,14 +32610,14 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-11-27",
                 "value": 65.35,
                 "target": 90,
-                "volume": 1487
+                "volume": 1488
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 73.07,
+                "value": 73.09,
                 "target": 90,
-                "volume": 959
+                "volume": 958
               },
               {
                 "dateLabel": "1 Dic",
@@ -32636,25 +32629,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 74.98,
+                "value": 75.03,
                 "target": 90,
-                "volume": 1578
+                "volume": 1581
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 77.11,
+                "target": 90,
+                "volume": 1488
               }
             ]
           },
           "sla_expreso": {
-            "value": 83.24,
+            "value": 83.26,
             "target": 95,
-            "delta": -11.76,
+            "delta": -11.74,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 89.24,
-                "target": 95,
-                "volume": 381
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -32707,32 +32700,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 85.63,
+                "value": 86.8,
                 "target": 95,
                 "volume": 341
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 83.24,
+                "value": 84.97,
                 "target": 95,
                 "volume": 346
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 83.26,
+                "target": 95,
+                "volume": 454
               }
             ]
           },
           "fv_expreso": {
-            "value": 83.8,
+            "value": 83.06,
             "target": 90,
-            "delta": -6.2,
+            "delta": -6.94,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 67.7,
-                "target": 90,
-                "volume": 381
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -32757,7 +32750,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 83.26,
+                "value": 82.95,
                 "target": 90,
                 "volume": 356
               },
@@ -32771,34 +32764,41 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 85.93,
+                "value": 85.71,
                 "target": 90,
                 "volume": 543
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 79.39,
+                "value": 79.48,
                 "target": 90,
                 "volume": 381
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 78.02,
+                "value": 78.42,
                 "target": 90,
                 "volume": 341
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 83.8,
+                "value": 83.76,
                 "target": 90,
                 "volume": 346
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 83.06,
+                "target": 90,
+                "volume": 454
               }
             ]
           },
-          "vencidos": 7233
+          "vencidos": 6063
         }
       }
     },
@@ -32812,18 +32812,18 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 4432,
+          "totalVolume": 6364,
           "q": {
-            "total": 4432,
-            "paq_ar": 4371,
-            "pas": 61,
-            "expreso": 104
+            "total": 6364,
+            "paq_ar": 6264,
+            "pas": 100,
+            "expreso": 174
           },
           "sla_paqar": {
-            "value": 96.29,
+            "value": 94.84,
             "target": 95,
-            "delta": 1.29,
-            "status": "ok",
+            "delta": -0.16,
+            "status": "warning",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -32905,9 +32905,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 83.75,
+            "value": 84.92,
             "target": 90,
-            "delta": -6.25,
+            "delta": -5.08,
             "status": "danger",
             "series": [
               {
@@ -32990,9 +32990,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 81.97,
+            "value": 82,
             "target": 95,
-            "delta": -13.03,
+            "delta": -13,
             "status": "danger",
             "series": [
               {
@@ -33075,9 +33075,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 67.21,
+            "value": 69,
             "target": 90,
-            "delta": -22.79,
+            "delta": -21,
             "status": "danger",
             "series": [
               {
@@ -33160,9 +33160,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 60.58,
+            "value": 50.57,
             "target": 95,
-            "delta": -34.42,
+            "delta": -44.43,
             "status": "danger",
             "series": [
               {
@@ -33245,9 +33245,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 69.77,
+            "value": 76.12,
             "target": 90,
-            "delta": -20.23,
+            "delta": -13.88,
             "status": "danger",
             "series": [
               {
@@ -33329,29 +33329,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 4432
+          "vencidos": 6364
         },
         "dia_puro": {
-          "totalVolume": 2258,
+          "totalVolume": 1931,
           "q": {
-            "total": 2258,
-            "paq_ar": 2232,
-            "pas": 26,
-            "expreso": 51
+            "total": 1931,
+            "paq_ar": 1893,
+            "pas": 38,
+            "expreso": 70
           },
           "sla_paqar": {
-            "value": 96.42,
+            "value": 91.39,
             "target": 95,
-            "delta": 1.42,
-            "status": "ok",
+            "delta": -3.61,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.69,
-                "target": 95,
-                "volume": 2082
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -33397,7 +33390,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 97.15,
+                "value": 97.21,
                 "target": 95,
                 "volume": 1508
               },
@@ -33411,25 +33404,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 96.42,
+                "value": 96.51,
                 "target": 95,
                 "volume": 2232
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 91.39,
+                "target": 95,
+                "volume": 1893
               }
             ]
           },
           "fv_paqar": {
-            "value": 82.37,
+            "value": 87.82,
             "target": 90,
-            "delta": -7.63,
-            "status": "danger",
+            "delta": -2.18,
+            "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 81.13,
-                "target": 90,
-                "volume": 2082
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -33468,50 +33461,50 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 85.62,
+                "value": 85.53,
                 "target": 90,
                 "volume": 1420
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 85.6,
+                "value": 85.65,
                 "target": 90,
                 "volume": 1508
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 85.24,
+                "value": 85.21,
                 "target": 90,
                 "volume": 2139
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 82.37,
+                "value": 82.53,
                 "target": 90,
                 "volume": 2232
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 87.82,
+                "target": 90,
+                "volume": 1893
               }
             ]
           },
           "sla_pas": {
-            "value": 80.77,
+            "value": 84.21,
             "target": 95,
-            "delta": -14.23,
+            "delta": -10.79,
             "status": "danger",
             "series": [
               {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 71.53,
-                "target": 95,
-                "volume": 34
-              },
-              {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
-                "value": 95.4,
+                "value": 95.39,
                 "target": 95,
                 "volume": 47
               },
@@ -33541,7 +33534,7 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-11-26",
                 "value": 76.39,
                 "target": 95,
-                "volume": 44
+                "volume": 45
               },
               {
                 "dateLabel": "27 Nov",
@@ -33567,25 +33560,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 75,
+                "value": 65.62,
                 "target": 95,
-                "volume": 26
+                "volume": 27
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 75.94,
+                "target": 95,
+                "volume": 38
               }
             ]
           },
           "fv_pas": {
-            "value": 65.38,
+            "value": 73.68,
             "target": 90,
-            "delta": -24.62,
+            "delta": -16.32,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 52.24,
-                "target": 90,
-                "volume": 34
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -33617,9 +33610,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 69.93,
+                "value": 70.41,
                 "target": 90,
-                "volume": 44
+                "volume": 45
               },
               {
                 "dateLabel": "27 Nov",
@@ -33631,7 +33624,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 58.09,
+                "value": 58.1,
                 "target": 90,
                 "volume": 64
               },
@@ -33645,25 +33638,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 72.62,
+                "value": 63.54,
                 "target": 90,
-                "volume": 26
+                "volume": 27
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 50,
+                "target": 90,
+                "volume": 38
               }
             ]
           },
           "sla_expreso": {
-            "value": 60.78,
+            "value": 35.71,
             "target": 95,
-            "delta": -34.22,
+            "delta": -59.29,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 66.04,
-                "target": 95,
-                "volume": 53
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -33726,22 +33719,22 @@ window.NACIONAL_DATA = {
                 "value": 60.78,
                 "target": 95,
                 "volume": 51
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 35.71,
+                "target": 95,
+                "volume": 70
               }
             ]
           },
           "fv_expreso": {
-            "value": 45,
+            "value": 85.71,
             "target": 90,
-            "delta": -45,
+            "delta": -4.29,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 67.74,
-                "target": 90,
-                "volume": 53
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -33780,34 +33773,41 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 67.39,
+                "value": 66.67,
                 "target": 90,
                 "volume": 70
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 78.57,
+                "value": 79.31,
                 "target": 90,
                 "volume": 57
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 91.3,
+                "value": 88.89,
                 "target": 90,
                 "volume": 53
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 45,
+                "value": 57.69,
                 "target": 90,
                 "volume": 51
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 85.71,
+                "target": 90,
+                "volume": 70
               }
             ]
           },
-          "vencidos": 2258
+          "vencidos": 1931
         }
       }
     },
@@ -33821,17 +33821,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 4454,
+          "totalVolume": 6177,
           "q": {
-            "total": 4454,
-            "paq_ar": 3941,
-            "pas": 513,
-            "expreso": 56
+            "total": 6177,
+            "paq_ar": 5495,
+            "pas": 682,
+            "expreso": 96
           },
           "sla_paqar": {
-            "value": 92.57,
+            "value": 92.07,
             "target": 95,
-            "delta": -2.43,
+            "delta": -2.93,
             "status": "warning",
             "series": [
               {
@@ -33914,9 +33914,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 76.84,
+            "value": 77.91,
             "target": 90,
-            "delta": -13.16,
+            "delta": -12.09,
             "status": "danger",
             "series": [
               {
@@ -33999,10 +33999,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 95.32,
+            "value": 94.57,
             "target": 95,
-            "delta": 0.32,
-            "status": "ok",
+            "delta": -0.43,
+            "status": "warning",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -34084,9 +34084,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 65.69,
+            "value": 63.78,
             "target": 90,
-            "delta": -24.31,
+            "delta": -26.22,
             "status": "danger",
             "series": [
               {
@@ -34169,9 +34169,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 26.79,
+            "value": 34.37,
             "target": 95,
-            "delta": -68.21,
+            "delta": -60.63,
             "status": "danger",
             "series": [
               {
@@ -34254,9 +34254,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 76.92,
+            "value": 79.55,
             "target": 90,
-            "delta": -13.08,
+            "delta": -10.45,
             "status": "danger",
             "series": [
               {
@@ -34338,29 +34338,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 4454
+          "vencidos": 6177
         },
         "dia_puro": {
-          "totalVolume": 2309,
+          "totalVolume": 1721,
           "q": {
-            "total": 2309,
-            "paq_ar": 2019,
-            "pas": 290,
-            "expreso": 24
+            "total": 1721,
+            "paq_ar": 1554,
+            "pas": 167,
+            "expreso": 40
           },
           "sla_paqar": {
-            "value": 92.82,
+            "value": 90.54,
             "target": 95,
-            "delta": -2.18,
-            "status": "warning",
+            "delta": -4.46,
+            "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 91.87,
-                "target": 95,
-                "volume": 2004
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -34420,25 +34413,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 92.82,
+                "value": 93.02,
                 "target": 95,
                 "volume": 2019
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.54,
+                "target": 95,
+                "volume": 1554
               }
             ]
           },
           "fv_paqar": {
-            "value": 77.93,
+            "value": 80.93,
             "target": 90,
-            "delta": -12.07,
+            "delta": -9.07,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 74.15,
-                "target": 90,
-                "volume": 2004
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -34477,46 +34470,46 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 75.12,
+                "value": 75.15,
                 "target": 90,
                 "volume": 1301
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 80.21,
+                "value": 80.23,
                 "target": 90,
                 "volume": 1501
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 75.76,
+                "value": 75.87,
                 "target": 90,
                 "volume": 1922
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 77.93,
+                "value": 77.73,
                 "target": 90,
                 "volume": 2019
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 80.93,
+                "target": 90,
+                "volume": 1554
               }
             ]
           },
           "sla_pas": {
-            "value": 98.62,
+            "value": 92.81,
             "target": 95,
-            "delta": 3.62,
-            "status": "ok",
+            "delta": -2.19,
+            "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 97.31,
-                "target": 95,
-                "volume": 91
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -34571,34 +34564,34 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-12-01",
                 "value": 89.61,
                 "target": 95,
-                "volume": 223
+                "volume": 224
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 96.92,
+                "value": 96.87,
                 "target": 95,
-                "volume": 290
+                "volume": 291
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 78.54,
+                "target": 95,
+                "volume": 167
               }
             ]
           },
           "fv_pas": {
-            "value": 60.69,
+            "value": 58.68,
             "target": 90,
-            "delta": -29.31,
+            "delta": -31.32,
             "status": "danger",
             "series": [
               {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 64.87,
-                "target": 90,
-                "volume": 91
-              },
-              {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
-                "value": 57.19,
+                "value": 57.18,
                 "target": 90,
                 "volume": 239
               },
@@ -34647,32 +34640,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 73.12,
+                "value": 73.07,
                 "target": 90,
-                "volume": 223
+                "volume": 224
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 62.8,
+                "value": 62.77,
                 "target": 90,
-                "volume": 290
+                "volume": 291
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 55.22,
+                "target": 90,
+                "volume": 167
               }
             ]
           },
           "sla_expreso": {
-            "value": 33.33,
+            "value": 45,
             "target": 95,
-            "delta": -61.67,
+            "delta": -50,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 51.61,
-                "target": 95,
-                "volume": 31
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -34735,22 +34728,22 @@ window.NACIONAL_DATA = {
                 "value": 33.33,
                 "target": 95,
                 "volume": 24
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 45,
+                "target": 95,
+                "volume": 40
               }
             ]
           },
           "fv_expreso": {
-            "value": 75,
+            "value": 78.57,
             "target": 90,
-            "delta": -15,
+            "delta": -11.43,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 88.24,
-                "target": 90,
-                "volume": 31
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -34789,34 +34782,41 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 82.14,
+                "value": 82.76,
                 "target": 90,
                 "volume": 43
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 90.91,
+                "value": 91.67,
                 "target": 90,
                 "volume": 23
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 77.27,
+                "value": 78.26,
                 "target": 90,
                 "volume": 32
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 75,
+                "value": 85.71,
                 "target": 90,
                 "volume": 24
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 78.57,
+                "target": 90,
+                "volume": 40
               }
             ]
           },
-          "vencidos": 2309
+          "vencidos": 1721
         }
       }
     },
@@ -34830,17 +34830,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 5143,
+          "totalVolume": 7161,
           "q": {
-            "total": 5143,
-            "paq_ar": 4352,
-            "pas": 791,
-            "expreso": 60
+            "total": 7161,
+            "paq_ar": 6170,
+            "pas": 991,
+            "expreso": 95
           },
           "sla_paqar": {
-            "value": 95.54,
+            "value": 95.79,
             "target": 95,
-            "delta": 0.54,
+            "delta": 0.79,
             "status": "ok",
             "series": [
               {
@@ -34923,9 +34923,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 92.14,
+            "value": 91.62,
             "target": 90,
-            "delta": 2.14,
+            "delta": 1.62,
             "status": "ok",
             "series": [
               {
@@ -35008,9 +35008,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 98.99,
+            "value": 99.19,
             "target": 95,
-            "delta": 3.99,
+            "delta": 4.19,
             "status": "ok",
             "series": [
               {
@@ -35093,9 +35093,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 69.4,
+            "value": 68.82,
             "target": 90,
-            "delta": -20.6,
+            "delta": -21.18,
             "status": "danger",
             "series": [
               {
@@ -35178,9 +35178,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 41.67,
+            "value": 36.84,
             "target": 95,
-            "delta": -53.33,
+            "delta": -58.16,
             "status": "danger",
             "series": [
               {
@@ -35263,10 +35263,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 89.29,
+            "value": 90,
             "target": 90,
-            "delta": -0.71,
-            "status": "warning",
+            "delta": 0,
+            "status": "ok",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -35347,29 +35347,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 5143
+          "vencidos": 7161
         },
         "dia_puro": {
-          "totalVolume": 2616,
+          "totalVolume": 2015,
           "q": {
-            "total": 2616,
-            "paq_ar": 2199,
-            "pas": 417,
-            "expreso": 25
+            "total": 2015,
+            "paq_ar": 1818,
+            "pas": 197,
+            "expreso": 35
           },
           "sla_paqar": {
-            "value": 95.73,
+            "value": 96.37,
             "target": 95,
-            "delta": 0.73,
+            "delta": 1.37,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 89.45,
-                "target": 95,
-                "volume": 2492
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -35432,22 +35425,22 @@ window.NACIONAL_DATA = {
                 "value": 95.73,
                 "target": 95,
                 "volume": 2199
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 96.37,
+                "target": 95,
+                "volume": 1818
               }
             ]
           },
           "fv_paqar": {
-            "value": 92.1,
+            "value": 90.52,
             "target": 90,
-            "delta": 2.1,
+            "delta": 0.52,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 90.63,
-                "target": 90,
-                "volume": 2492
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -35500,36 +35493,36 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 92.19,
+                "value": 92.15,
                 "target": 90,
                 "volume": 2153
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 92.1,
+                "value": 91.94,
                 "target": 90,
                 "volume": 2199
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.52,
+                "target": 90,
+                "volume": 1818
               }
             ]
           },
           "sla_pas": {
-            "value": 98.32,
+            "value": 100,
             "target": 95,
-            "delta": 3.32,
+            "delta": 5,
             "status": "ok",
             "series": [
               {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 98.33,
-                "target": 95,
-                "volume": 179
-              },
-              {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
-                "value": 87.9,
+                "value": 87.89,
                 "target": 95,
                 "volume": 129
               },
@@ -35585,25 +35578,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 91.52,
+                "value": 91.53,
                 "target": 95,
-                "volume": 417
+                "volume": 420
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 100,
+                "target": 95,
+                "volume": 197
               }
             ]
           },
           "fv_pas": {
-            "value": 72.42,
+            "value": 65.99,
             "target": 90,
-            "delta": -17.58,
+            "delta": -24.01,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 83.97,
-                "target": 90,
-                "volume": 179
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -35663,25 +35656,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 74.03,
+                "value": 74.05,
                 "target": 90,
-                "volume": 417
+                "volume": 420
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 43.49,
+                "target": 90,
+                "volume": 197
               }
             ]
           },
           "sla_expreso": {
-            "value": 36,
+            "value": 28.57,
             "target": 95,
-            "delta": -59,
+            "delta": -66.43,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 60.61,
-                "target": 95,
-                "volume": 33
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -35744,22 +35737,22 @@ window.NACIONAL_DATA = {
                 "value": 36,
                 "target": 95,
                 "volume": 25
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 28.57,
+                "target": 95,
+                "volume": 35
               }
             ]
           },
           "fv_expreso": {
-            "value": 100,
+            "value": 87.5,
             "target": 90,
-            "delta": 10,
-            "status": "ok",
+            "delta": -2.5,
+            "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 89.47,
-                "target": 90,
-                "volume": 33
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -35812,7 +35805,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 86.36,
+                "value": 86.96,
                 "target": 90,
                 "volume": 35
               },
@@ -35822,10 +35815,17 @@ window.NACIONAL_DATA = {
                 "value": 100,
                 "target": 90,
                 "volume": 25
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 87.5,
+                "target": 90,
+                "volume": 35
               }
             ]
           },
-          "vencidos": 2616
+          "vencidos": 2015
         }
       }
     },
@@ -35839,17 +35839,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 18591,
+          "totalVolume": 26279,
           "q": {
-            "total": 18591,
-            "paq_ar": 16308,
-            "pas": 2283,
-            "expreso": 305
+            "total": 26279,
+            "paq_ar": 22965,
+            "pas": 3314,
+            "expreso": 532
           },
           "sla_paqar": {
-            "value": 96.38,
+            "value": 96.55,
             "target": 95,
-            "delta": 1.38,
+            "delta": 1.55,
             "status": "ok",
             "series": [
               {
@@ -35932,9 +35932,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 81.94,
+            "value": 81.76,
             "target": 90,
-            "delta": -8.06,
+            "delta": -8.24,
             "status": "danger",
             "series": [
               {
@@ -36017,9 +36017,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 79.76,
+            "value": 81.89,
             "target": 95,
-            "delta": -15.24,
+            "delta": -13.11,
             "status": "danger",
             "series": [
               {
@@ -36102,9 +36102,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 53.66,
+            "value": 53.23,
             "target": 90,
-            "delta": -36.34,
+            "delta": -36.77,
             "status": "danger",
             "series": [
               {
@@ -36187,9 +36187,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 60,
+            "value": 57.33,
             "target": 95,
-            "delta": -35,
+            "delta": -37.67,
             "status": "danger",
             "series": [
               {
@@ -36272,9 +36272,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 81.15,
+            "value": 84.55,
             "target": 90,
-            "delta": -8.85,
+            "delta": -5.45,
             "status": "danger",
             "series": [
               {
@@ -36356,29 +36356,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 18591
+          "vencidos": 26279
         },
         "dia_puro": {
-          "totalVolume": 9719,
+          "totalVolume": 7555,
           "q": {
-            "total": 9719,
-            "paq_ar": 8335,
-            "pas": 1384,
-            "expreso": 155
+            "total": 7555,
+            "paq_ar": 6657,
+            "pas": 898,
+            "expreso": 227
           },
           "sla_paqar": {
-            "value": 96.75,
+            "value": 96.64,
             "target": 95,
-            "delta": 1.75,
+            "delta": 1.64,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 95.33,
-                "target": 95,
-                "volume": 9388
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -36424,43 +36417,43 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 95.92,
+                "value": 95.94,
                 "target": 95,
                 "volume": 6056
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 95.99,
+                "value": 96.01,
                 "target": 95,
                 "volume": 7973
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 96.75,
+                "value": 97,
                 "target": 95,
                 "volume": 8335
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 96.64,
+                "target": 95,
+                "volume": 6657
               }
             ]
           },
           "fv_paqar": {
-            "value": 81.35,
+            "value": 81.71,
             "target": 90,
-            "delta": -8.65,
+            "delta": -8.29,
             "status": "danger",
             "series": [
               {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 80.6,
-                "target": 90,
-                "volume": 9388
-              },
-              {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
-                "value": 82.68,
+                "value": 82.66,
                 "target": 90,
                 "volume": 8592
               },
@@ -36474,67 +36467,67 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "24 Nov",
                 "isoDate": "2026-11-24",
-                "value": 82.68,
+                "value": 82.69,
                 "target": 90,
                 "volume": 8050
               },
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 81.37,
+                "value": 81.35,
                 "target": 90,
                 "volume": 8004
               },
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 82.52,
+                "value": 82.47,
                 "target": 90,
                 "volume": 6378
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 81.87,
+                "value": 81.9,
                 "target": 90,
                 "volume": 5598
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 84.26,
+                "value": 84.27,
                 "target": 90,
                 "volume": 6056
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 82.56,
+                "value": 82.41,
                 "target": 90,
                 "volume": 7973
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 81.35,
+                "value": 81.19,
                 "target": 90,
                 "volume": 8335
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 81.71,
+                "target": 90,
+                "volume": 6657
               }
             ]
           },
           "sla_pas": {
-            "value": 83.6,
+            "value": 85.75,
             "target": 95,
-            "delta": -11.4,
+            "delta": -9.25,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 63.22,
-                "target": 95,
-                "volume": 446
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -36559,9 +36552,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 71.02,
+                "value": 71.01,
                 "target": 95,
-                "volume": 1004
+                "volume": 1006
               },
               {
                 "dateLabel": "26 Nov",
@@ -36587,32 +36580,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 74.31,
+                "value": 73.72,
                 "target": 95,
-                "volume": 899
+                "volume": 900
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 60.94,
+                "value": 65.95,
                 "target": 95,
-                "volume": 1384
+                "volume": 1516
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 49.22,
+                "target": 95,
+                "volume": 898
               }
             ]
           },
           "fv_pas": {
-            "value": 53.83,
+            "value": 50.56,
             "target": 90,
-            "delta": -36.17,
+            "delta": -39.44,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 62.89,
-                "target": 90,
-                "volume": 446
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -36637,9 +36630,9 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 64.17,
+                "value": 64.16,
                 "target": 90,
-                "volume": 1004
+                "volume": 1006
               },
               {
                 "dateLabel": "26 Nov",
@@ -36665,32 +36658,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 63.42,
+                "value": 63.62,
                 "target": 90,
-                "volume": 899
+                "volume": 900
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 63.05,
+                "value": 58.26,
                 "target": 90,
-                "volume": 1384
+                "volume": 1516
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 50.78,
+                "target": 90,
+                "volume": 898
               }
             ]
           },
           "sla_expreso": {
-            "value": 65.16,
+            "value": 53.3,
             "target": 95,
-            "delta": -29.84,
+            "delta": -41.7,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 54.76,
-                "target": 95,
-                "volume": 126
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -36743,7 +36736,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 54.67,
+                "value": 55.33,
                 "target": 95,
                 "volume": 150
               },
@@ -36753,22 +36746,22 @@ window.NACIONAL_DATA = {
                 "value": 65.16,
                 "target": 95,
                 "volume": 155
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 53.3,
+                "target": 95,
+                "volume": 227
               }
             ]
           },
           "fv_expreso": {
-            "value": 78.95,
+            "value": 88.31,
             "target": 90,
-            "delta": -11.05,
-            "status": "danger",
+            "delta": -1.69,
+            "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 85.9,
-                "target": 90,
-                "volume": 126
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -36807,34 +36800,41 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 85.27,
+                "value": 85.38,
                 "target": 90,
                 "volume": 231
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 92.06,
+                "value": 92.42,
                 "target": 90,
                 "volume": 135
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 83.08,
+                "value": 83.56,
                 "target": 90,
                 "volume": 150
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 78.95,
+                "value": 81.43,
                 "target": 90,
                 "volume": 155
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 88.31,
+                "target": 90,
+                "volume": 227
               }
             ]
           },
-          "vencidos": 9719
+          "vencidos": 7555
         }
       }
     },
@@ -36848,17 +36848,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 3335,
+          "totalVolume": 4708,
           "q": {
-            "total": 3335,
-            "paq_ar": 2977,
-            "pas": 358,
-            "expreso": 33
+            "total": 4708,
+            "paq_ar": 4221,
+            "pas": 487,
+            "expreso": 56
           },
           "sla_paqar": {
-            "value": 82.13,
+            "value": 82.09,
             "target": 95,
-            "delta": -12.87,
+            "delta": -12.91,
             "status": "danger",
             "series": [
               {
@@ -36941,9 +36941,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 92.19,
+            "value": 92.36,
             "target": 90,
-            "delta": 2.19,
+            "delta": 2.36,
             "status": "ok",
             "series": [
               {
@@ -37111,9 +37111,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 75.98,
+            "value": 74.13,
             "target": 90,
-            "delta": -14.02,
+            "delta": -15.87,
             "status": "danger",
             "series": [
               {
@@ -37196,9 +37196,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 45.45,
+            "value": 41.07,
             "target": 95,
-            "delta": -49.55,
+            "delta": -53.93,
             "status": "danger",
             "series": [
               {
@@ -37281,9 +37281,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 100,
+            "value": 95.45,
             "target": 90,
-            "delta": 10,
+            "delta": 5.45,
             "status": "ok",
             "series": [
               {
@@ -37365,29 +37365,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 3335
+          "vencidos": 4708
         },
         "dia_puro": {
-          "totalVolume": 1801,
+          "totalVolume": 1367,
           "q": {
-            "total": 1801,
-            "paq_ar": 1507,
-            "pas": 294,
-            "expreso": 22
+            "total": 1367,
+            "paq_ar": 1244,
+            "pas": 123,
+            "expreso": 23
           },
           "sla_paqar": {
-            "value": 74.19,
+            "value": 81.91,
             "target": 95,
-            "delta": -20.81,
+            "delta": -13.09,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 76.59,
-                "target": 95,
-                "volume": 1713
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -37447,25 +37440,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 74.19,
+                "value": 74.25,
                 "target": 95,
                 "volume": 1507
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 81.91,
+                "target": 95,
+                "volume": 1244
               }
             ]
           },
           "fv_paqar": {
-            "value": 91.09,
+            "value": 92.48,
             "target": 90,
-            "delta": 1.09,
+            "delta": 2.48,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 90.85,
-                "target": 90,
-                "volume": 1713
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -37497,37 +37490,44 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 91.7,
+                "value": 91.72,
                 "target": 90,
                 "volume": 1230
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 90.89,
+                "value": 90.93,
                 "target": 90,
                 "volume": 973
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 95.08,
+                "value": 95.11,
                 "target": 90,
                 "volume": 1218
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 93.19,
+                "value": 93.17,
                 "target": 90,
                 "volume": 1470
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 91.09,
+                "value": 91.5,
                 "target": 90,
                 "volume": 1507
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 92.48,
+                "target": 90,
+                "volume": 1244
               }
             ]
           },
@@ -37537,13 +37537,6 @@ window.NACIONAL_DATA = {
             "delta": 5,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 100,
-                "target": 95,
-                "volume": 226
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -37605,23 +37598,23 @@ window.NACIONAL_DATA = {
                 "isoDate": "2026-12-02",
                 "value": 100,
                 "target": 95,
-                "volume": 294
+                "volume": 300
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 100,
+                "target": 95,
+                "volume": 123
               }
             ]
           },
           "fv_pas": {
-            "value": 78.91,
+            "value": 67.48,
             "target": 90,
-            "delta": -11.09,
+            "delta": -22.52,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 74.15,
-                "target": 90,
-                "volume": 226
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -37667,7 +37660,7 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 58.34,
+                "value": 58.33,
                 "target": 90,
                 "volume": 7
               },
@@ -37681,25 +37674,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 88.64,
+                "value": 88.99,
                 "target": 90,
-                "volume": 294
+                "volume": 300
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 53.91,
+                "target": 90,
+                "volume": 123
               }
             ]
           },
           "sla_expreso": {
-            "value": 40.91,
+            "value": 34.78,
             "target": 95,
-            "delta": -54.09,
+            "delta": -60.22,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 38.1,
-                "target": 95,
-                "volume": 21
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -37762,6 +37755,13 @@ window.NACIONAL_DATA = {
                 "value": 40.91,
                 "target": 95,
                 "volume": 22
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 34.78,
+                "target": 95,
+                "volume": 23
               }
             ]
           },
@@ -37771,13 +37771,6 @@ window.NACIONAL_DATA = {
             "delta": 10,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 86.67,
-                "target": 90,
-                "volume": 21
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -37837,13 +37830,20 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 100,
+                "value": 90.91,
                 "target": 90,
                 "volume": 22
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 100,
+                "target": 90,
+                "volume": 23
               }
             ]
           },
-          "vencidos": 1801
+          "vencidos": 1367
         }
       }
     },
@@ -37857,17 +37857,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 3557,
+          "totalVolume": 4859,
           "q": {
-            "total": 3557,
-            "paq_ar": 2834,
-            "pas": 723,
-            "expreso": 47
+            "total": 4859,
+            "paq_ar": 3994,
+            "pas": 865,
+            "expreso": 75
           },
           "sla_paqar": {
-            "value": 95.84,
+            "value": 96.39,
             "target": 95,
-            "delta": 0.84,
+            "delta": 1.39,
             "status": "ok",
             "series": [
               {
@@ -37950,10 +37950,10 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 89.38,
+            "value": 90.19,
             "target": 90,
-            "delta": -0.62,
-            "status": "warning",
+            "delta": 0.19,
+            "status": "ok",
             "series": [
               {
                 "dateLabel": "Ene",
@@ -38035,9 +38035,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 99.58,
+            "value": 99.54,
             "target": 95,
-            "delta": 4.58,
+            "delta": 4.54,
             "status": "ok",
             "series": [
               {
@@ -38120,9 +38120,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 76.49,
+            "value": 76.76,
             "target": 90,
-            "delta": -13.51,
+            "delta": -13.24,
             "status": "danger",
             "series": [
               {
@@ -38205,9 +38205,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 55.32,
+            "value": 56,
             "target": 95,
-            "delta": -39.68,
+            "delta": -39,
             "status": "danger",
             "series": [
               {
@@ -38290,9 +38290,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 100,
+            "value": 97.44,
             "target": 90,
-            "delta": 10,
+            "delta": 7.44,
             "status": "ok",
             "series": [
               {
@@ -38374,29 +38374,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 3557
+          "vencidos": 4859
         },
         "dia_puro": {
-          "totalVolume": 1882,
+          "totalVolume": 1294,
           "q": {
-            "total": 1882,
-            "paq_ar": 1462,
-            "pas": 420,
-            "expreso": 25
+            "total": 1294,
+            "paq_ar": 1160,
+            "pas": 134,
+            "expreso": 28
           },
           "sla_paqar": {
-            "value": 95.83,
+            "value": 96.03,
             "target": 95,
-            "delta": 0.83,
+            "delta": 1.03,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 96.39,
-                "target": 95,
-                "volume": 1577
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -38449,32 +38442,32 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 95.85,
+                "value": 95.92,
                 "target": 95,
                 "volume": 1372
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 95.83,
+                "value": 97.13,
                 "target": 95,
                 "volume": 1462
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 96.03,
+                "target": 95,
+                "volume": 1160
               }
             ]
           },
           "fv_paqar": {
-            "value": 90.04,
+            "value": 91.12,
             "target": 90,
-            "delta": 0.04,
+            "delta": 1.12,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 88.69,
-                "target": 90,
-                "volume": 1577
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -38499,14 +38492,14 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "25 Nov",
                 "isoDate": "2026-11-25",
-                "value": 90.44,
+                "value": 90.45,
                 "target": 90,
                 "volume": 1389
               },
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 91.67,
+                "value": 91.68,
                 "target": 90,
                 "volume": 1138
               },
@@ -38520,39 +38513,39 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 86.6,
+                "value": 86.81,
                 "target": 90,
                 "volume": 1146
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 88.65,
+                "value": 89.07,
                 "target": 90,
                 "volume": 1372
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 90.04,
+                "value": 90.5,
                 "target": 90,
                 "volume": 1462
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 91.12,
+                "target": 90,
+                "volume": 1160
               }
             ]
           },
           "sla_pas": {
-            "value": 99.52,
+            "value": 99.25,
             "target": 95,
-            "delta": 4.52,
+            "delta": 4.25,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 95.83,
-                "target": 95,
-                "volume": 136
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -38598,39 +38591,39 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 95.7,
+                "value": 95.86,
                 "target": 95,
-                "volume": 160
+                "volume": 163
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
                 "value": 96.97,
                 "target": 95,
-                "volume": 303
+                "volume": 305
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
                 "value": 97.16,
                 "target": 95,
-                "volume": 420
+                "volume": 426
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 96.3,
+                "target": 95,
+                "volume": 134
               }
             ]
           },
           "fv_pas": {
-            "value": 66.9,
+            "value": 77.61,
             "target": 90,
-            "delta": -23.1,
+            "delta": -12.39,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 84.2,
-                "target": 90,
-                "volume": 136
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -38676,39 +38669,39 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 79.1,
+                "value": 79.53,
                 "target": 90,
-                "volume": 160
+                "volume": 163
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
                 "value": 64.1,
                 "target": 90,
-                "volume": 303
+                "volume": 305
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 61.06,
+                "value": 61.09,
                 "target": 90,
-                "volume": 420
+                "volume": 426
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 90.37,
+                "target": 90,
+                "volume": 134
               }
             ]
           },
           "sla_expreso": {
-            "value": 56,
+            "value": 57.14,
             "target": 95,
-            "delta": -39,
+            "delta": -37.86,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 70,
-                "target": 95,
-                "volume": 20
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -38771,22 +38764,22 @@ window.NACIONAL_DATA = {
                 "value": 56,
                 "target": 95,
                 "volume": 25
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 57.14,
+                "target": 95,
+                "volume": 28
               }
             ]
           },
           "fv_expreso": {
-            "value": 100,
+            "value": 92.31,
             "target": 90,
-            "delta": 10,
+            "delta": 2.31,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 86.67,
-                "target": 90,
-                "volume": 20
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -38849,10 +38842,17 @@ window.NACIONAL_DATA = {
                 "value": 100,
                 "target": 90,
                 "volume": 25
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 92.31,
+                "target": 90,
+                "volume": 28
               }
             ]
           },
-          "vencidos": 1882
+          "vencidos": 1294
         }
       }
     },
@@ -38866,17 +38866,17 @@ window.NACIONAL_DATA = {
       "tipoNodo": "CDD",
       "kpis": {
         "mes_anterior": {
-          "totalVolume": 2227,
+          "totalVolume": 3250,
           "q": {
-            "total": 2227,
-            "paq_ar": 1996,
-            "pas": 231,
-            "expreso": 36
+            "total": 3250,
+            "paq_ar": 2913,
+            "pas": 337,
+            "expreso": 48
           },
           "sla_paqar": {
-            "value": 57.26,
+            "value": 57.29,
             "target": 95,
-            "delta": -37.74,
+            "delta": -37.71,
             "status": "danger",
             "series": [
               {
@@ -38959,9 +38959,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_paqar": {
-            "value": 87.97,
+            "value": 88.61,
             "target": 90,
-            "delta": -2.03,
+            "delta": -1.39,
             "status": "warning",
             "series": [
               {
@@ -39044,9 +39044,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_pas": {
-            "value": 92.21,
+            "value": 93.77,
             "target": 95,
-            "delta": -2.79,
+            "delta": -1.23,
             "status": "warning",
             "series": [
               {
@@ -39129,9 +39129,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_pas": {
-            "value": 61.04,
+            "value": 56.68,
             "target": 90,
-            "delta": -28.96,
+            "delta": -33.32,
             "status": "danger",
             "series": [
               {
@@ -39214,9 +39214,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "sla_expreso": {
-            "value": 11.11,
+            "value": 8.33,
             "target": 95,
-            "delta": -83.89,
+            "delta": -86.67,
             "status": "danger",
             "series": [
               {
@@ -39299,9 +39299,9 @@ window.NACIONAL_DATA = {
             ]
           },
           "fv_expreso": {
-            "value": 100,
+            "value": 90,
             "target": 90,
-            "delta": 10,
+            "delta": 0,
             "status": "ok",
             "series": [
               {
@@ -39383,29 +39383,22 @@ window.NACIONAL_DATA = {
               }
             ]
           },
-          "vencidos": 2227
+          "vencidos": 3250
         },
         "dia_puro": {
-          "totalVolume": 1095,
+          "totalVolume": 1023,
           "q": {
-            "total": 1095,
-            "paq_ar": 949,
-            "pas": 146,
-            "expreso": 17
+            "total": 1023,
+            "paq_ar": 917,
+            "pas": 106,
+            "expreso": 12
           },
           "sla_paqar": {
-            "value": 62.38,
+            "value": 57.03,
             "target": 95,
-            "delta": -32.62,
+            "delta": -37.97,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 78.3,
-                "target": 95,
-                "volume": 931
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -39465,25 +39458,25 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 62.38,
+                "value": 62.7,
                 "target": 95,
                 "volume": 949
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 57.03,
+                "target": 95,
+                "volume": 917
               }
             ]
           },
           "fv_paqar": {
-            "value": 89.08,
+            "value": 88.26,
             "target": 90,
-            "delta": -0.92,
+            "delta": -1.74,
             "status": "warning",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 86.73,
-                "target": 90,
-                "volume": 931
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -39515,53 +39508,53 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "26 Nov",
                 "isoDate": "2026-11-26",
-                "value": 87.95,
+                "value": 87.62,
                 "target": 90,
                 "volume": 986
               },
               {
                 "dateLabel": "27 Nov",
                 "isoDate": "2026-11-27",
-                "value": 88.37,
+                "value": 88.24,
                 "target": 90,
                 "volume": 732
               },
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 89.22,
+                "value": 88.46,
                 "target": 90,
                 "volume": 821
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 87.24,
+                "value": 87.23,
                 "target": 90,
                 "volume": 1047
               },
               {
                 "dateLabel": "2 Dic",
                 "isoDate": "2026-12-02",
-                "value": 89.08,
+                "value": 90.49,
                 "target": 90,
                 "volume": 949
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 88.26,
+                "target": 90,
+                "volume": 917
               }
             ]
           },
           "sla_pas": {
-            "value": 96.58,
+            "value": 97.17,
             "target": 95,
-            "delta": 1.58,
+            "delta": 2.17,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 66.67,
-                "target": 95,
-                "volume": 8
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -39624,22 +39617,22 @@ window.NACIONAL_DATA = {
                 "value": 71.43,
                 "target": 95,
                 "volume": 146
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 93.57,
+                "target": 95,
+                "volume": 106
               }
             ]
           },
           "fv_pas": {
-            "value": 57.53,
+            "value": 47.17,
             "target": 90,
-            "delta": -32.47,
+            "delta": -42.83,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 66.66,
-                "target": 90,
-                "volume": 8
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -39702,22 +39695,22 @@ window.NACIONAL_DATA = {
                 "value": 60,
                 "target": 90,
                 "volume": 146
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 46.18,
+                "target": 90,
+                "volume": 106
               }
             ]
           },
           "sla_expreso": {
-            "value": 5.88,
+            "value": 0,
             "target": 95,
-            "delta": -89.12,
+            "delta": -95,
             "status": "danger",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 18.18,
-                "target": 95,
-                "volume": 11
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -39780,6 +39773,13 @@ window.NACIONAL_DATA = {
                 "value": 5.88,
                 "target": 95,
                 "volume": 17
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 0,
+                "target": 95,
+                "volume": 12
               }
             ]
           },
@@ -39789,13 +39789,6 @@ window.NACIONAL_DATA = {
             "delta": 10,
             "status": "ok",
             "series": [
-              {
-                "dateLabel": "18 Nov",
-                "isoDate": "2026-11-18",
-                "value": 100,
-                "target": 90,
-                "volume": 11
-              },
               {
                 "dateLabel": "19 Nov",
                 "isoDate": "2026-11-19",
@@ -39841,14 +39834,14 @@ window.NACIONAL_DATA = {
               {
                 "dateLabel": "30 Nov",
                 "isoDate": "2026-11-30",
-                "value": 100,
+                "value": 83.33,
                 "target": 90,
                 "volume": 20
               },
               {
                 "dateLabel": "1 Dic",
                 "isoDate": "2026-12-01",
-                "value": 100,
+                "value": 85.71,
                 "target": 90,
                 "volume": 19
               },
@@ -39858,10 +39851,17 @@ window.NACIONAL_DATA = {
                 "value": 100,
                 "target": 90,
                 "volume": 17
+              },
+              {
+                "dateLabel": "3 Dic",
+                "isoDate": "2026-12-03",
+                "value": 0,
+                "target": 90,
+                "volume": 12
               }
             ]
           },
-          "vencidos": 1095
+          "vencidos": 1023
         }
       }
     }
