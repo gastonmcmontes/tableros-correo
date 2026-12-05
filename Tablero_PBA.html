@@ -7389,15 +7389,6 @@ window.PBA_DATA = {
       transition: transform 0.15s ease;
     }
 
-    @keyframes spin {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-
-    .spin-anim {
-      animation: spin 0.8s linear infinite;
-    }
-
     /* Modal de Compartir a WhatsApp y Nodos */
     .share-modal-overlay {
       position: fixed;
@@ -7772,10 +7763,6 @@ window.PBA_DATA = {
     </div>
 
     <div class="header-actions">
-      <!-- Botón de Sincronización Automática Remota -->
-      <button class="icon-btn" id="btnSyncData" title="Sincronizar Datos Remotos">
-        <i data-lucide="refresh-cw" id="syncIcon"></i>
-      </button>
       <!-- Botón Verde de Compartir a WhatsApp y Nodos -->
       <button class="icon-btn btn-share" id="btnShareWhatsApp" title="Compartir reporte a Nodos por WhatsApp">
         <i data-lucide="share-2"></i>
@@ -10293,8 +10280,6 @@ window.PBA_DATA = {
       if (targetUrl.includes('sharepoint.com') || !targetUrl.includes('.json')) {
         targetUrl = DEFAULT_MAESTRO_URL;
       }
-      const syncIcon = document.getElementById('syncIcon');
-      if (syncIcon) syncIcon.classList.add('spin-anim');
 
       // 1. Registrar y mostrar de inmediato en pantalla la hora exacta del pedido de sincronización
       const requestMoment = getCurrentFormattedMoment();
@@ -10361,8 +10346,6 @@ window.PBA_DATA = {
         if (!isSilent) {
           showToast(`⚠️ Sin acceso a la nube (mostrando copia local). Abrir en Chrome con internet.`);
         }
-      } finally {
-        if (syncIcon) syncIcon.classList.remove('spin-anim');
       }
     }
 
@@ -10411,11 +10394,6 @@ window.PBA_DATA = {
     }
 
     // Sync Event Listeners:
-    // Al tocar el botón 🔄 superior, ejecuta DIRECTAMENTE la sincronización con el Maestro oficial
-    document.getElementById('btnSyncData').addEventListener('click', () => {
-      const activeUrl = localStorage.getItem('PBA_SYNC_URL') || DEFAULT_MAESTRO_URL;
-      syncFromUrl(activeUrl, false);
-    });
     document.getElementById('btnSyncModalClose').addEventListener('click', closeSyncModal);
     document.getElementById('syncModalOverlay').addEventListener('click', (e) => {
       if (e.target.id === 'syncModalOverlay') closeSyncModal();

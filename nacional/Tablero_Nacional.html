@@ -42278,15 +42278,6 @@ window.NACIONAL_DATA = {
       transition: transform 0.15s ease;
     }
 
-    @keyframes spin {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-
-    .spin-anim {
-      animation: spin 0.8s linear infinite;
-    }
-
     /* Modal de Compartir a WhatsApp y Nodos */
     .share-modal-overlay {
       position: fixed;
@@ -42661,10 +42652,6 @@ window.NACIONAL_DATA = {
     </div>
 
     <div class="header-actions">
-      <!-- Botón de Sincronización Automática Remota -->
-      <button class="icon-btn" id="btnSyncData" title="Sincronizar Datos Remotos">
-        <i data-lucide="refresh-cw" id="syncIcon"></i>
-      </button>
       <!-- Botón Verde de Compartir a WhatsApp y Nodos -->
       <button class="icon-btn btn-share" id="btnShareWhatsApp" title="Compartir reporte a Nodos por WhatsApp">
         <i data-lucide="share-2"></i>
@@ -44758,8 +44745,6 @@ window.NACIONAL_DATA = {
       if (targetUrl.includes('sharepoint.com') || !targetUrl.includes('.json')) {
         targetUrl = DEFAULT_MAESTRO_URL;
       }
-      const syncIcon = document.getElementById('syncIcon');
-      if (syncIcon) syncIcon.classList.add('spin-anim');
 
       // Registrar y mostrar de inmediato en pantalla la hora exacta del pedido de sincronización
       const requestMoment = getCurrentFormattedMoment();
@@ -44825,8 +44810,6 @@ window.NACIONAL_DATA = {
         if (!isSilent) {
           showToast(`⚠️ Sin acceso a la nube (mostrando copia local). Abrir en Chrome con internet.`);
         }
-      } finally {
-        if (syncIcon) syncIcon.classList.remove('spin-anim');
       }
     }
 
@@ -44939,19 +44922,6 @@ window.NACIONAL_DATA = {
         lucide.createIcons();
         updateRegionalChart();
         updateNodeChart();
-      });
-    }
-
-    // Header Sync Button 🔄
-    const btnSync = document.getElementById('btnSyncData');
-    if (btnSync) {
-      btnSync.addEventListener('click', () => {
-        let activeUrl = localStorage.getItem('NACIONAL_SYNC_URL') || DEFAULT_MAESTRO_URL;
-        if (activeUrl.includes('sharepoint.com')) {
-          activeUrl = DEFAULT_MAESTRO_URL;
-          localStorage.setItem('NACIONAL_SYNC_URL', DEFAULT_MAESTRO_URL);
-        }
-        syncFromUrl(activeUrl, false);
       });
     }
 
