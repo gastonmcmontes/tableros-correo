@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
@@ -31,7 +31,7 @@ window.PBA_DATA = {
   "region": "Región PBA",
   "regionFull": "Provincia de Buenos Aires / La Pampa",
   "maestroLastUpload": "04/12/2026 10:36 hs",
-  "lastSyncMoment": "04/12/2026 22:53 hs",
+  "lastSyncMoment": "04/12/2026 23:31 hs",
   "lastUpdate": "04/12/2026 10:36 hs",
   "pureDayLabel": "Día Hábil Anterior (03/12/2026)",
   "monthLabel": "Mes en Curso Acumulado (Diciembre 2026)",
@@ -69,10 +69,10 @@ window.PBA_DATA = {
         "encaminamiento": 97.38
       },
       "sla_clasico": {
-        "value": 98.46,
+        "value": 97.6,
         "target": 95,
-        "status": "ok",
-        "delta": 3.46
+        "delta": 2.6,
+        "status": "ok"
       },
       "sla_expreso": {
         "value": 75.81,
@@ -141,10 +141,10 @@ window.PBA_DATA = {
         "encaminamiento": 97.26
       },
       "sla_clasico": {
-        "value": 98.5,
+        "value": 97.53,
         "target": 95,
-        "status": "ok",
-        "delta": 3.5
+        "delta": 2.53,
+        "status": "ok"
       },
       "sla_expreso": {
         "value": 76.35,
@@ -5984,6 +5984,169 @@ window.PBA_DATA = {
         ]
       ]
     }
+  },
+  "extraKpis": {
+    "lt_clasico": {
+      "latest": 3.21,
+      "prev": 2.86,
+      "delta": 0.35,
+      "series": [
+        [
+          "Ago",
+          2.65
+        ],
+        [
+          "Sep",
+          2.91
+        ],
+        [
+          "Oct",
+          2.89
+        ],
+        [
+          "Nov",
+          2.86
+        ],
+        [
+          "Dic",
+          3.21
+        ]
+      ]
+    },
+    "lt_expreso": {
+      "latest": 2.09,
+      "prev": 2.21,
+      "delta": -0.12,
+      "series": [
+        [
+          "Ago",
+          2.3
+        ],
+        [
+          "Sep",
+          2.32
+        ],
+        [
+          "Oct",
+          2.26
+        ],
+        [
+          "Nov",
+          2.21
+        ],
+        [
+          "Dic",
+          2.09
+        ]
+      ]
+    },
+    "volumen_impuesto": {
+      "mes_total": 353299,
+      "mes_prev": 2419975,
+      "mes_delta_pct": -85.4,
+      "mes_clasico": 326458,
+      "mes_expreso": 17056,
+      "mes_nd": 9785,
+      "mes_series": [
+        [
+          "Ene",
+          2237403
+        ],
+        [
+          "Feb",
+          1999883
+        ],
+        [
+          "Mar",
+          2247458
+        ],
+        [
+          "Abr",
+          2134009
+        ],
+        [
+          "May",
+          2264757
+        ],
+        [
+          "Jun",
+          2311421
+        ],
+        [
+          "Jul",
+          2279349
+        ],
+        [
+          "Ago",
+          2223242
+        ],
+        [
+          "Sep",
+          2227372
+        ],
+        [
+          "Oct",
+          2351472
+        ],
+        [
+          "Nov",
+          2419975
+        ],
+        [
+          "Dic",
+          353299
+        ]
+      ],
+      "dia_op_nro": 3,
+      "dia_total": 106615,
+      "dia_prev": 118022,
+      "dia_delta_pct": -9.7,
+      "dia_clasico": 100209,
+      "dia_expreso": 4799,
+      "dia_nd": 1607,
+      "dia_series": [
+        [
+          "Día 13",
+          93420
+        ],
+        [
+          "Día 14",
+          97382
+        ],
+        [
+          "Día 15",
+          180910
+        ],
+        [
+          "Día 16",
+          119959
+        ],
+        [
+          "Día 17",
+          102573
+        ],
+        [
+          "Día 18",
+          106137
+        ],
+        [
+          "Día 19",
+          172794
+        ],
+        [
+          "Día 1",
+          128662
+        ],
+        [
+          "Día 2",
+          118022
+        ],
+        [
+          "Día 3",
+          106615
+        ]
+      ]
+    }
   }
 };
   </script>
@@ -7512,6 +7675,86 @@ window.PBA_DATA = {
       transform: translateX(-50%) translateY(0);
       opacity: 1;
     }
+  
+    [data-theme="light"] {
+      --bg-primary: #ffffff !important;
+      --bg-surface: #f8fafc !important;
+      --bg-card: #ffffff !important;
+      --bg-card-hover: #f1f5f9 !important;
+      --border-subtle: #e2e8f0 !important;
+      --text-main: #0f172a !important;
+      --text-muted: #475569 !important;
+      --text-faint: #64748b !important;
+      --brand-blue-light: #0284c7 !important;
+      --status-ok: #059669 !important;
+      --status-warn: #d97706 !important;
+      --status-danger: #dc2626 !important;
+    }
+    [data-theme="light"] .kpi-card,
+    [data-theme="light"] .chart-card,
+    [data-theme="light"] .period-banner,
+    [data-theme="light"] .sync-status-strip,
+    [data-theme="light"] .active-node-banner,
+    [data-theme="light"] .ranking-list-card,
+    [data-theme="light"] .desvio-card {
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+    .node-tab-btn {
+      color: var(--text-main) !important;
+    }
+    .node-tab-btn.active {
+      color: #ffffff !important;
+    }
+    [data-theme="light"] .node-tab-btn {
+      background: #f8fafc;
+      border-color: #cbd5e1;
+      color: #0f172a !important;
+    }
+    [data-theme="light"] .node-tab-btn.active {
+      background: #eff6ff !important;
+      border-color: #2563eb !important;
+      color: #1d4ed8 !important;
+      box-shadow: 0 3px 10px rgba(37, 99, 235, 0.14) !important;
+    }
+    [data-theme="light"] .node-tab-btn.active .node-tab-code {
+      color: #1d4ed8 !important;
+    }
+    [data-theme="light"] .period-toggle-bar {
+      background: #f1f5f9;
+      border-color: #cbd5e1;
+    }
+    [data-theme="light"] .period-btn {
+      color: #334155;
+    }
+    [data-theme="light"] .period-btn.active {
+      color: #ffffff !important;
+    }
+    [data-theme="light"] .chart-select {
+      background: #f8fafc;
+      color: #0f172a;
+      border-color: #cbd5e1;
+    }
+    [data-theme="light"] .icon-btn {
+      background: #f1f5f9;
+      color: #0f172a;
+      border-color: #cbd5e1;
+    }
+    [data-theme="light"] .icon-btn.btn-share {
+      background: #16a34a;
+      color: #ffffff;
+    }
+    .kpi-card {
+      transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.15s ease, background-color 0.18s ease;
+    }
+    .kpi-card.is-selected {
+      border: 2px solid #38bdf8 !important;
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.22), 0 6px 18px rgba(56, 189, 248, 0.18) !important;
+    }
+    [data-theme="light"] .kpi-card.is-selected {
+      border: 2px solid #2563eb !important;
+      background-color: #f8fbff !important;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.16), 0 6px 16px rgba(37, 99, 235, 0.14) !important;
+    }
   </style>
 </head>
 <body>
@@ -7617,7 +7860,7 @@ window.PBA_DATA = {
           <i data-lucide="bar-chart-2" style="width: 14px; height: 14px;"></i>
           <span>KPIs Regionales PBA</span>
         </div>
-        <span class="badge-count">6 Indicadores</span>
+        <span class="badge-count">9 Indicadores</span>
       </div>
 
       <!-- 6 Regional KPI Cards -->
@@ -7637,6 +7880,9 @@ window.PBA_DATA = {
             <option value="fvPas">FV PAS</option>
             <option value="slaExpreso">SLA Expreso</option>
             <option value="fvExpreso">FV Expreso</option>
+            <option value="ltClasico">Lead Time Clásico (días)</option>
+            <option value="ltExpreso">Lead Time Expreso (días)</option>
+            <option value="volImpuesto">Volumen Impuesto (piezas)</option>
           </select>
         </div>
         <div class="chart-box">
@@ -7695,6 +7941,9 @@ window.PBA_DATA = {
             <option value="fv_pas">FV PAS</option>
             <option value="sla_expreso">SLA Expreso</option>
             <option value="fv_expreso">FV Expreso</option>
+            <option value="lt_clasico">Lead Time Clásico (Ref. Región)</option>
+            <option value="lt_expreso">Lead Time Expreso (Ref. Región)</option>
+            <option value="vol_impuesto">Volumen Impuesto (Ref. País)</option>
           </select>
         </div>
         <div class="chart-box">
@@ -8028,7 +8277,7 @@ window.PBA_DATA = {
       regionalChartKpi: 'slaPaq',
       nodeChartKpi: 'sla_paqar',
       rankingKpi: 'sla_paqar',
-      theme: 'dark',
+      theme: 'light',
       
       // WhatsApp Share Modal Options
       sharePeriod: 'mes_anterior',
@@ -8134,7 +8383,7 @@ window.PBA_DATA = {
         const pctFill = Math.min(100, Math.max(10, (val / 105) * 100));
 
         html += `
-          <div class="kpi-card" onclick="selectRegionalKpi('${k}')">
+          <div class="kpi-card" data-kpi-card="${k}" onclick="selectRegionalKpi('${k}')">
             <div class="kpi-top">
               <span class="kpi-tag">${meta.name}</span>
               <span class="kpi-target-tag">Obj: ${target}%</span>
@@ -8156,6 +8405,76 @@ window.PBA_DATA = {
         `;
       });
 
+
+      // 3 Nuevos KPIs: Lead Time Clásico, Lead Time Expreso y Volumen Impuesto
+      const ext = window.PBA_DATA && window.PBA_DATA.extraKpis;
+      if (ext) {
+        const ltDefs = [
+          { key: 'lt_clasico', name: 'LT Clásico', sub: 'Paquetería · Destino PBA', data: ext.lt_clasico },
+          { key: 'lt_expreso', name: 'LT Expreso', sub: 'Paquetería · Destino PBA', data: ext.lt_expreso }
+        ];
+        ltDefs.forEach(lt => {
+          if (!lt.data || lt.data.latest === null || lt.data.latest === undefined) return;
+          const val = Number(lt.data.latest);
+          const dlt = Number(lt.data.delta || 0);
+          const stClass = dlt <= 0 ? 'status-ok' : (dlt <= 0.15 ? 'status-warning' : 'status-danger');
+          const sign = dlt > 0 ? '+' : '';
+          const barPct = Math.min(100, Math.max(18, (val / 5.0) * 100));
+          html += `
+            <div class="kpi-card" data-kpi-card="${lt.key}" onclick="selectRegionalKpi('${lt.key}')">
+              <div class="kpi-top">
+                <span class="kpi-tag">${lt.name}</span>
+                <span class="kpi-target-tag">TPE · Acum.</span>
+              </div>
+              <div class="kpi-value-row">
+                <span class="kpi-val ${stClass}">${val.toFixed(2)} d</span>
+                <span class="delta-chip ${stClass}">${sign}${dlt.toFixed(2)} d</span>
+              </div>
+              <div class="gauge-bar-wrapper">
+                <div class="gauge-fill ${stClass}" style="width: ${barPct}%"></div>
+              </div>
+              <div class="kpi-footer">
+                <span>${lt.sub}</span>
+                <span>${dlt <= 0 ? '✓ Mejoró' : '▲ Subió'} vs ant.</span>
+              </div>
+            </div>
+          `;
+        });
+
+        const vi = ext.volumen_impuesto;
+        if (vi) {
+          const isDia = state.period === 'dia_puro';
+          const vTotal = isDia ? vi.dia_total : vi.mes_total;
+          const vDelta = isDia ? vi.dia_delta_pct : vi.mes_delta_pct;
+          const vCla = isDia ? vi.dia_clasico : vi.mes_clasico;
+          const vExp = isDia ? vi.dia_expreso : vi.mes_expreso;
+          const vNd = isDia ? vi.dia_nd : vi.mes_nd;
+          const vSign = vDelta > 0 ? '+' : '';
+          const vSt = vDelta >= 0 ? 'status-ok' : 'status-warning';
+          const vSubTag = isDia ? ('Día Op. ' + vi.dia_op_nro + ' · Total País') : 'Acum. Mes · Total País';
+          html += `
+            <div class="kpi-card" data-kpi-card="vol_impuesto" style="grid-column: 1 / -1;" onclick="selectRegionalKpi('vol_impuesto')">
+              <div class="kpi-top">
+                <span class="kpi-tag">Volumen Impuesto (Ingresos)</span>
+                <span class="kpi-target-tag">${vSubTag}</span>
+              </div>
+              <div class="kpi-value-row">
+                <span class="kpi-val" style="color: var(--brand-blue-light);">${fmtVol(vTotal)}</span>
+                <span class="delta-chip ${vSt}">${vSign}${vDelta}% vs ant.</span>
+              </div>
+              <div class="gauge-bar-wrapper">
+                <div class="gauge-fill" style="width: 100%; background: linear-gradient(90deg, #0284c7, #38bdf8);"></div>
+              </div>
+              <div class="kpi-footer" style="flex-wrap: wrap; gap: 6px;">
+                <span>Clásico: <strong>${fmtVol(vCla)}</strong></span>
+                <span>Expreso: <strong>${fmtVol(vExp)}</strong></span>
+                <span>ND Ctes: <strong>${fmtVol(vNd)}</strong></span>
+              </div>
+            </div>
+          `;
+        }
+      }
+
       grid.innerHTML = html;
       updateRegionalChart();
     }
@@ -8167,7 +8486,10 @@ window.PBA_DATA = {
         sla_pas: 'slaPas',
         fv_pas: 'fvPas',
         sla_expreso: 'slaExpreso',
-        fv_expreso: 'fvExpreso'
+        fv_expreso: 'fvExpreso',
+        lt_clasico: 'ltClasico',
+        lt_expreso: 'ltExpreso',
+        vol_impuesto: 'volImpuesto'
       };
       if (map[kpiKey]) {
         state.regionalChartKpi = map[kpiKey];
@@ -8265,7 +8587,7 @@ window.PBA_DATA = {
         const itemQ = (kObj.volume !== undefined && kObj.volume > 0) ? fmtVol(kObj.volume) : (q[item.qKey] ? fmtVol(q[item.qKey]) : '--');
 
         kpisHtml += `
-          <div class="kpi-card" onclick="selectNodeKpiChart('${item.k}')">
+          <div class="kpi-card" data-kpi-card="${item.k}" onclick="selectNodeKpiChart('${item.k}')">
             <div class="kpi-top">
               <span class="kpi-tag">${item.label}</span>
               <span class="kpi-target-tag">Obj: ${target}%</span>
@@ -8286,6 +8608,78 @@ window.PBA_DATA = {
           </div>
         `;
       });
+
+      // 3 Nuevos KPIs en Zócalo Nodos (Referencia Región / Total País del Maestro)
+      {
+        const extNode = window.PBA_DATA && window.PBA_DATA.extraKpis; const regRefName = 'PBA / La Pampa';
+        if (extNode) {
+          const ltNodeDefs = [
+            { key: 'lt_clasico', name: 'LT Clásico', data: extNode.lt_clasico },
+            { key: 'lt_expreso', name: 'LT Expreso', data: extNode.lt_expreso }
+          ];
+          ltNodeDefs.forEach(lt => {
+            if (!lt.data || lt.data.latest === null || lt.data.latest === undefined) return;
+            const val = Number(lt.data.latest);
+            const dlt = Number(lt.data.delta || 0);
+            const stClass = dlt <= 0 ? 'status-ok' : (dlt <= 0.15 ? 'status-warning' : 'status-danger');
+            const sign = dlt > 0 ? '+' : '';
+            const barPct = Math.min(100, Math.max(18, (val / 5.0) * 100));
+            kpisHtml += `
+              <div class="kpi-card" data-kpi-card="${lt.key}" onclick="selectNodeKpiChart('${lt.key}')">
+                <div class="kpi-top">
+                  <span class="kpi-tag">${lt.name}</span>
+                  <span class="kpi-target-tag">Ref. Región</span>
+                </div>
+                <div class="kpi-value-row">
+                  <span class="kpi-val ${stClass}">${val.toFixed(2)} d</span>
+                  <span class="delta-chip ${stClass}">${sign}${dlt.toFixed(2)} d</span>
+                </div>
+                <div class="gauge-bar-wrapper">
+                  <div class="gauge-fill ${stClass}" style="width: ${barPct}%;"></div>
+                </div>
+                <div class="kpi-footer">
+                  <span>${regRefName}</span>
+                  <span>${dlt <= 0 ? '✓ Mejoró' : '▲ Subió'}</span>
+                </div>
+              </div>
+            `;
+          });
+
+          const viN = extNode.volumen_impuesto;
+          if (viN) {
+            const isDiaN = state.period === 'dia_puro';
+            const vTotal = isDiaN ? viN.dia_total : viN.mes_total;
+            const vDelta = isDiaN ? viN.dia_delta_pct : viN.mes_delta_pct;
+            const vCla = isDiaN ? viN.dia_clasico : viN.mes_clasico;
+            const vExp = isDiaN ? viN.dia_expreso : viN.mes_expreso;
+            const vNd = isDiaN ? viN.dia_nd : viN.mes_nd;
+            const vSign = vDelta > 0 ? '+' : '';
+            const vSt = vDelta >= 0 ? 'status-ok' : 'status-warning';
+            const vSubTag = isDiaN ? ('Día Op. ' + viN.dia_op_nro + ' · Ref. Total País') : 'Acum. Mes · Ref. Total País';
+            kpisHtml += `
+              <div class="kpi-card" data-kpi-card="vol_impuesto" style="grid-column: 1 / -1;" onclick="selectNodeKpiChart('vol_impuesto')">
+                <div class="kpi-top">
+                  <span class="kpi-tag">Volumen Impuesto (Ingresos)</span>
+                  <span class="kpi-target-tag">${vSubTag}</span>
+                </div>
+                <div class="kpi-value-row">
+                  <span class="kpi-val" style="color: var(--brand-blue-light);">${fmtVol(vTotal)}</span>
+                  <span class="delta-chip ${vSt}">${vSign}${vDelta}% vs ant.</span>
+                </div>
+                <div class="gauge-bar-wrapper">
+                  <div class="gauge-fill" style="width: 100%; background: linear-gradient(90deg, #0284c7, #38bdf8);"></div>
+                </div>
+                <div class="kpi-footer" style="flex-wrap: wrap; gap: 6px;">
+                  <span>Clásico: <strong>${fmtVol(vCla)}</strong></span>
+                  <span>Expreso: <strong>${fmtVol(vExp)}</strong></span>
+                  <span>ND Ctes: <strong>${fmtVol(vNd)}</strong></span>
+                </div>
+              </div>
+            `;
+          }
+        }
+      }
+  
       kpiGrid.innerHTML = kpisHtml;
 
       // Summary table with separated Q
@@ -8760,6 +9154,171 @@ window.PBA_DATA = {
     }
 
     function updateRegionalChart() {
+
+      // Remarcar borde de la tarjeta KPI activa en Regional/País
+      {
+        const regCardMap = {
+          slaPaq: 'sla_paqar', fvPaq: 'fv_paqar', slaPas: 'sla_pas', fvPas: 'fv_pas',
+          slaExpreso: 'sla_expreso', fvExpreso: 'fv_expreso',
+          ltClasico: 'lt_clasico', ltExpreso: 'lt_expreso', volImpuesto: 'vol_impuesto'
+        };
+        const activeRegCard = regCardMap[state.regionalChartKpi] || state.regionalChartKpi;
+        const rGridEl = document.getElementById('regionKpiGrid');
+        if (rGridEl) {
+          rGridEl.querySelectorAll('.kpi-card').forEach(c => {
+            c.classList.toggle('is-selected', c.getAttribute('data-kpi-card') === activeRegCard);
+          });
+        }
+      }
+
+      if (state.regionalChartKpi === 'ltClasico' || state.regionalChartKpi === 'ltExpreso' || state.regionalChartKpi === 'volImpuesto') {
+        const ext = window.PBA_DATA && window.PBA_DATA.extraKpis;
+        if (!ext) return;
+        const isDark = state.theme === 'dark';
+        const textColor = isDark ? '#94a3b8' : '#475569';
+        const gridColor = isDark ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.06)';
+        const ctx = document.getElementById('regionalTrendChart').getContext('2d');
+        if (regionalChart) regionalChart.destroy();
+
+        if (state.regionalChartKpi === 'ltClasico' || state.regionalChartKpi === 'ltExpreso') {
+          const isExp = state.regionalChartKpi === 'ltExpreso';
+          const ltObj = isExp ? ext.lt_expreso : ext.lt_clasico;
+          const rawSer = (ltObj && ltObj.series) || [];
+          const labels = rawSer.map(p => p[0]);
+          const vals = rawSer.map(p => p[1]);
+          const minV = vals.length ? Math.min(...vals) : 1;
+          const maxV = vals.length ? Math.max(...vals) : 4;
+          const yMin = Math.max(0, Math.floor((minV - 0.5) * 2) / 2);
+          const yMax = Math.ceil((maxV + 1.0) * 2) / 2;
+          const color = isExp ? '#a855f7' : '#10b981';
+          const bg = isExp ? 'rgba(168, 85, 247, 0.14)' : 'rgba(16, 185, 129, 0.14)';
+
+          const ltLabelsPlugin = {
+            id: 'ltValueLabels',
+            afterDatasetsDraw(chart) {
+              const { ctx: c } = chart;
+              const meta = chart.getDatasetMeta(0);
+              if (!meta || !meta.data) return;
+              c.save();
+              c.font = '700 10px "JetBrains Mono", sans-serif';
+              c.fillStyle = isDark ? '#f8fafc' : '#0f172a';
+              c.textAlign = 'center';
+              c.textBaseline = 'bottom';
+              meta.data.forEach((pt, i) => {
+                const v = vals[i];
+                if (v === null || v === undefined || isNaN(v)) return;
+                c.fillText(Number(v).toFixed(2) + 'd', pt.x, pt.y - 8);
+              });
+              c.restore();
+            }
+          };
+
+          regionalChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+              labels,
+              datasets: [{
+                label: isExp ? 'Lead Time Expreso (días)' : 'Lead Time Clásico (días)',
+                data: vals,
+                borderColor: color,
+                backgroundColor: bg,
+                borderWidth: 2.5,
+                tension: 0.35,
+                fill: true,
+                pointBackgroundColor: color,
+                pointRadius: 4.5
+              }]
+            },
+            plugins: [ltLabelsPlugin],
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              layout: { padding: { top: 26, left: 12, right: 14, bottom: 2 } },
+              plugins: {
+                legend: { display: true, position: 'top', labels: { boxWidth: 12, padding: 10, color: textColor, font: { size: 10, weight: '600' } } },
+                tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${c.parsed.y} días` } }
+              },
+              scales: {
+                x: { grid: { color: gridColor }, ticks: { color: textColor, font: { size: 10 } } },
+                y: { min: yMin, max: yMax, grid: { color: gridColor }, ticks: { color: textColor, font: { size: 10 }, padding: 6, callback: v => v.toFixed(1) + ' d' } }
+              }
+            }
+          });
+          return;
+        }
+
+        if (state.regionalChartKpi === 'volImpuesto' && ext.volumen_impuesto) {
+          const vi = ext.volumen_impuesto;
+          const isDia = state.period === 'dia_puro';
+          const rawSer = isDia ? vi.dia_series : vi.mes_series;
+          const labels = rawSer.map(p => p[0]);
+          const vals = rawSer.map(p => p[1]);
+          const maxV = vals.length ? Math.max(...vals) : 100000;
+          const yMax = Math.ceil((maxV * 1.32) / 10000) * 10000;
+
+          const barLabelsPlugin = {
+            id: 'barValueLabels',
+            afterDatasetsDraw(chart) {
+              const { ctx: c } = chart;
+              const meta = chart.getDatasetMeta(0);
+              if (!meta || !meta.data) return;
+              c.save();
+              c.font = '700 9.5px "JetBrains Mono", sans-serif';
+              c.fillStyle = isDark ? '#f8fafc' : '#0f172a';
+              c.textAlign = 'center';
+              c.textBaseline = 'bottom';
+              meta.data.forEach((bar, i) => {
+                const v = vals[i];
+                if (v === null || v === undefined || isNaN(v)) return;
+                const txt = v >= 1000000 ? (v / 1000000).toFixed(2) + 'M' : (v >= 1000 ? Math.round(v / 1000) + 'K' : String(v));
+                c.fillText(txt, bar.x, bar.y - 5);
+              });
+              c.restore();
+            }
+          };
+
+          regionalChart = new Chart(ctx, {
+            type: 'bar',
+            data: {
+              labels,
+              datasets: [{
+                label: isDia ? 'Volumen Impuesto Diario (Total País)' : 'Volumen Impuesto Mensual (Total País)',
+                data: vals,
+                backgroundColor: 'rgba(56, 189, 248, 0.78)',
+                borderColor: '#0284c7',
+                borderWidth: 1.5,
+                borderRadius: 6
+              }]
+            },
+            plugins: [barLabelsPlugin],
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              layout: { padding: { top: 26, left: 12, right: 10, bottom: 2 } },
+              plugins: {
+                legend: { display: true, position: 'top', labels: { boxWidth: 12, padding: 10, color: textColor, font: { size: 10, weight: '600' } } },
+                tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${Number(c.parsed.y).toLocaleString('es-AR')} piezas` } }
+              },
+              scales: {
+                x: { grid: { display: false }, ticks: { color: textColor, font: { size: 10 } } },
+                y: {
+                  min: 0,
+                  max: yMax,
+                  grid: { color: gridColor },
+                  ticks: {
+                    color: textColor,
+                    font: { size: 10 },
+                    padding: 6,
+                    callback: v => v >= 1000000 ? (v / 1000000).toFixed(1) + 'M' : (v >= 1000 ? Math.round(v / 1000) + 'K' : v)
+                  }
+                }
+              }
+            }
+          });
+          return;
+        }
+      }
+  
       const ctx = document.getElementById('regionalTrendChart').getContext('2d');
       const seriesObj = window.PBA_DATA.series[state.regionalChartKpi];
       if (!seriesObj) return;
@@ -8844,6 +9403,165 @@ window.PBA_DATA = {
       const node = window.PBA_DATA.nodes.find(n => n.code === state.selectedNodeCode);
       if (!node) return;
 
+
+      // Remarcar borde de la tarjeta KPI activa en Zócalo Nodos
+      {
+        const nGridEl = document.getElementById('nodeKpiGrid');
+        if (nGridEl) {
+          nGridEl.querySelectorAll('.kpi-card').forEach(c => {
+            c.classList.toggle('is-selected', c.getAttribute('data-kpi-card') === state.nodeChartKpi);
+          });
+        }
+      }
+
+      if (state.nodeChartKpi === 'lt_clasico' || state.nodeChartKpi === 'lt_expreso' || state.nodeChartKpi === 'vol_impuesto') {
+        const extN = window.PBA_DATA && window.PBA_DATA.extraKpis; const regLbl = 'PBA / La Pampa';
+        if (!extN) return;
+        const isDark = state.theme === 'dark';
+        const textColor = isDark ? '#94a3b8' : '#475569';
+        const gridColor = isDark ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.06)';
+        const ctxN = document.getElementById('nodeTrendChart').getContext('2d');
+        if (nodeChart) nodeChart.destroy();
+
+        if (state.nodeChartKpi === 'lt_clasico' || state.nodeChartKpi === 'lt_expreso') {
+          const isExp = state.nodeChartKpi === 'lt_expreso';
+          const ltObj = isExp ? extN.lt_expreso : extN.lt_clasico;
+          const rawSer = (ltObj && ltObj.series) || [];
+          const labels = rawSer.map(p => p[0]);
+          const vals = rawSer.map(p => p[1]);
+          const minV = vals.length ? Math.min(...vals) : 1;
+          const maxV = vals.length ? Math.max(...vals) : 4;
+          const yMin = Math.max(0, Math.floor((minV - 0.5) * 2) / 2);
+          const yMax = Math.ceil((maxV + 1.0) * 2) / 2;
+          const color = isExp ? '#a855f7' : '#10b981';
+          const bg = isExp ? 'rgba(168, 85, 247, 0.14)' : 'rgba(16, 185, 129, 0.14)';
+
+          const ltNodePlugin = {
+            id: 'ltNodeLabels',
+            afterDatasetsDraw(chart) {
+              const { ctx: c } = chart;
+              const meta = chart.getDatasetMeta(0);
+              if (!meta || !meta.data) return;
+              c.save();
+              c.font = '700 10px "JetBrains Mono", sans-serif';
+              c.fillStyle = isDark ? '#f8fafc' : '#0f172a';
+              c.textAlign = 'center';
+              c.textBaseline = 'bottom';
+              meta.data.forEach((pt, i) => {
+                const v = vals[i];
+                if (v === null || v === undefined || isNaN(v)) return;
+                c.fillText(Number(v).toFixed(2) + 'd', pt.x, pt.y - 8);
+              });
+              c.restore();
+            }
+          };
+
+          nodeChart = new Chart(ctxN, {
+            type: 'line',
+            data: {
+              labels,
+              datasets: [{
+                label: (isExp ? 'LT Expreso' : 'LT Clásico') + ' (Ref. ' + regLbl + ')',
+                data: vals,
+                borderColor: color,
+                backgroundColor: bg,
+                borderWidth: 2.5,
+                tension: 0.35,
+                fill: true,
+                pointBackgroundColor: color,
+                pointRadius: 4.5
+              }]
+            },
+            plugins: [ltNodePlugin],
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              layout: { padding: { top: 26, left: 12, right: 14, bottom: 2 } },
+              plugins: {
+                legend: { display: true, position: 'top', labels: { boxWidth: 12, padding: 10, color: textColor, font: { size: 10, weight: '600' } } },
+                tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${c.parsed.y} días` } }
+              },
+              scales: {
+                x: { grid: { color: gridColor }, ticks: { color: textColor, font: { size: 10 } } },
+                y: { min: yMin, max: yMax, grid: { color: gridColor }, ticks: { color: textColor, font: { size: 10 }, padding: 6, callback: v => v.toFixed(1) + ' d' } }
+              }
+            }
+          });
+          return;
+        }
+
+        if (state.nodeChartKpi === 'vol_impuesto' && extN.volumen_impuesto) {
+          const vi = extN.volumen_impuesto;
+          const isDia = state.period === 'dia_puro';
+          const rawSer = isDia ? vi.dia_series : vi.mes_series;
+          const labels = rawSer.map(p => p[0]);
+          const vals = rawSer.map(p => p[1]);
+          const maxV = vals.length ? Math.max(...vals) : 100000;
+          const yMax = Math.ceil((maxV * 1.32) / 10000) * 10000;
+
+          const barNodePlugin = {
+            id: 'barNodeLabels',
+            afterDatasetsDraw(chart) {
+              const { ctx: c } = chart;
+              const meta = chart.getDatasetMeta(0);
+              if (!meta || !meta.data) return;
+              c.save();
+              c.font = '700 9.5px "JetBrains Mono", sans-serif';
+              c.fillStyle = isDark ? '#f8fafc' : '#0f172a';
+              c.textAlign = 'center';
+              c.textBaseline = 'bottom';
+              meta.data.forEach((bar, i) => {
+                const v = vals[i];
+                if (v === null || v === undefined || isNaN(v)) return;
+                const txt = v >= 1000000 ? (v / 1000000).toFixed(2) + 'M' : (v >= 1000 ? Math.round(v / 1000) + 'K' : String(v));
+                c.fillText(txt, bar.x, bar.y - 5);
+              });
+              c.restore();
+            }
+          };
+
+          nodeChart = new Chart(ctxN, {
+            type: 'bar',
+            data: {
+              labels,
+              datasets: [{
+                label: isDia ? 'Volumen Impuesto Diario (Ref. País)' : 'Volumen Impuesto Mensual (Ref. País)',
+                data: vals,
+                backgroundColor: 'rgba(56, 189, 248, 0.78)',
+                borderColor: '#0284c7',
+                borderWidth: 1.5,
+                borderRadius: 6
+              }]
+            },
+            plugins: [barNodePlugin],
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              layout: { padding: { top: 26, left: 12, right: 10, bottom: 2 } },
+              plugins: {
+                legend: { display: true, position: 'top', labels: { boxWidth: 12, padding: 10, color: textColor, font: { size: 10, weight: '600' } } },
+                tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${Number(c.parsed.y).toLocaleString('es-AR')} piezas` } }
+              },
+              scales: {
+                x: { grid: { display: false }, ticks: { color: textColor, font: { size: 10 } } },
+                y: {
+                  min: 0,
+                  max: yMax,
+                  grid: { color: gridColor },
+                  ticks: {
+                    color: textColor,
+                    font: { size: 10 },
+                    padding: 6,
+                    callback: v => v >= 1000000 ? (v / 1000000).toFixed(1) + 'M' : (v >= 1000 ? Math.round(v / 1000) + 'K' : v)
+                  }
+                }
+              }
+            }
+          });
+          return;
+        }
+      }
+  
       const pData = node[state.period];
       const metricObj = pData[state.nodeChartKpi];
       if (!metricObj) return;
@@ -9517,7 +10235,7 @@ window.PBA_DATA = {
       state.theme = state.theme === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', state.theme);
       const icon = document.getElementById('themeIcon');
-      icon.setAttribute('data-lucide', state.theme === 'light' ? 'sun' : 'moon');
+      icon.setAttribute('data-lucide', state.theme === 'light' ? 'moon' : 'sun');
       lucide.createIcons();
       updateRegionalChart();
       updateNodeChart();
@@ -9531,7 +10249,7 @@ window.PBA_DATA = {
     function initSyncEngine() {
       try {
         const embeddedDate = (window.PBA_DATA && (window.PBA_DATA.maestroLastUpload || window.PBA_DATA.lastUpdate)) || '';
-        const CACHE_SCHEMA_VERSION = 'v4_piezas_nodos';
+        const CACHE_SCHEMA_VERSION = 'v8_prod_white_9kpis';
         const cachedSchema = localStorage.getItem('PBA_SCHEMA_VER');
         const cachedVer = localStorage.getItem('PBA_MAESTRO_DATE');
 
@@ -9547,7 +10265,7 @@ window.PBA_DATA = {
             const hasExpreso = cached && cached.regionalKpis &&
               cached.regionalKpis.mes_anterior && cached.regionalKpis.mes_anterior.fv_expreso && cached.regionalKpis.mes_anterior.fv_expreso.value > 0 &&
               cached.regionalKpis.dia_puro && cached.regionalKpis.dia_puro.fv_expreso && cached.regionalKpis.dia_puro.fv_expreso.value > 0;
-            if (hasExpreso) {
+            if (hasExpreso && cached.extraKpis) {
               window.PBA_DATA = cached;
             } else {
               localStorage.removeItem('PBA_DATA_CACHE');

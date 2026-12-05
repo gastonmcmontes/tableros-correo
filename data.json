@@ -2,7 +2,7 @@
   "region": "Región PBA",
   "regionFull": "Provincia de Buenos Aires / La Pampa",
   "maestroLastUpload": "04/12/2026 10:36 hs",
-  "lastSyncMoment": "04/12/2026 22:53 hs",
+  "lastSyncMoment": "04/12/2026 23:31 hs",
   "lastUpdate": "04/12/2026 10:36 hs",
   "pureDayLabel": "Día Hábil Anterior (03/12/2026)",
   "monthLabel": "Mes en Curso Acumulado (Diciembre 2026)",
@@ -40,10 +40,10 @@
         "encaminamiento": 97.38
       },
       "sla_clasico": {
-        "value": 98.46,
+        "value": 97.6,
         "target": 95,
-        "status": "ok",
-        "delta": 3.46
+        "delta": 2.6,
+        "status": "ok"
       },
       "sla_expreso": {
         "value": 75.81,
@@ -112,10 +112,10 @@
         "encaminamiento": 97.26
       },
       "sla_clasico": {
-        "value": 98.5,
+        "value": 97.53,
         "target": 95,
-        "status": "ok",
-        "delta": 3.5
+        "delta": 2.53,
+        "status": "ok"
       },
       "sla_expreso": {
         "value": 76.35,
@@ -5952,6 +5952,169 @@
           "Nov",
           87.25,
           5562
+        ]
+      ]
+    }
+  },
+  "extraKpis": {
+    "lt_clasico": {
+      "latest": 3.21,
+      "prev": 2.86,
+      "delta": 0.35,
+      "series": [
+        [
+          "Ago",
+          2.65
+        ],
+        [
+          "Sep",
+          2.91
+        ],
+        [
+          "Oct",
+          2.89
+        ],
+        [
+          "Nov",
+          2.86
+        ],
+        [
+          "Dic",
+          3.21
+        ]
+      ]
+    },
+    "lt_expreso": {
+      "latest": 2.09,
+      "prev": 2.21,
+      "delta": -0.12,
+      "series": [
+        [
+          "Ago",
+          2.3
+        ],
+        [
+          "Sep",
+          2.32
+        ],
+        [
+          "Oct",
+          2.26
+        ],
+        [
+          "Nov",
+          2.21
+        ],
+        [
+          "Dic",
+          2.09
+        ]
+      ]
+    },
+    "volumen_impuesto": {
+      "mes_total": 353299,
+      "mes_prev": 2419975,
+      "mes_delta_pct": -85.4,
+      "mes_clasico": 326458,
+      "mes_expreso": 17056,
+      "mes_nd": 9785,
+      "mes_series": [
+        [
+          "Ene",
+          2237403
+        ],
+        [
+          "Feb",
+          1999883
+        ],
+        [
+          "Mar",
+          2247458
+        ],
+        [
+          "Abr",
+          2134009
+        ],
+        [
+          "May",
+          2264757
+        ],
+        [
+          "Jun",
+          2311421
+        ],
+        [
+          "Jul",
+          2279349
+        ],
+        [
+          "Ago",
+          2223242
+        ],
+        [
+          "Sep",
+          2227372
+        ],
+        [
+          "Oct",
+          2351472
+        ],
+        [
+          "Nov",
+          2419975
+        ],
+        [
+          "Dic",
+          353299
+        ]
+      ],
+      "dia_op_nro": 3,
+      "dia_total": 106615,
+      "dia_prev": 118022,
+      "dia_delta_pct": -9.7,
+      "dia_clasico": 100209,
+      "dia_expreso": 4799,
+      "dia_nd": 1607,
+      "dia_series": [
+        [
+          "Día 13",
+          93420
+        ],
+        [
+          "Día 14",
+          97382
+        ],
+        [
+          "Día 15",
+          180910
+        ],
+        [
+          "Día 16",
+          119959
+        ],
+        [
+          "Día 17",
+          102573
+        ],
+        [
+          "Día 18",
+          106137
+        ],
+        [
+          "Día 19",
+          172794
+        ],
+        [
+          "Día 1",
+          128662
+        ],
+        [
+          "Día 2",
+          118022
+        ],
+        [
+          "Día 3",
+          106615
         ]
       ]
     }

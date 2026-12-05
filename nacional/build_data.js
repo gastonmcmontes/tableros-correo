@@ -605,6 +605,22 @@ if (fs.existsSync(liveSummaryPath)) {
         }
       });
     }
+    if (liveSummary.lead_time || liveSummary.volumen_impuesto) {
+      Object.keys(regionsData).forEach(rk => {
+        const ltReg = (liveSummary.lead_time && liveSummary.lead_time[rk]) || (liveSummary.lead_time && liveSummary.lead_time.NACIONAL) || {};
+        regionsData[rk].extraKpis = {
+          lt_clasico: ltReg.clasico || null,
+          lt_expreso: ltReg.expreso || null,
+          volumen_impuesto: liveSummary.volumen_impuesto || null
+        };
+      });
+      const ltNac = (liveSummary.lead_time && liveSummary.lead_time.NACIONAL) || {};
+      nationalData.extraKpis = {
+        lt_clasico: ltNac.clasico || null,
+        lt_expreso: ltNac.expreso || null,
+        volumen_impuesto: liveSummary.volumen_impuesto || null
+      };
+    }
     if (liveSummary.maxAcumDateIso) {
       const mParts = liveSummary.maxAcumDateIso.split('-');
       if (mParts.length === 3) {

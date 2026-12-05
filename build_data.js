@@ -451,6 +451,14 @@ if (fs.existsSync(liveSummaryPath)) {
         }
       });
     }
+    if (liveSummary.lead_time || liveSummary.volumen_impuesto) {
+      const pbaLt = (liveSummary.lead_time && liveSummary.lead_time.PBA) || (liveSummary.lead_time && liveSummary.lead_time.NACIONAL) || {};
+      pbaData.extraKpis = {
+        lt_clasico: pbaLt.clasico || null,
+        lt_expreso: pbaLt.expreso || null,
+        volumen_impuesto: liveSummary.volumen_impuesto || null
+      };
+    }
     if (liveSummary.maxAcumDateIso) {
       const mParts = liveSummary.maxAcumDateIso.split('-');
       if (mParts.length === 3) {

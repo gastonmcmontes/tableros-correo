@@ -11,7 +11,7 @@
                                    "expreso":  4221,
                                    "sla_paqar":  95.66,
                                    "fv_paqar":  86.5,
-                                   "sla_clasico":  0,
+                                   "sla_clasico":  97.21,
                                    "sla_expreso":  58.94,
                                    "fv_expreso":  87.39,
                                    "sla_pas":  92.73,
@@ -24,7 +24,7 @@
                             "expreso":  902,
                             "sla_paqar":  92.06,
                             "fv_paqar":  84.38,
-                            "sla_clasico":  0,
+                            "sla_clasico":  92.93,
                             "sla_expreso":  49,
                             "fv_expreso":  86.67,
                             "sla_pas":  89.96,
@@ -37,7 +37,7 @@
                             "expreso":  3795,
                             "sla_paqar":  96.51,
                             "fv_paqar":  88.58,
-                            "sla_clasico":  0,
+                            "sla_clasico":  97.6,
                             "sla_expreso":  75.81,
                             "fv_expreso":  84.05,
                             "sla_pas":  90.89,
@@ -50,7 +50,7 @@
                                  "expreso":  18471,
                                  "sla_paqar":  95.04,
                                  "fv_paqar":  87.7,
-                                 "sla_clasico":  0,
+                                 "sla_clasico":  96.83,
                                  "sla_expreso":  60.28,
                                  "fv_expreso":  86.8,
                                  "sla_pas":  92.06,
@@ -63,7 +63,7 @@
                               "expreso":  8542,
                               "sla_paqar":  93.97,
                               "fv_paqar":  88.7,
-                              "sla_clasico":  0,
+                              "sla_clasico":  97.31,
                               "sla_expreso":  55.54,
                               "fv_expreso":  88.22,
                               "sla_pas":  93.34,
@@ -76,7 +76,7 @@
                                  "expreso":  1011,
                                  "sla_paqar":  96.7,
                                  "fv_paqar":  89.63,
-                                 "sla_clasico":  0,
+                                 "sla_clasico":  97.62,
                                  "sla_expreso":  57.67,
                                  "fv_expreso":  86.36,
                                  "sla_pas":  89.79,
@@ -91,7 +91,7 @@
                                    "expreso":  1661,
                                    "sla_paqar":  95.62,
                                    "fv_paqar":  86.52,
-                                   "sla_clasico":  0,
+                                   "sla_clasico":  97.3,
                                    "sla_expreso":  65.74,
                                    "fv_expreso":  85.96,
                                    "sla_pas":  92.97,
@@ -104,7 +104,7 @@
                             "expreso":  365,
                             "sla_paqar":  91.75,
                             "fv_paqar":  84.69,
-                            "sla_clasico":  0,
+                            "sla_clasico":  92.99,
                             "sla_expreso":  47.4,
                             "fv_expreso":  88.03,
                             "sla_pas":  91.14,
@@ -117,7 +117,7 @@
                             "expreso":  1463,
                             "sla_paqar":  96.13,
                             "fv_paqar":  89.07,
-                            "sla_clasico":  0,
+                            "sla_clasico":  97.53,
                             "sla_expreso":  76.35,
                             "fv_expreso":  84.37,
                             "sla_pas":  88.69,
@@ -130,7 +130,7 @@
                                  "expreso":  6471,
                                  "sla_paqar":  94.67,
                                  "fv_paqar":  88.15,
-                                 "sla_clasico":  0,
+                                 "sla_clasico":  96.56,
                                  "sla_expreso":  62.32,
                                  "fv_expreso":  86.25,
                                  "sla_pas":  92.11,
@@ -143,7 +143,7 @@
                               "expreso":  2599,
                               "sla_paqar":  93.58,
                               "fv_paqar":  89.35,
-                              "sla_clasico":  0,
+                              "sla_clasico":  96.42,
                               "sla_expreso":  55.56,
                               "fv_expreso":  88.13,
                               "sla_pas":  94.51,
@@ -156,7 +156,7 @@
                                  "expreso":  383,
                                  "sla_paqar":  96.01,
                                  "fv_paqar":  90.2,
-                                 "sla_clasico":  0,
+                                 "sla_clasico":  97.27,
                                  "sla_expreso":  54.05,
                                  "fv_expreso":  86.33,
                                  "sla_pas":  93.87,
@@ -171,7 +171,7 @@
                                   "expreso":  69,
                                   "sla_paqar":  97.39,
                                   "fv_paqar":  92.03,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.98,
                                   "sla_expreso":  55.07,
                                   "fv_expreso":  100,
                                   "sla_pas":  90.43,
@@ -184,7 +184,7 @@
                                   "expreso":  132,
                                   "sla_paqar":  97.13,
                                   "fv_paqar":  87.7,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.94,
                                   "sla_expreso":  65.91,
                                   "fv_expreso":  73.13,
                                   "sla_pas":  99.63,
@@ -197,7 +197,7 @@
                                   "expreso":  163,
                                   "sla_paqar":  98.1,
                                   "fv_paqar":  90.43,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.88,
                                   "sla_expreso":  66.87,
                                   "fv_expreso":  88.57,
                                   "sla_pas":  91.67,
@@ -210,7 +210,7 @@
                                   "expreso":  56,
                                   "sla_paqar":  82.09,
                                   "fv_paqar":  92.36,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  82.64,
                                   "sla_expreso":  41.07,
                                   "fv_expreso":  95.45,
                                   "sla_pas":  100,
@@ -223,7 +223,7 @@
                                   "expreso":  503,
                                   "sla_paqar":  98.36,
                                   "fv_paqar":  87.96,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  99.05,
                                   "sla_expreso":  82.11,
                                   "fv_expreso":  90.18,
                                   "sla_pas":  98.32,
@@ -236,7 +236,7 @@
                                   "expreso":  95,
                                   "sla_paqar":  95.79,
                                   "fv_paqar":  91.62,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.71,
                                   "sla_expreso":  36.84,
                                   "fv_expreso":  90,
                                   "sla_pas":  99.19,
@@ -249,7 +249,7 @@
                                   "expreso":  85,
                                   "sla_paqar":  96.58,
                                   "fv_paqar":  85.56,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.6,
                                   "sla_expreso":  51.76,
                                   "fv_expreso":  60,
                                   "sla_pas":  71.67,
@@ -262,7 +262,7 @@
                                   "expreso":  952,
                                   "sla_paqar":  92.9,
                                   "fv_paqar":  82.17,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  94.85,
                                   "sla_expreso":  54.83,
                                   "fv_expreso":  85.65,
                                   "sla_pas":  97.18,
@@ -275,7 +275,7 @@
                                   "expreso":  40,
                                   "sla_paqar":  95.08,
                                   "fv_paqar":  94.76,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.98,
                                   "sla_expreso":  40,
                                   "fv_expreso":  81.25,
                                   "sla_pas":  77.16,
@@ -288,7 +288,7 @@
                                   "expreso":  96,
                                   "sla_paqar":  92.07,
                                   "fv_paqar":  77.91,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  93.09,
                                   "sla_expreso":  34.37,
                                   "fv_expreso":  79.55,
                                   "sla_pas":  94.57,
@@ -301,7 +301,7 @@
                                   "expreso":  1485,
                                   "sla_paqar":  93.84,
                                   "fv_paqar":  88.87,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.53,
                                   "sla_expreso":  56.23,
                                   "fv_expreso":  85.69,
                                   "sla_pas":  95.79,
@@ -314,7 +314,7 @@
                                   "expreso":  62,
                                   "sla_paqar":  94.34,
                                   "fv_paqar":  89.09,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.37,
                                   "sla_expreso":  14.52,
                                   "fv_expreso":  82.35,
                                   "sla_pas":  82.67,
@@ -327,7 +327,7 @@
                                   "expreso":  36,
                                   "sla_paqar":  95.86,
                                   "fv_paqar":  87.7,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.64,
                                   "sla_expreso":  22.22,
                                   "fv_expreso":  100,
                                   "sla_pas":  100,
@@ -340,7 +340,7 @@
                                   "expreso":  1493,
                                   "sla_paqar":  92.32,
                                   "fv_paqar":  91.44,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.49,
                                   "sla_expreso":  54.66,
                                   "fv_expreso":  93.17,
                                   "sla_pas":  95.58,
@@ -353,7 +353,7 @@
                                   "expreso":  503,
                                   "sla_paqar":  96.85,
                                   "fv_paqar":  90.58,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.14,
                                   "sla_expreso":  66.8,
                                   "fv_expreso":  87.04,
                                   "sla_pas":  83.17,
@@ -366,7 +366,7 @@
                                   "expreso":  607,
                                   "sla_paqar":  97.54,
                                   "fv_paqar":  89.15,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.31,
                                   "sla_expreso":  81.71,
                                   "fv_expreso":  82.41,
                                   "sla_pas":  91.81,
@@ -379,7 +379,7 @@
                                   "expreso":  186,
                                   "sla_paqar":  96.12,
                                   "fv_paqar":  80.44,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.66,
                                   "sla_expreso":  68.82,
                                   "fv_expreso":  87.63,
                                   "sla_pas":  95.05,
@@ -392,7 +392,7 @@
                                   "expreso":  753,
                                   "sla_paqar":  96.22,
                                   "fv_paqar":  88.5,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.41,
                                   "sla_expreso":  73.84,
                                   "fv_expreso":  86.76,
                                   "sla_pas":  96.58,
@@ -405,7 +405,7 @@
                                   "expreso":  75,
                                   "sla_paqar":  96.39,
                                   "fv_paqar":  90.19,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.17,
                                   "sla_expreso":  56,
                                   "fv_expreso":  97.44,
                                   "sla_pas":  99.54,
@@ -418,7 +418,7 @@
                                   "expreso":  177,
                                   "sla_paqar":  96.23,
                                   "fv_paqar":  84.13,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.94,
                                   "sla_expreso":  67.23,
                                   "fv_expreso":  87.32,
                                   "sla_pas":  96.47,
@@ -431,7 +431,7 @@
                                   "expreso":  1251,
                                   "sla_paqar":  94.44,
                                   "fv_paqar":  88.33,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.69,
                                   "sla_expreso":  56.83,
                                   "fv_expreso":  81.22,
                                   "sla_pas":  95.49,
@@ -444,7 +444,7 @@
                                   "expreso":  1359,
                                   "sla_paqar":  94.28,
                                   "fv_paqar":  86.31,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.72,
                                   "sla_expreso":  47.98,
                                   "fv_expreso":  86.36,
                                   "sla_pas":  82.26,
@@ -457,7 +457,7 @@
                                   "expreso":  617,
                                   "sla_paqar":  94.93,
                                   "fv_paqar":  88.69,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.12,
                                   "sla_expreso":  70.18,
                                   "fv_expreso":  86.27,
                                   "sla_pas":  85.9,
@@ -470,7 +470,7 @@
                                   "expreso":  1141,
                                   "sla_paqar":  97.67,
                                   "fv_paqar":  88.11,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.68,
                                   "sla_expreso":  84.84,
                                   "fv_expreso":  81.88,
                                   "sla_pas":  95.8,
@@ -483,7 +483,7 @@
                                   "expreso":  228,
                                   "sla_paqar":  95.79,
                                   "fv_paqar":  87.99,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.25,
                                   "sla_expreso":  60.53,
                                   "fv_expreso":  90.1,
                                   "sla_pas":  83.75,
@@ -496,7 +496,7 @@
                                   "expreso":  74,
                                   "sla_paqar":  94.53,
                                   "fv_paqar":  91.12,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  95.32,
                                   "sla_expreso":  48.65,
                                   "fv_expreso":  82.61,
                                   "sla_pas":  72.33,
@@ -509,7 +509,7 @@
                                   "expreso":  281,
                                   "sla_paqar":  97,
                                   "fv_paqar":  90.44,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.05,
                                   "sla_expreso":  58.72,
                                   "fv_expreso":  90.54,
                                   "sla_pas":  97.35,
@@ -522,7 +522,7 @@
                                   "expreso":  174,
                                   "sla_paqar":  94.84,
                                   "fv_paqar":  84.92,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.11,
                                   "sla_expreso":  50.57,
                                   "fv_expreso":  76.12,
                                   "sla_pas":  82,
@@ -535,7 +535,7 @@
                                   "expreso":  175,
                                   "sla_paqar":  98.81,
                                   "fv_paqar":  91.08,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  99.66,
                                   "sla_expreso":  66.29,
                                   "fv_expreso":  93.9,
                                   "sla_pas":  95.93,
@@ -548,7 +548,7 @@
                                   "expreso":  86,
                                   "sla_paqar":  96.93,
                                   "fv_paqar":  94.11,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.89,
                                   "sla_expreso":  55.81,
                                   "fv_expreso":  89.74,
                                   "sla_pas":  89.69,
@@ -561,7 +561,7 @@
                                   "expreso":  532,
                                   "sla_paqar":  96.55,
                                   "fv_paqar":  81.76,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.48,
                                   "sla_expreso":  57.33,
                                   "fv_expreso":  84.55,
                                   "sla_pas":  81.89,
@@ -574,7 +574,7 @@
                                   "expreso":  2717,
                                   "sla_paqar":  94.21,
                                   "fv_paqar":  87.75,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.48,
                                   "sla_expreso":  53.51,
                                   "fv_expreso":  89.87,
                                   "sla_pas":  84.17,
@@ -587,7 +587,7 @@
                                   "expreso":  624,
                                   "sla_paqar":  97.27,
                                   "fv_paqar":  92.28,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.43,
                                   "sla_expreso":  67.79,
                                   "fv_expreso":  90.19,
                                   "sla_pas":  95.45,
@@ -600,7 +600,7 @@
                                   "expreso":  48,
                                   "sla_paqar":  57.29,
                                   "fv_paqar":  88.61,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  58.12,
                                   "sla_expreso":  8.33,
                                   "fv_expreso":  90,
                                   "sla_pas":  93.77,
@@ -613,7 +613,7 @@
                                   "expreso":  1596,
                                   "sla_paqar":  94.64,
                                   "fv_paqar":  88.42,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.33,
                                   "sla_expreso":  58.15,
                                   "fv_expreso":  88.73,
                                   "sla_pas":  99.93,
@@ -628,7 +628,7 @@
                                   "expreso":  29,
                                   "sla_paqar":  96.5,
                                   "fv_paqar":  91.81,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.31,
                                   "sla_expreso":  55.17,
                                   "fv_expreso":  100,
                                   "sla_pas":  91.67,
@@ -641,7 +641,7 @@
                                   "expreso":  51,
                                   "sla_paqar":  97.45,
                                   "fv_paqar":  88.37,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.58,
                                   "sla_expreso":  64.71,
                                   "fv_expreso":  76.92,
                                   "sla_pas":  100,
@@ -654,7 +654,7 @@
                                   "expreso":  51,
                                   "sla_paqar":  97.23,
                                   "fv_paqar":  90.98,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.63,
                                   "sla_expreso":  45.1,
                                   "fv_expreso":  75,
                                   "sla_pas":  61.54,
@@ -667,7 +667,7 @@
                                   "expreso":  23,
                                   "sla_paqar":  81.91,
                                   "fv_paqar":  92.48,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  82.8,
                                   "sla_expreso":  34.78,
                                   "fv_expreso":  100,
                                   "sla_pas":  100,
@@ -680,7 +680,7 @@
                                   "expreso":  212,
                                   "sla_paqar":  98.24,
                                   "fv_paqar":  88.45,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  99.15,
                                   "sla_expreso":  83.49,
                                   "fv_expreso":  90.74,
                                   "sla_pas":  99.4,
@@ -693,7 +693,7 @@
                                   "expreso":  35,
                                   "sla_paqar":  96.37,
                                   "fv_paqar":  90.52,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.7,
                                   "sla_expreso":  28.57,
                                   "fv_expreso":  87.5,
                                   "sla_pas":  100,
@@ -706,7 +706,7 @@
                                   "expreso":  32,
                                   "sla_paqar":  97.48,
                                   "fv_paqar":  86.01,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.75,
                                   "sla_expreso":  53.12,
                                   "fv_expreso":  68.75,
                                   "sla_pas":  100,
@@ -719,7 +719,7 @@
                                   "expreso":  376,
                                   "sla_paqar":  92.31,
                                   "fv_paqar":  82.7,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  94.26,
                                   "sla_expreso":  63.83,
                                   "fv_expreso":  87.04,
                                   "sla_pas":  97.26,
@@ -732,7 +732,7 @@
                                   "expreso":  14,
                                   "sla_paqar":  94.78,
                                   "fv_paqar":  96.23,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  95.43,
                                   "sla_expreso":  78.57,
                                   "fv_expreso":  85.71,
                                   "sla_pas":  90.38,
@@ -745,7 +745,7 @@
                                   "expreso":  40,
                                   "sla_paqar":  90.54,
                                   "fv_paqar":  80.93,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  91.74,
                                   "sla_expreso":  45,
                                   "fv_expreso":  78.57,
                                   "sla_pas":  92.81,
@@ -758,7 +758,7 @@
                                   "expreso":  477,
                                   "sla_paqar":  93.33,
                                   "fv_paqar":  90.3,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  95.78,
                                   "sla_expreso":  57.23,
                                   "fv_expreso":  84.21,
                                   "sla_pas":  95.97,
@@ -771,7 +771,7 @@
                                   "expreso":  27,
                                   "sla_paqar":  94.03,
                                   "fv_paqar":  88.28,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.37,
                                   "sla_expreso":  14.81,
                                   "fv_expreso":  100,
                                   "sla_pas":  84.85,
@@ -784,7 +784,7 @@
                                   "expreso":  13,
                                   "sla_paqar":  95.31,
                                   "fv_paqar":  87.89,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.37,
                                   "sla_expreso":  23.08,
                                   "fv_expreso":  0,
                                   "sla_pas":  100,
@@ -797,7 +797,7 @@
                                   "expreso":  461,
                                   "sla_paqar":  90.65,
                                   "fv_paqar":  91.26,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  94.23,
                                   "sla_expreso":  52.71,
                                   "fv_expreso":  94.55,
                                   "sla_pas":  96.06,
@@ -810,7 +810,7 @@
                                   "expreso":  200,
                                   "sla_paqar":  96.08,
                                   "fv_paqar":  90.1,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.57,
                                   "sla_expreso":  70.5,
                                   "fv_expreso":  85.06,
                                   "sla_pas":  75.51,
@@ -823,7 +823,7 @@
                                   "expreso":  227,
                                   "sla_paqar":  97.53,
                                   "fv_paqar":  90.98,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.35,
                                   "sla_expreso":  84.58,
                                   "fv_expreso":  84.56,
                                   "sla_pas":  85.73,
@@ -836,7 +836,7 @@
                                   "expreso":  89,
                                   "sla_paqar":  97.67,
                                   "fv_paqar":  80.64,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.26,
                                   "sla_expreso":  79.78,
                                   "fv_expreso":  83.78,
                                   "sla_pas":  93.75,
@@ -849,7 +849,7 @@
                                   "expreso":  278,
                                   "sla_paqar":  95.51,
                                   "fv_paqar":  87.73,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.9,
                                   "sla_expreso":  75.18,
                                   "fv_expreso":  88.5,
                                   "sla_pas":  95.35,
@@ -862,7 +862,7 @@
                                   "expreso":  28,
                                   "sla_paqar":  96.03,
                                   "fv_paqar":  91.12,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97,
                                   "sla_expreso":  57.14,
                                   "fv_expreso":  92.31,
                                   "sla_pas":  99.25,
@@ -875,7 +875,7 @@
                                   "expreso":  70,
                                   "sla_paqar":  94.11,
                                   "fv_paqar":  84.02,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  95.04,
                                   "sla_expreso":  65.71,
                                   "fv_expreso":  85.19,
                                   "sla_pas":  100,
@@ -888,7 +888,7 @@
                                   "expreso":  386,
                                   "sla_paqar":  94.33,
                                   "fv_paqar":  89.22,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.08,
                                   "sla_expreso":  58.29,
                                   "fv_expreso":  82.08,
                                   "sla_pas":  97.35,
@@ -901,7 +901,7 @@
                                   "expreso":  499,
                                   "sla_paqar":  94.38,
                                   "fv_paqar":  86.18,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.78,
                                   "sla_expreso":  57.31,
                                   "fv_expreso":  79.57,
                                   "sla_pas":  84.43,
@@ -914,7 +914,7 @@
                                   "expreso":  234,
                                   "sla_paqar":  96.67,
                                   "fv_paqar":  88.99,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.12,
                                   "sla_expreso":  73.5,
                                   "fv_expreso":  82.2,
                                   "sla_pas":  84.6,
@@ -927,7 +927,7 @@
                                   "expreso":  454,
                                   "sla_paqar":  97.09,
                                   "fv_paqar":  88.32,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.62,
                                   "sla_expreso":  83.26,
                                   "fv_expreso":  83.06,
                                   "sla_pas":  94.56,
@@ -940,7 +940,7 @@
                                   "expreso":  92,
                                   "sla_paqar":  95.07,
                                   "fv_paqar":  87.34,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.92,
                                   "sla_expreso":  63.04,
                                   "fv_expreso":  83.78,
                                   "sla_pas":  68.33,
@@ -953,7 +953,7 @@
                                   "expreso":  22,
                                   "sla_paqar":  94.36,
                                   "fv_paqar":  92.89,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  95.05,
                                   "sla_expreso":  54.55,
                                   "fv_expreso":  100,
                                   "sla_pas":  75.51,
@@ -966,7 +966,7 @@
                                   "expreso":  114,
                                   "sla_paqar":  96.52,
                                   "fv_paqar":  91.1,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.33,
                                   "sla_expreso":  49.12,
                                   "fv_expreso":  90.91,
                                   "sla_pas":  98.4,
@@ -979,7 +979,7 @@
                                   "expreso":  70,
                                   "sla_paqar":  91.39,
                                   "fv_paqar":  87.82,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  93.53,
                                   "sla_expreso":  35.71,
                                   "fv_expreso":  85.71,
                                   "sla_pas":  84.21,
@@ -992,7 +992,7 @@
                                   "expreso":  59,
                                   "sla_paqar":  98.77,
                                   "fv_paqar":  90.63,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  99.66,
                                   "sla_expreso":  67.8,
                                   "fv_expreso":  100,
                                   "sla_pas":  96.99,
@@ -1005,7 +1005,7 @@
                                   "expreso":  38,
                                   "sla_paqar":  96.62,
                                   "fv_paqar":  95.39,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  97.88,
                                   "sla_expreso":  60.53,
                                   "fv_expreso":  90.91,
                                   "sla_pas":  94.39,
@@ -1018,7 +1018,7 @@
                                   "expreso":  227,
                                   "sla_paqar":  96.64,
                                   "fv_paqar":  81.71,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.16,
                                   "sla_expreso":  53.3,
                                   "fv_expreso":  88.31,
                                   "sla_pas":  85.75,
@@ -1031,7 +1031,7 @@
                                   "expreso":  798,
                                   "sla_paqar":  94.06,
                                   "fv_paqar":  88.34,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  96.63,
                                   "sla_expreso":  55.14,
                                   "fv_expreso":  90.76,
                                   "sla_pas":  87.85,
@@ -1044,7 +1044,7 @@
                                   "expreso":  256,
                                   "sla_paqar":  97.03,
                                   "fv_paqar":  91.61,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.43,
                                   "sla_expreso":  71.48,
                                   "fv_expreso":  90.83,
                                   "sla_pas":  97.33,
@@ -1057,7 +1057,7 @@
                                   "expreso":  12,
                                   "sla_paqar":  57.03,
                                   "fv_paqar":  88.26,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  57.79,
                                   "sla_expreso":  0,
                                   "fv_expreso":  0,
                                   "sla_pas":  97.17,
@@ -1070,7 +1070,7 @@
                                   "expreso":  477,
                                   "sla_paqar":  94.76,
                                   "fv_paqar":  88.58,
-                                  "sla_clasico":  0,
+                                  "sla_clasico":  98.11,
                                   "sla_expreso":  55.14,
                                   "fv_expreso":  86.82,
                                   "sla_pas":  99.95,
@@ -18468,5 +18468,450 @@
                                                               }
                                                           ]
                                        }
-                           }
+                           },
+    "lead_time":  {
+                      "NACIONAL":  {
+                                       "clasico":  {
+                                                       "latest":  3.12,
+                                                       "prev":  2.77,
+                                                       "delta":  0.35,
+                                                       "series":  [
+                                                                      [
+                                                                          "Ago",
+                                                                          2.55
+                                                                      ],
+                                                                      [
+                                                                          "Sep",
+                                                                          2.79
+                                                                      ],
+                                                                      [
+                                                                          "Oct",
+                                                                          2.72
+                                                                      ],
+                                                                      [
+                                                                          "Nov",
+                                                                          2.77
+                                                                      ],
+                                                                      [
+                                                                          "Dic",
+                                                                          3.12
+                                                                      ]
+                                                                  ]
+                                                   },
+                                       "expreso":  {
+                                                       "latest":  1.84,
+                                                       "prev":  2.04,
+                                                       "delta":  -0.2,
+                                                       "series":  [
+                                                                      [
+                                                                          "Ago",
+                                                                          2.08
+                                                                      ],
+                                                                      [
+                                                                          "Sep",
+                                                                          2.09
+                                                                      ],
+                                                                      [
+                                                                          "Oct",
+                                                                          2.06
+                                                                      ],
+                                                                      [
+                                                                          "Nov",
+                                                                          2.04
+                                                                      ],
+                                                                      [
+                                                                          "Dic",
+                                                                          1.84
+                                                                      ]
+                                                                  ]
+                                                   }
+                                   },
+                      "METROPOLITANA":  {
+                                            "clasico":  {
+                                                            "latest":  2.66,
+                                                            "prev":  1.97,
+                                                            "delta":  0.69,
+                                                            "series":  [
+                                                                           [
+                                                                               "Ago",
+                                                                               1.94
+                                                                           ],
+                                                                           [
+                                                                               "Sep",
+                                                                               2
+                                                                           ],
+                                                                           [
+                                                                               "Oct",
+                                                                               2
+                                                                           ],
+                                                                           [
+                                                                               "Nov",
+                                                                               1.97
+                                                                           ],
+                                                                           [
+                                                                               "Dic",
+                                                                               2.66
+                                                                           ]
+                                                                       ]
+                                                        },
+                                            "expreso":  {
+                                                            "latest":  1.42,
+                                                            "prev":  1.52,
+                                                            "delta":  -0.1,
+                                                            "series":  [
+                                                                           [
+                                                                               "Ago",
+                                                                               1.53
+                                                                           ],
+                                                                           [
+                                                                               "Sep",
+                                                                               1.49
+                                                                           ],
+                                                                           [
+                                                                               "Oct",
+                                                                               1.51
+                                                                           ],
+                                                                           [
+                                                                               "Nov",
+                                                                               1.52
+                                                                           ],
+                                                                           [
+                                                                               "Dic",
+                                                                               1.42
+                                                                           ]
+                                                                       ]
+                                                        }
+                                        },
+                      "PBA":  {
+                                  "clasico":  {
+                                                  "latest":  3.21,
+                                                  "prev":  2.86,
+                                                  "delta":  0.35,
+                                                  "series":  [
+                                                                 [
+                                                                     "Ago",
+                                                                     2.65
+                                                                 ],
+                                                                 [
+                                                                     "Sep",
+                                                                     2.91
+                                                                 ],
+                                                                 [
+                                                                     "Oct",
+                                                                     2.89
+                                                                 ],
+                                                                 [
+                                                                     "Nov",
+                                                                     2.86
+                                                                 ],
+                                                                 [
+                                                                     "Dic",
+                                                                     3.21
+                                                                 ]
+                                                             ]
+                                              },
+                                  "expreso":  {
+                                                  "latest":  2.09,
+                                                  "prev":  2.21,
+                                                  "delta":  -0.12,
+                                                  "series":  [
+                                                                 [
+                                                                     "Ago",
+                                                                     2.3
+                                                                 ],
+                                                                 [
+                                                                     "Sep",
+                                                                     2.32
+                                                                 ],
+                                                                 [
+                                                                     "Oct",
+                                                                     2.26
+                                                                 ],
+                                                                 [
+                                                                     "Nov",
+                                                                     2.21
+                                                                 ],
+                                                                 [
+                                                                     "Dic",
+                                                                     2.09
+                                                                 ]
+                                                             ]
+                                              }
+                              },
+                      "CENTRO_NEA":  {
+                                         "clasico":  {
+                                                         "latest":  3.23,
+                                                         "prev":  2.96,
+                                                         "delta":  0.27,
+                                                         "series":  [
+                                                                        [
+                                                                            "Ago",
+                                                                            2.7
+                                                                        ],
+                                                                        [
+                                                                            "Sep",
+                                                                            3.03
+                                                                        ],
+                                                                        [
+                                                                            "Oct",
+                                                                            2.88
+                                                                        ],
+                                                                        [
+                                                                            "Nov",
+                                                                            2.96
+                                                                        ],
+                                                                        [
+                                                                            "Dic",
+                                                                            3.23
+                                                                        ]
+                                                                    ]
+                                                     },
+                                         "expreso":  {
+                                                         "latest":  2.25,
+                                                         "prev":  2.48,
+                                                         "delta":  -0.23,
+                                                         "series":  [
+                                                                        [
+                                                                            "Ago",
+                                                                            2.44
+                                                                        ],
+                                                                        [
+                                                                            "Sep",
+                                                                            2.58
+                                                                        ],
+                                                                        [
+                                                                            "Oct",
+                                                                            2.46
+                                                                        ],
+                                                                        [
+                                                                            "Nov",
+                                                                            2.48
+                                                                        ],
+                                                                        [
+                                                                            "Dic",
+                                                                            2.25
+                                                                        ]
+                                                                    ]
+                                                     }
+                                     },
+                      "CUYO_NOA":  {
+                                       "clasico":  {
+                                                       "latest":  3.52,
+                                                       "prev":  3.27,
+                                                       "delta":  0.25,
+                                                       "series":  [
+                                                                      [
+                                                                          "Ago",
+                                                                          2.85
+                                                                      ],
+                                                                      [
+                                                                          "Sep",
+                                                                          3.14
+                                                                      ],
+                                                                      [
+                                                                          "Oct",
+                                                                          3.09
+                                                                      ],
+                                                                      [
+                                                                          "Nov",
+                                                                          3.27
+                                                                      ],
+                                                                      [
+                                                                          "Dic",
+                                                                          3.52
+                                                                      ]
+                                                                  ]
+                                                   },
+                                       "expreso":  {
+                                                       "latest":  2.29,
+                                                       "prev":  2.57,
+                                                       "delta":  -0.28,
+                                                       "series":  [
+                                                                      [
+                                                                          "Ago",
+                                                                          2.49
+                                                                      ],
+                                                                      [
+                                                                          "Sep",
+                                                                          2.55
+                                                                      ],
+                                                                      [
+                                                                          "Oct",
+                                                                          2.51
+                                                                      ],
+                                                                      [
+                                                                          "Nov",
+                                                                          2.57
+                                                                      ],
+                                                                      [
+                                                                          "Dic",
+                                                                          2.29
+                                                                      ]
+                                                                  ]
+                                                   }
+                                   },
+                      "SUR":  {
+                                  "clasico":  {
+                                                  "latest":  3.45,
+                                                  "prev":  3.52,
+                                                  "delta":  -0.07,
+                                                  "series":  [
+                                                                 [
+                                                                     "Ago",
+                                                                     3.19
+                                                                 ],
+                                                                 [
+                                                                     "Sep",
+                                                                     3.48
+                                                                 ],
+                                                                 [
+                                                                     "Oct",
+                                                                     3.46
+                                                                 ],
+                                                                 [
+                                                                     "Nov",
+                                                                     3.52
+                                                                 ],
+                                                                 [
+                                                                     "Dic",
+                                                                     3.45
+                                                                 ]
+                                                             ]
+                                              },
+                                  "expreso":  {
+                                                  "latest":  2.48,
+                                                  "prev":  3.08,
+                                                  "delta":  -0.6,
+                                                  "series":  [
+                                                                 [
+                                                                     "Ago",
+                                                                     2.97
+                                                                 ],
+                                                                 [
+                                                                     "Sep",
+                                                                     3.21
+                                                                 ],
+                                                                 [
+                                                                     "Oct",
+                                                                     3.03
+                                                                 ],
+                                                                 [
+                                                                     "Nov",
+                                                                     3.08
+                                                                 ],
+                                                                 [
+                                                                     "Dic",
+                                                                     2.48
+                                                                 ]
+                                                             ]
+                                              }
+                              }
+                  },
+    "volumen_impuesto":  {
+                             "mes_total":  353299,
+                             "mes_prev":  2419975,
+                             "mes_delta_pct":  -85.4,
+                             "mes_clasico":  326458,
+                             "mes_expreso":  17056,
+                             "mes_nd":  9785,
+                             "mes_series":  [
+                                                [
+                                                    "Ene",
+                                                    2237403
+                                                ],
+                                                [
+                                                    "Feb",
+                                                    1999883
+                                                ],
+                                                [
+                                                    "Mar",
+                                                    2247458
+                                                ],
+                                                [
+                                                    "Abr",
+                                                    2134009
+                                                ],
+                                                [
+                                                    "May",
+                                                    2264757
+                                                ],
+                                                [
+                                                    "Jun",
+                                                    2311421
+                                                ],
+                                                [
+                                                    "Jul",
+                                                    2279349
+                                                ],
+                                                [
+                                                    "Ago",
+                                                    2223242
+                                                ],
+                                                [
+                                                    "Sep",
+                                                    2227372
+                                                ],
+                                                [
+                                                    "Oct",
+                                                    2351472
+                                                ],
+                                                [
+                                                    "Nov",
+                                                    2419975
+                                                ],
+                                                [
+                                                    "Dic",
+                                                    353299
+                                                ]
+                                            ],
+                             "dia_op_nro":  3,
+                             "dia_total":  106615,
+                             "dia_prev":  118022,
+                             "dia_delta_pct":  -9.7,
+                             "dia_clasico":  100209,
+                             "dia_expreso":  4799,
+                             "dia_nd":  1607,
+                             "dia_series":  [
+                                                [
+                                                    "Día 13",
+                                                    93420
+                                                ],
+                                                [
+                                                    "Día 14",
+                                                    97382
+                                                ],
+                                                [
+                                                    "Día 15",
+                                                    180910
+                                                ],
+                                                [
+                                                    "Día 16",
+                                                    119959
+                                                ],
+                                                [
+                                                    "Día 17",
+                                                    102573
+                                                ],
+                                                [
+                                                    "Día 18",
+                                                    106137
+                                                ],
+                                                [
+                                                    "Día 19",
+                                                    172794
+                                                ],
+                                                [
+                                                    "Día 1",
+                                                    128662
+                                                ],
+                                                [
+                                                    "Día 2",
+                                                    118022
+                                                ],
+                                                [
+                                                    "Día 3",
+                                                    106615
+                                                ]
+                                            ]
+                         }
 }

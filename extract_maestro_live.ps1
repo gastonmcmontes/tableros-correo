@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string]$excelPath = "$PSScriptRoot\downloaded_maestro.xlsx",
     [string]$outJsonPath = "$PSScriptRoot\live_maestro_summary.json"
 )
@@ -277,6 +277,51 @@ public static class FastMaestroExtractor4 {
         }
         return list;
     }
+
+    public static List<Dictionary<string, string>> ReadSimpleCols(ZipArchive zip, string sheetPath, List<string> sst, int minRow) {
+        var res = new List<Dictionary<string, string>>();
+        var entry = zip.GetEntry(sheetPath);
+        if (entry == null) return res;
+        using (var st = entry.Open())
+        using (var rd = XmlReader.Create(st)) {
+            while (rd.Read()) {
+                if (rd.NodeType == XmlNodeType.Element && rd.LocalName == "row") {
+                    int rNum = 0;
+                    int.TryParse(rd.GetAttribute("r") ?? "0", out rNum);
+                    if (rNum < minRow) continue;
+                    var row = new Dictionary<string, string>();
+                    if (!rd.IsEmptyElement) {
+                        int d = rd.Depth;
+                        while (rd.Read() && !(rd.NodeType == XmlNodeType.EndElement && rd.LocalName == "row" && rd.Depth == d)) {
+                            if (rd.NodeType == XmlNodeType.Element && rd.LocalName == "c") {
+                                string cRef = rd.GetAttribute("r") ?? "";
+                                string col = "";
+                                for (int i = 0; i < cRef.Length; i++) if (!char.IsDigit(cRef[i])) col += cRef[i];
+                                string t = rd.GetAttribute("t") ?? "";
+                                string val = "";
+                                if (!rd.IsEmptyElement) {
+                                    int cd = rd.Depth;
+                                    while (rd.Read() && !(rd.NodeType == XmlNodeType.EndElement && rd.LocalName == "c" && rd.Depth == cd)) {
+                                        if (rd.NodeType == XmlNodeType.Element && (rd.LocalName == "v" || rd.LocalName == "t")) {
+                                            if (rd.Read() && (rd.NodeType == XmlNodeType.Text || rd.NodeType == XmlNodeType.Whitespace || rd.NodeType == XmlNodeType.SignificantWhitespace)) {
+                                                string raw = rd.Value;
+                                                int idx;
+                                                if (t == "s" && int.TryParse(raw, out idx) && idx >= 0 && idx < sst.Count) val = sst[idx].Trim();
+                                                else val = raw.Trim();
+                                            }
+                                        }
+                                    }
+                                }
+                                if (val.Length > 0) row[col] = val;
+                            }
+                        }
+                    }
+                    if (row.Count > 0) res.Add(row);
+                }
+            }
+        }
+        return res;
+    }
 }
 "@
 
@@ -300,6 +345,8 @@ $sheetDiaPath = "xl/worksheets/sheet11.xml"
 $sheetExpAcumPath = "xl/worksheets/sheet8.xml"
 $sheetExpDiaPath = "xl/worksheets/sheet9.xml"
 $sheetPasPath = "xl/worksheets/sheet16.xml"
+$sheetLtPath = "xl/worksheets/sheet5.xml"
+$sheetVolIngPath = "xl/worksheets/sheet7.xml"
 
 foreach ($s in $sheetsXml.workbook.sheets.sheet) {
     if ($s.name -eq "SLA FV Acumulado") { $sheetAcumPath = $mapRel[$s.id] }
@@ -307,6 +354,8 @@ foreach ($s in $sheetsXml.workbook.sheets.sheet) {
     elseif ($s.name -eq "expreso_acum") { $sheetExpAcumPath = $mapRel[$s.id] }
     elseif ($s.name -eq "expreso_diario") { $sheetExpDiaPath = $mapRel[$s.id] }
     elseif ($s.name -eq "pas_sla_fv") { $sheetPasPath = $mapRel[$s.id] }
+    elseif ($s.name -eq "Lead_Time_acumulado") { $sheetLtPath = $mapRel[$s.id] }
+    elseif ($s.name -eq "Volumen_Ingresos") { $sheetVolIngPath = $mapRel[$s.id] }
 }
 
 Write-Host "   -> Hojas detectadas dinámicamente:"
@@ -315,6 +364,8 @@ Write-Host "      * SLA FV Diario:    $sheetDiaPath"
 Write-Host "      * Expreso Acum:     $sheetExpAcumPath"
 Write-Host "      * Expreso Diario:   $sheetExpDiaPath"
 Write-Host "      * PAS SLA FV:       $sheetPasPath"
+Write-Host "      * Lead Time Acum:   $sheetLtPath"
+Write-Host "      * Volumen Ingresos: $sheetVolIngPath"
 
 # 1. Paq.AR & Clásico - Acumulado Mes
 $acumAll = [FastMaestroExtractor4]::ReadAllMetricRows($zip, $sheetAcumPath, $sst)
@@ -340,6 +391,10 @@ $expDiaLatest = $expDiaAll | Where-Object { $_.FechaSerial -eq $maxExpDiaDate }
 $pasAll = [FastMaestroExtractor4]::ReadAllPasRows($zip, $sheetPasPath, $sst)
 $pasDia = $pasAll | Where-Object { $_.FechaSerial -eq $maxDiaDate }
 $pasMes = $pasAll | Where-Object { $_.FechaSerial -ge $maxAcumDate }
+
+# 5B. Lead Time Clásico & Expreso + Volumen Impuesto
+$ltRawRows = [FastMaestroExtractor4]::ReadSimpleCols($zip, $sheetLtPath, $sst, 16)
+$volRawRows = [FastMaestroExtractor4]::ReadSimpleCols($zip, $sheetVolIngPath, $sst, 8)
 
 $zip.Dispose()
 
@@ -626,6 +681,101 @@ foreach ($code in $nodeCodeToDenomAll.Keys) {
     }
 }
 
+# 7. Consolidación Lead Time (Clásico y Expreso) y Volumen Impuesto (Total País)
+$ltRegMap = @{ "Nacional"="NACIONAL"; "METROPOLITANA"="METROPOLITANA"; "PBA / La Pampa"="PBA"; "Centro - NEA"="CENTRO_NEA"; "Cuyo - NOA"="CUYO_NOA"; "SUR"="SUR" }
+$ltParsed = @()
+foreach ($r in $ltRawRows) {
+    if ($r.ContainsKey("A") -and $r.ContainsKey("B") -and $r.ContainsKey("C") -and $r.ContainsKey("D") -and $r.ContainsKey("E")) {
+        $prod = $r["A"]; $imp = $r["C"]; $dest = $r["D"]
+        if (($prod -eq "Clásico" -or $prod -eq "Expreso") -and ($imp -eq "Nacional") -and $ltRegMap.ContainsKey($dest)) {
+            $serial = [double]::Parse($r["B"], [System.Globalization.CultureInfo]::InvariantCulture)
+            $val = [math]::Round([double]::Parse($r["E"], [System.Globalization.CultureInfo]::InvariantCulture), 2)
+            $dt = [DateTime]::FromOADate($serial)
+            $ltParsed += [PSCustomObject]@{
+                Prod = if ($prod -eq "Clásico") { "clasico" } else { "expreso" }
+                Reg = $ltRegMap[$dest]
+                Serial = $serial
+                ShortLabel = "$($monthsEs[$dt.Month])"
+                Val = $val
+            }
+        }
+    }
+}
+$ltOut = [ordered]@{}
+foreach ($rk in @("NACIONAL","METROPOLITANA","PBA","CENTRO_NEA","CUYO_NOA","SUR")) {
+    $ltOut[$rk] = [ordered]@{}
+    foreach ($pk in @("clasico", "expreso")) {
+        $items = $ltParsed | Where-Object { $_.Reg -eq $rk -and $_.Prod -eq $pk } | Sort-Object Serial
+        $ser = @(); foreach ($it in $items) { $ser += ,@($it.ShortLabel, $it.Val) }
+        $latest = if ($items) { ($items | Select-Object -Last 1).Val } else { $null }
+        $prev = if ($items -and $items.Count -ge 2) { ($items | Select-Object -Skip ($items.Count - 2) -First 1).Val } else { $latest }
+        $delta = if ($latest -ne $null -and $prev -ne $null) { [math]::Round($latest - $prev, 2) } else { 0 }
+        $ltOut[$rk][$pk] = [ordered]@{ latest = $latest; prev = $prev; delta = $delta; series = $ser }
+    }
+}
+
+$volByMonth = @{}; $volByMonthDay = @{}; $maxVolMonthSerial = 0; $maxVolYear = 2026
+foreach ($r in $volRawRows) {
+    if ($r.ContainsKey("B")) {
+        $sTmp = 0.0
+        if ([double]::TryParse($r["B"], [System.Globalization.NumberStyles]::Any, [System.Globalization.CultureInfo]::InvariantCulture, [ref]$sTmp) -and $sTmp -gt 40000) {
+            $yr = ([DateTime]::FromOADate($sTmp)).Year
+            if ($yr -gt $maxVolYear) { $maxVolYear = $yr }
+        }
+    }
+}
+foreach ($r in $volRawRows) {
+    if ($r.ContainsKey("A") -and $r.ContainsKey("B") -and $r.ContainsKey("D")) {
+        $serial = 0.0; $qty = 0.0
+        if ([double]::TryParse($r["B"], [System.Globalization.NumberStyles]::Any, [System.Globalization.CultureInfo]::InvariantCulture, [ref]$serial) -and
+            [double]::TryParse($r["D"], [System.Globalization.NumberStyles]::Any, [System.Globalization.CultureInfo]::InvariantCulture, [ref]$qty)) {
+            $dt = [DateTime]::FromOADate($serial)
+            if ($dt.Year -eq $maxVolYear) {
+                if ($serial -gt $maxVolMonthSerial) { $maxVolMonthSerial = $serial }
+                if (-not $volByMonth.ContainsKey($serial)) { $volByMonth[$serial] = [PSCustomObject]@{ serial=$serial; total=0.0; clasico=0.0; expreso=0.0; nd=0.0 } }
+                $volByMonth[$serial].total += $qty
+                if ($r["A"] -eq "Clásico") { $volByMonth[$serial].clasico += $qty }
+                elseif ($r["A"] -eq "Expreso") { $volByMonth[$serial].expreso += $qty }
+                else { $volByMonth[$serial].nd += $qty }
+                if ($r.ContainsKey("C")) {
+                    $dayOpD = 0.0
+                    if ([double]::TryParse($r["C"], [System.Globalization.NumberStyles]::Any, [System.Globalization.CultureInfo]::InvariantCulture, [ref]$dayOpD)) {
+                        $dayOp = [int]$dayOpD
+                        $kmd = "${serial}_${dayOp}"
+                        if (-not $volByMonthDay.ContainsKey($kmd)) { $volByMonthDay[$kmd] = [PSCustomObject]@{ serial=$serial; dayOp=$dayOp; total=0.0; clasico=0.0; expreso=0.0; nd=0.0 } }
+                        $volByMonthDay[$kmd].total += $qty
+                        if ($r["A"] -eq "Clásico") { $volByMonthDay[$kmd].clasico += $qty }
+                        elseif ($r["A"] -eq "Expreso") { $volByMonthDay[$kmd].expreso += $qty }
+                        else { $volByMonthDay[$kmd].nd += $qty }
+                    }
+                }
+            }
+        }
+    }
+}
+$sortedMonths = $volByMonth.Values | Sort-Object serial
+$volMesSeries = @(); foreach ($m in $sortedMonths) { $dt = [DateTime]::FromOADate($m.serial); $volMesSeries += ,@($monthsEs[$dt.Month], [int][math]::Round($m.total)) }
+$latestMesObj = $sortedMonths | Select-Object -Last 1
+$prevMesObj = if ($sortedMonths.Count -ge 2) { $sortedMonths | Select-Object -Skip ($sortedMonths.Count - 2) -First 1 } else { $latestMesObj }
+$mesDeltaPct = if ($prevMesObj -and $prevMesObj.total -gt 0) { [math]::Round((($latestMesObj.total - $prevMesObj.total) / $prevMesObj.total) * 100, 1) } else { 0 }
+
+$allVolDaysSorted = $volByMonthDay.Values | Sort-Object serial, dayOp
+$volDiaSeries = @(); foreach ($d in ($allVolDaysSorted | Select-Object -Last 10)) { $volDiaSeries += ,@("Día $($d.dayOp)", [int][math]::Round($d.total)) }
+$latestDayObj = $allVolDaysSorted | Select-Object -Last 1
+$prevDayObj = if ($allVolDaysSorted.Count -ge 2) { $allVolDaysSorted | Select-Object -Skip ($allVolDaysSorted.Count - 2) -First 1 } else { $latestDayObj }
+$diaDeltaPct = if ($prevDayObj -and $prevDayObj.total -gt 0) { [math]::Round((($latestDayObj.total - $prevDayObj.total) / $prevDayObj.total) * 100, 1) } else { 0 }
+
+$volImpOut = if ($latestMesObj -and $latestDayObj) {
+    [ordered]@{
+        mes_total = [int][math]::Round($latestMesObj.total); mes_prev = [int][math]::Round($prevMesObj.total); mes_delta_pct = $mesDeltaPct;
+        mes_clasico = [int][math]::Round($latestMesObj.clasico); mes_expreso = [int][math]::Round($latestMesObj.expreso); mes_nd = [int][math]::Round($latestMesObj.nd);
+        mes_series = $volMesSeries;
+        dia_op_nro = $latestDayObj.dayOp; dia_total = [int][math]::Round($latestDayObj.total); dia_prev = [int][math]::Round($prevDayObj.total); dia_delta_pct = $diaDeltaPct;
+        dia_clasico = [int][math]::Round($latestDayObj.clasico); dia_expreso = [int][math]::Round($latestDayObj.expreso); dia_nd = [int][math]::Round($latestDayObj.nd);
+        dia_series = $volDiaSeries;
+    }
+} else { $null }
+
 $payload = [ordered]@{
     maxAcumDateSerial    = $maxAcumDate;
     maxAcumDateIso       = [DateTime]::FromOADate($maxAcumDate).ToString("yyyy-MM-dd");
@@ -637,6 +787,8 @@ $payload = [ordered]@{
     nodes_dia            = $nodesDia;
     daily_series_regions = $dailySeriesRegions;
     daily_series_nodes   = $dailySeriesNodes;
+    lead_time            = $ltOut;
+    volumen_impuesto     = $volImpOut;
 }
 
 $json = $payload | ConvertTo-Json -Depth 6
