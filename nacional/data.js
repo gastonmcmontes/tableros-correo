@@ -3,7 +3,7 @@ window.NACIONAL_DATA = {
   "badgeLabel": "NAC",
   "scope": "República Argentina - Correo Argentino",
   "maestroLastUpload": "10/12/2026 09:50 hs",
-  "lastSyncMoment": "10/12/2026 13:38 hs",
+  "lastSyncMoment": "10/12/2026 15:20 hs",
   "lastUpdate": "10/12/2026 09:50 hs",
   "pureDayLabel": "Día Hábil Anterior (09/12/2026)",
   "monthLabel": "Mes en Curso Acumulado (Diciembre 2026)",
