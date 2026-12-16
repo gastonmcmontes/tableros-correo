@@ -1,9 +1,9 @@
 window.PBA_DATA = {
   "region": "Región PBA",
   "regionFull": "Provincia de Buenos Aires / La Pampa",
-  "maestroLastUpload": "15/12/2026 08:59 hs",
-  "lastSyncMoment": "16/12/2026 04:13 hs",
-  "lastUpdate": "15/12/2026 08:59 hs",
+  "maestroLastUpload": "16/12/2026 11:14 hs",
+  "lastSyncMoment": "16/12/2026 11:29 hs",
+  "lastUpdate": "16/12/2026 11:14 hs",
   "pureDayLabel": "Día Hábil Anterior (14/12/2026)",
   "monthLabel": "Mes en Curso Acumulado (Diciembre 2026)",
   "targets": {
@@ -6012,12 +6012,12 @@ window.PBA_DATA = {
       ]
     },
     "volumen_impuesto": {
-      "mes_total": 1241367,
+      "mes_total": 1383121,
       "mes_prev": 2419975,
-      "mes_delta_pct": -48.7,
-      "mes_clasico": 1151021,
-      "mes_expreso": 59270,
-      "mes_nd": 31076,
+      "mes_delta_pct": -42.8,
+      "mes_clasico": 1281674,
+      "mes_expreso": 66687,
+      "mes_nd": 34760,
       "mes_series": [
         [
           "Ene",
@@ -6065,21 +6065,17 @@ window.PBA_DATA = {
         ],
         [
           "Dic",
-          1241367
+          1383121
         ]
       ],
-      "dia_op_nro": 8,
-      "dia_total": 190568,
-      "dia_prev": 136842,
-      "dia_delta_pct": 39.3,
-      "dia_clasico": 175864,
-      "dia_expreso": 10682,
-      "dia_nd": 4022,
+      "dia_op_nro": 9,
+      "dia_total": 141754,
+      "dia_prev": 190568,
+      "dia_delta_pct": -25.6,
+      "dia_clasico": 130653,
+      "dia_expreso": 7417,
+      "dia_nd": 3684,
       "dia_series": [
-        [
-          "Día 18",
-          106137
-        ],
         [
           "Día 19",
           172794
@@ -6115,6 +6111,10 @@ window.PBA_DATA = {
         [
           "Día 8",
           190568
+        ],
+        [
+          "Día 9",
+          141754
         ]
       ]
     }
