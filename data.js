@@ -1,9 +1,9 @@
 window.PBA_DATA = {
   "region": "Región PBA",
   "regionFull": "Provincia de Buenos Aires / La Pampa",
-  "maestroLastUpload": "21/12/2026 12:48 hs",
-  "lastSyncMoment": "21/12/2026 13:37 hs",
-  "lastUpdate": "21/12/2026 12:48 hs",
+  "maestroLastUpload": "21/12/2026 14:19 hs",
+  "lastSyncMoment": "21/12/2026 14:33 hs",
+  "lastUpdate": "21/12/2026 14:19 hs",
   "pureDayLabel": "Día Hábil Anterior (18/12/2026)",
   "monthLabel": "Mes en Curso Acumulado (Diciembre 2026)",
   "targets": {
@@ -6013,7 +6013,7 @@ window.PBA_DATA = {
     },
     "volumen_impuesto": {
       "mes_total": 1742338,
-      "mes_prev": 2419975,
+      "mes_prev": 2420411,
       "mes_delta_pct": -28,
       "mes_clasico": 1607291,
       "mes_expreso": 93706,
@@ -6061,7 +6061,7 @@ window.PBA_DATA = {
         ],
         [
           "Nov",
-          2419975
+          2420411
         ],
         [
           "Dic",
