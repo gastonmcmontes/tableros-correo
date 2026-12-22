@@ -18472,9 +18472,9 @@
     "lead_time":  {
                       "NACIONAL":  {
                                        "clasico":  {
-                                                       "latest":  2.77,
-                                                       "prev":  2.72,
-                                                       "delta":  0.05,
+                                                       "latest":  2.99,
+                                                       "prev":  2.77,
+                                                       "delta":  0.22,
                                                        "series":  [
                                                                       [
                                                                           "Ago",
@@ -18491,13 +18491,17 @@
                                                                       [
                                                                           "Nov",
                                                                           2.77
+                                                                      ],
+                                                                      [
+                                                                          "Dic",
+                                                                          2.99
                                                                       ]
                                                                   ]
                                                    },
                                        "expreso":  {
-                                                       "latest":  2.04,
-                                                       "prev":  2.06,
-                                                       "delta":  -0.02,
+                                                       "latest":  2.3,
+                                                       "prev":  2.04,
+                                                       "delta":  0.26,
                                                        "series":  [
                                                                       [
                                                                           "Ago",
@@ -18514,15 +18518,19 @@
                                                                       [
                                                                           "Nov",
                                                                           2.04
+                                                                      ],
+                                                                      [
+                                                                          "Dic",
+                                                                          2.3
                                                                       ]
                                                                   ]
                                                    }
                                    },
                       "METROPOLITANA":  {
                                             "clasico":  {
-                                                            "latest":  1.97,
-                                                            "prev":  2,
-                                                            "delta":  -0.03,
+                                                            "latest":  2.31,
+                                                            "prev":  1.97,
+                                                            "delta":  0.34,
                                                             "series":  [
                                                                            [
                                                                                "Ago",
@@ -18539,13 +18547,17 @@
                                                                            [
                                                                                "Nov",
                                                                                1.97
+                                                                           ],
+                                                                           [
+                                                                               "Dic",
+                                                                               2.31
                                                                            ]
                                                                        ]
                                                         },
                                             "expreso":  {
-                                                            "latest":  1.52,
-                                                            "prev":  1.51,
-                                                            "delta":  0.01,
+                                                            "latest":  1.8,
+                                                            "prev":  1.52,
+                                                            "delta":  0.28,
                                                             "series":  [
                                                                            [
                                                                                "Ago",
@@ -18562,15 +18574,19 @@
                                                                            [
                                                                                "Nov",
                                                                                1.52
+                                                                           ],
+                                                                           [
+                                                                               "Dic",
+                                                                               1.8
                                                                            ]
                                                                        ]
                                                         }
                                         },
                       "PBA":  {
                                   "clasico":  {
-                                                  "latest":  2.86,
-                                                  "prev":  2.89,
-                                                  "delta":  -0.03,
+                                                  "latest":  3.09,
+                                                  "prev":  2.86,
+                                                  "delta":  0.23,
                                                   "series":  [
                                                                  [
                                                                      "Ago",
@@ -18587,13 +18603,17 @@
                                                                  [
                                                                      "Nov",
                                                                      2.86
+                                                                 ],
+                                                                 [
+                                                                     "Dic",
+                                                                     3.09
                                                                  ]
                                                              ]
                                               },
                                   "expreso":  {
-                                                  "latest":  2.21,
-                                                  "prev":  2.26,
-                                                  "delta":  -0.05,
+                                                  "latest":  2.47,
+                                                  "prev":  2.21,
+                                                  "delta":  0.26,
                                                   "series":  [
                                                                  [
                                                                      "Ago",
@@ -18610,15 +18630,19 @@
                                                                  [
                                                                      "Nov",
                                                                      2.21
+                                                                 ],
+                                                                 [
+                                                                     "Dic",
+                                                                     2.47
                                                                  ]
                                                              ]
                                               }
                               },
                       "CENTRO_NEA":  {
                                          "clasico":  {
-                                                         "latest":  2.96,
-                                                         "prev":  2.88,
-                                                         "delta":  0.08,
+                                                         "latest":  3.16,
+                                                         "prev":  2.96,
+                                                         "delta":  0.2,
                                                          "series":  [
                                                                         [
                                                                             "Ago",
@@ -18635,13 +18659,17 @@
                                                                         [
                                                                             "Nov",
                                                                             2.96
+                                                                        ],
+                                                                        [
+                                                                            "Dic",
+                                                                            3.16
                                                                         ]
                                                                     ]
                                                      },
                                          "expreso":  {
-                                                         "latest":  2.48,
-                                                         "prev":  2.46,
-                                                         "delta":  0.02,
+                                                         "latest":  2.76,
+                                                         "prev":  2.48,
+                                                         "delta":  0.28,
                                                          "series":  [
                                                                         [
                                                                             "Ago",
@@ -18658,15 +18686,19 @@
                                                                         [
                                                                             "Nov",
                                                                             2.48
+                                                                        ],
+                                                                        [
+                                                                            "Dic",
+                                                                            2.76
                                                                         ]
                                                                     ]
                                                      }
                                      },
                       "CUYO_NOA":  {
                                        "clasico":  {
-                                                       "latest":  3.27,
-                                                       "prev":  3.09,
-                                                       "delta":  0.18,
+                                                       "latest":  3.41,
+                                                       "prev":  3.27,
+                                                       "delta":  0.14,
                                                        "series":  [
                                                                       [
                                                                           "Ago",
@@ -18683,13 +18715,17 @@
                                                                       [
                                                                           "Nov",
                                                                           3.27
+                                                                      ],
+                                                                      [
+                                                                          "Dic",
+                                                                          3.41
                                                                       ]
                                                                   ]
                                                    },
                                        "expreso":  {
-                                                       "latest":  2.57,
-                                                       "prev":  2.51,
-                                                       "delta":  0.06,
+                                                       "latest":  2.79,
+                                                       "prev":  2.57,
+                                                       "delta":  0.22,
                                                        "series":  [
                                                                       [
                                                                           "Ago",
@@ -18706,15 +18742,19 @@
                                                                       [
                                                                           "Nov",
                                                                           2.57
+                                                                      ],
+                                                                      [
+                                                                          "Dic",
+                                                                          2.79
                                                                       ]
                                                                   ]
                                                    }
                                    },
                       "SUR":  {
                                   "clasico":  {
-                                                  "latest":  3.52,
-                                                  "prev":  3.46,
-                                                  "delta":  0.06,
+                                                  "latest":  3.63,
+                                                  "prev":  3.52,
+                                                  "delta":  0.11,
                                                   "series":  [
                                                                  [
                                                                      "Ago",
@@ -18731,13 +18771,17 @@
                                                                  [
                                                                      "Nov",
                                                                      3.52
+                                                                 ],
+                                                                 [
+                                                                     "Dic",
+                                                                     3.63
                                                                  ]
                                                              ]
                                               },
                                   "expreso":  {
-                                                  "latest":  3.08,
-                                                  "prev":  3.03,
-                                                  "delta":  0.05,
+                                                  "latest":  3.38,
+                                                  "prev":  3.08,
+                                                  "delta":  0.3,
                                                   "series":  [
                                                                  [
                                                                      "Ago",
@@ -18754,6 +18798,10 @@
                                                                  [
                                                                      "Nov",
                                                                      3.08
+                                                                 ],
+                                                                 [
+                                                                     "Dic",
+                                                                     3.38
                                                                  ]
                                                              ]
                                               }

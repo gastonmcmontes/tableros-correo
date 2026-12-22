@@ -2,9 +2,9 @@
   "title": "Tablero de Control Operativo Nacional",
   "badgeLabel": "NAC",
   "scope": "República Argentina - Correo Argentino",
-  "maestroLastUpload": "22/12/2026 11:58 hs",
-  "lastSyncMoment": "22/12/2026 12:18 hs",
-  "lastUpdate": "22/12/2026 11:58 hs",
+  "maestroLastUpload": "22/12/2026 13:21 hs",
+  "lastSyncMoment": "22/12/2026 13:38 hs",
+  "lastUpdate": "22/12/2026 13:21 hs",
   "pureDayLabel": "Día Hábil Anterior (21/12/2026)",
   "monthLabel": "Mes en Curso Acumulado (Diciembre 2026)",
   "targets": {
@@ -793,9 +793,9 @@
       },
       "extraKpis": {
         "lt_clasico": {
-          "latest": 1.97,
-          "prev": 2,
-          "delta": -0.03,
+          "latest": 2.31,
+          "prev": 1.97,
+          "delta": 0.34,
           "series": [
             [
               "Ago",
@@ -812,13 +812,17 @@
             [
               "Nov",
               1.97
+            ],
+            [
+              "Dic",
+              2.31
             ]
           ]
         },
         "lt_expreso": {
-          "latest": 1.52,
-          "prev": 1.51,
-          "delta": 0.01,
+          "latest": 1.8,
+          "prev": 1.52,
+          "delta": 0.28,
           "series": [
             [
               "Ago",
@@ -835,6 +839,10 @@
             [
               "Nov",
               1.52
+            ],
+            [
+              "Dic",
+              1.8
             ]
           ]
         },
@@ -1698,9 +1706,9 @@
       },
       "extraKpis": {
         "lt_clasico": {
-          "latest": 2.86,
-          "prev": 2.89,
-          "delta": -0.03,
+          "latest": 3.09,
+          "prev": 2.86,
+          "delta": 0.23,
           "series": [
             [
               "Ago",
@@ -1717,13 +1725,17 @@
             [
               "Nov",
               2.86
+            ],
+            [
+              "Dic",
+              3.09
             ]
           ]
         },
         "lt_expreso": {
-          "latest": 2.21,
-          "prev": 2.26,
-          "delta": -0.05,
+          "latest": 2.47,
+          "prev": 2.21,
+          "delta": 0.26,
           "series": [
             [
               "Ago",
@@ -1740,6 +1752,10 @@
             [
               "Nov",
               2.21
+            ],
+            [
+              "Dic",
+              2.47
             ]
           ]
         },
@@ -2603,9 +2619,9 @@
       },
       "extraKpis": {
         "lt_clasico": {
-          "latest": 2.96,
-          "prev": 2.88,
-          "delta": 0.08,
+          "latest": 3.16,
+          "prev": 2.96,
+          "delta": 0.2,
           "series": [
             [
               "Ago",
@@ -2622,13 +2638,17 @@
             [
               "Nov",
               2.96
+            ],
+            [
+              "Dic",
+              3.16
             ]
           ]
         },
         "lt_expreso": {
-          "latest": 2.48,
-          "prev": 2.46,
-          "delta": 0.02,
+          "latest": 2.76,
+          "prev": 2.48,
+          "delta": 0.28,
           "series": [
             [
               "Ago",
@@ -2645,6 +2665,10 @@
             [
               "Nov",
               2.48
+            ],
+            [
+              "Dic",
+              2.76
             ]
           ]
         },
@@ -3508,9 +3532,9 @@
       },
       "extraKpis": {
         "lt_clasico": {
-          "latest": 3.27,
-          "prev": 3.09,
-          "delta": 0.18,
+          "latest": 3.41,
+          "prev": 3.27,
+          "delta": 0.14,
           "series": [
             [
               "Ago",
@@ -3527,13 +3551,17 @@
             [
               "Nov",
               3.27
+            ],
+            [
+              "Dic",
+              3.41
             ]
           ]
         },
         "lt_expreso": {
-          "latest": 2.57,
-          "prev": 2.51,
-          "delta": 0.06,
+          "latest": 2.79,
+          "prev": 2.57,
+          "delta": 0.22,
           "series": [
             [
               "Ago",
@@ -3550,6 +3578,10 @@
             [
               "Nov",
               2.57
+            ],
+            [
+              "Dic",
+              2.79
             ]
           ]
         },
@@ -4413,9 +4445,9 @@
       },
       "extraKpis": {
         "lt_clasico": {
-          "latest": 3.52,
-          "prev": 3.46,
-          "delta": 0.06,
+          "latest": 3.63,
+          "prev": 3.52,
+          "delta": 0.11,
           "series": [
             [
               "Ago",
@@ -4432,13 +4464,17 @@
             [
               "Nov",
               3.52
+            ],
+            [
+              "Dic",
+              3.63
             ]
           ]
         },
         "lt_expreso": {
-          "latest": 3.08,
-          "prev": 3.03,
-          "delta": 0.05,
+          "latest": 3.38,
+          "prev": 3.08,
+          "delta": 0.3,
           "series": [
             [
               "Ago",
@@ -4455,6 +4491,10 @@
             [
               "Nov",
               3.08
+            ],
+            [
+              "Dic",
+              3.38
             ]
           ]
         },
@@ -5324,9 +5364,9 @@
       },
       "extraKpis": {
         "lt_clasico": {
-          "latest": 2.77,
-          "prev": 2.72,
-          "delta": 0.05,
+          "latest": 2.99,
+          "prev": 2.77,
+          "delta": 0.22,
           "series": [
             [
               "Ago",
@@ -5343,13 +5383,17 @@
             [
               "Nov",
               2.77
+            ],
+            [
+              "Dic",
+              2.99
             ]
           ]
         },
         "lt_expreso": {
-          "latest": 2.04,
-          "prev": 2.06,
-          "delta": -0.02,
+          "latest": 2.3,
+          "prev": 2.04,
+          "delta": 0.26,
           "series": [
             [
               "Ago",
@@ -5366,6 +5410,10 @@
             [
               "Nov",
               2.04
+            ],
+            [
+              "Dic",
+              2.3
             ]
           ]
         },
@@ -40798,9 +40846,9 @@
   ],
   "extraKpis": {
     "lt_clasico": {
-      "latest": 2.77,
-      "prev": 2.72,
-      "delta": 0.05,
+      "latest": 2.99,
+      "prev": 2.77,
+      "delta": 0.22,
       "series": [
         [
           "Ago",
@@ -40817,13 +40865,17 @@
         [
           "Nov",
           2.77
+        ],
+        [
+          "Dic",
+          2.99
         ]
       ]
     },
     "lt_expreso": {
-      "latest": 2.04,
-      "prev": 2.06,
-      "delta": -0.02,
+      "latest": 2.3,
+      "prev": 2.04,
+      "delta": 0.26,
       "series": [
         [
           "Ago",
@@ -40840,6 +40892,10 @@
         [
           "Nov",
           2.04
+        ],
+        [
+          "Dic",
+          2.3
         ]
       ]
     },

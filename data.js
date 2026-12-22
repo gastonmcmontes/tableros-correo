@@ -1,9 +1,9 @@
 window.PBA_DATA = {
   "region": "Región PBA",
   "regionFull": "Provincia de Buenos Aires / La Pampa",
-  "maestroLastUpload": "22/12/2026 11:58 hs",
-  "lastSyncMoment": "22/12/2026 12:18 hs",
-  "lastUpdate": "22/12/2026 11:58 hs",
+  "maestroLastUpload": "22/12/2026 13:21 hs",
+  "lastSyncMoment": "22/12/2026 13:38 hs",
+  "lastUpdate": "22/12/2026 13:21 hs",
   "pureDayLabel": "Día Hábil Anterior (21/12/2026)",
   "monthLabel": "Mes en Curso Acumulado (Diciembre 2026)",
   "targets": {
@@ -5958,9 +5958,9 @@ window.PBA_DATA = {
   },
   "extraKpis": {
     "lt_clasico": {
-      "latest": 2.86,
-      "prev": 2.89,
-      "delta": -0.03,
+      "latest": 3.09,
+      "prev": 2.86,
+      "delta": 0.23,
       "series": [
         [
           "Ago",
@@ -5977,13 +5977,17 @@ window.PBA_DATA = {
         [
           "Nov",
           2.86
+        ],
+        [
+          "Dic",
+          3.09
         ]
       ]
     },
     "lt_expreso": {
-      "latest": 2.21,
-      "prev": 2.26,
-      "delta": -0.05,
+      "latest": 2.47,
+      "prev": 2.21,
+      "delta": 0.26,
       "series": [
         [
           "Ago",
@@ -6000,6 +6004,10 @@ window.PBA_DATA = {
         [
           "Nov",
           2.21
+        ],
+        [
+          "Dic",
+          2.47
         ]
       ]
     },
