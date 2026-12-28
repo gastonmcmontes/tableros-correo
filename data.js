@@ -2,7 +2,7 @@ window.PBA_DATA = {
   "region": "Región PBA",
   "regionFull": "Provincia de Buenos Aires / La Pampa",
   "maestroLastUpload": "28/12/2026 10:22 hs",
-  "lastSyncMoment": "28/12/2026 12:18 hs",
+  "lastSyncMoment": "28/12/2026 13:37 hs",
   "lastUpdate": "28/12/2026 10:22 hs",
   "pureDayLabel": "Día Hábil Anterior (24/12/2026)",
   "monthLabel": "Mes en Curso Acumulado (Diciembre 2026)",
